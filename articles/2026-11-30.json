@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "level": "B2",
+  "title": "UK Weighs Extending BBC Licence Fee to Streaming Subscribers",
+  "topic": "國際時事",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "title": "Fewer than half in UK will pay TV licence fee within a decade, report warns",
+      "url": "https://www.theguardian.com/media/2026/nov/23/bbc-tv-licence-fee-spiral-of-decline-report"
+    },
+    {
+      "name": "The Guardian",
+      "title": "Labour consider charging licence fee to Netflix viewers, reports say - as it happened",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "British ministers are considering a major change ",
+        "zh": "英國部長們正考慮一項重大變革，"
+      },
+      {
+        "en": "to how the BBC is funded, ",
+        "zh": "針對英國廣播公司的資金籌措方式，"
+      },
+      {
+        "en": "as traditional television viewing continues to decline. ",
+        "zh": "因為傳統電視的收視率持續下滑。"
+      },
+      {
+        "en": "Under proposals reported in late November 2026, ",
+        "zh": "根據2026年11月下旬披露的提案，"
+      },
+      {
+        "en": "households that subscribe to major streaming platforms ",
+        "zh": "訂閱大型串流平台的家庭"
+      },
+      {
+        "en": "such as Netflix, Amazon Prime Video, and Disney Plus ",
+        "zh": "例如Netflix、Amazon Prime Video與Disney Plus，"
+      },
+      {
+        "en": "could be required to pay the annual licence fee ",
+        "zh": "未來可能必須繳納年度電視執照費，"
+      },
+      {
+        "en": "even if they never watch BBC channels. ",
+        "zh": "即使他們從未收看英國廣播公司的頻道。"
+      },
+      {
+        "en": "This possible policy shift reflects growing concern ",
+        "zh": "這項潛在的政策轉向反映出日益升高的擔憂，"
+      },
+      {
+        "en": "that rapid changes in digital entertainment ",
+        "zh": "也就是數位娛樂的快速變遷"
+      },
+      {
+        "en": "have weakened the broadcaster's long-standing revenue base.",
+        "zh": "已削弱該廣播機構長期以來的收入基礎。"
+      }
+    ],
+    [
+      {
+        "en": "At present, UK residents only pay the levy ",
+        "zh": "目前，英國居民只有在收看直播電視"
+      },
+      {
+        "en": "if they watch live television ",
+        "zh": "或使用英國廣播公司的"
+      },
+      {
+        "en": "or use the broadcaster's online catch-up service. ",
+        "zh": "線上隨選回看服務時，才需要繳納這筆費用。"
+      },
+      {
+        "en": "However, a November report by media consultancy ",
+        "zh": "然而，媒體顧問公司於11月發布的一份報告"
+      },
+      {
+        "en": "Oliver and Ohlbaum Associates ",
+        "zh": "指出（該報告由奧利佛與奧爾鮑姆合夥公司"
+      },
+      {
+        "en": "for the thinktank Reset Tech ",
+        "zh": "為智庫Reset Tech所撰寫），"
+      },
+      {
+        "en": "warned that the existing model is locked ",
+        "zh": "現行制度已陷入"
+      },
+      {
+        "en": "in a financial spiral of decline. ",
+        "zh": "財務惡性循環之中。"
+      },
+      {
+        "en": "Around 23 percent of households opted out last year, ",
+        "zh": "去年約有百分之二十三的家庭選擇不繳費，"
+      },
+      {
+        "en": "up from roughly 9 percent in 2015. ",
+        "zh": "高於2015年的約百分之九。"
+      },
+      {
+        "en": "Meanwhile, rising production costs and previous fee freezes ",
+        "zh": "與此同時，製作成本上升以及過去的凍漲措施，"
+      },
+      {
+        "en": "have already forced painful cuts to staff and programmes.",
+        "zh": "已迫使該機構在人力與節目上做出艱難刪減。"
+      }
+    ],
+    [
+      {
+        "en": "The independent study projects that ",
+        "zh": "這項獨立研究預測，"
+      },
+      {
+        "en": "if current rules remain unchanged, ",
+        "zh": "若現行規定維持不變，"
+      },
+      {
+        "en": "fewer than half of British households ",
+        "zh": "不到一半的英國家庭"
+      },
+      {
+        "en": "will pay the licence fee by 2034. ",
+        "zh": "將在2034年前繼續繳納執照費。"
+      },
+      {
+        "en": "Real-term revenue could drop from 3.8 billion pounds ",
+        "zh": "實質收入可能從38億英鎊大幅滑落"
+      },
+      {
+        "en": "to just 1.6 billion pounds by 2038. ",
+        "zh": "至2038年的僅16億英鎊。"
+      },
+      {
+        "en": "Average daily BBC viewing on television sets ",
+        "zh": "民眾透過電視機收看英國廣播公司的平均每日時間"
+      },
+      {
+        "en": "is also forecast to halve, ",
+        "zh": "也預估將減半，"
+      },
+      {
+        "en": "falling from 46 minutes to 23 minutes per person, ",
+        "zh": "從每人46分鐘降至23分鐘，"
+      },
+      {
+        "en": "while YouTube could overtake traditional BBC viewing ",
+        "zh": "而YouTube則可能在2033年前"
+      },
+      {
+        "en": "on television screens by 2033. ",
+        "zh": "在電視螢幕收視上超越傳統的英國廣播公司。"
+      },
+      {
+        "en": "Analysts explain that falling income ",
+        "zh": "分析師解釋，收入減少"
+      },
+      {
+        "en": "forces the broadcaster to cut budgets ",
+        "zh": "迫使該廣播機構刪減預算，"
+      },
+      {
+        "en": "for original drama and news, ",
+        "zh": "影響原創戲劇與新聞製作，"
+      },
+      {
+        "en": "which in turn drives more viewers away.",
+        "zh": "進而使更多觀眾流失。"
+      }
+    ],
+    [
+      {
+        "en": "Culture Secretary Lisa Nandy is preparing ",
+        "zh": "文化大臣麗莎南迪正準備"
+      },
+      {
+        "en": "to publish formal funding options ",
+        "zh": "公布正式的資金方案，"
+      },
+      {
+        "en": "before the end of the year ",
+        "zh": "時間預計在今年年底前，"
+      },
+      {
+        "en": "as part of the BBC's next ten-year charter. ",
+        "zh": "作為英國廣播公司下一個十年特許狀的一環。"
+      },
+      {
+        "en": "Earlier ideas such as a universal household levy ",
+        "zh": "較早期的構想例如普及家戶徵收稅，"
+      },
+      {
+        "en": "were reportedly ruled out by the Treasury ",
+        "zh": "據報已被財政部排除，"
+      },
+      {
+        "en": "as politically impossible to pass. ",
+        "zh": "認為在政治上難以推動。"
+      },
+      {
+        "en": "Education Secretary Lucy Powell told broadcasters ",
+        "zh": "教育大臣露西鮑威爾向媒體表示，"
+      },
+      {
+        "en": "that no final decisions have been taken yet, ",
+        "zh": "目前尚未做出任何最終決定，"
+      },
+      {
+        "en": "while stressing the need to secure ",
+        "zh": "同時強調必須確保"
+      },
+      {
+        "en": "long-term sustainability for public service media. ",
+        "zh": "公共媒體的長期財務永續性。"
+      },
+      {
+        "en": "Reports indicate that short-video platforms ",
+        "zh": "報導指出，短影音平台"
+      },
+      {
+        "en": "and BBC radio or news websites ",
+        "zh": "以及英國廣播公司的廣播與新聞網站"
+      },
+      {
+        "en": "would likely remain exempt from the fee.",
+        "zh": "很可能會繼續獲得免徵。"
+      }
+    ],
+    [
+      {
+        "en": "Extending the charge to streaming subscribers ",
+        "zh": "將收費範圍擴大至串流訂閱戶"
+      },
+      {
+        "en": "is expected to spark fierce debate ",
+        "zh": "預料將引發激烈爭論，"
+      },
+      {
+        "en": "among global tech companies and consumers ",
+        "zh": "在全球科技企業與消費者之間，"
+      },
+      {
+        "en": "who already pay monthly subscription fees. ",
+        "zh": "因為用戶已按月支付訂閱費用。"
+      },
+      {
+        "en": "Critics question why households ",
+        "zh": "批評者質疑，為何家庭用戶"
+      },
+      {
+        "en": "should finance a public broadcaster ",
+        "zh": "必須為一家公共廣播公司出資，"
+      },
+      {
+        "en": "when they only use commercial platforms. ",
+        "zh": "當他們只使用商業平台時。"
+      },
+      {
+        "en": "Supporters counter that the BBC still reaches ",
+        "zh": "支持者則反駁，英國廣播公司每月仍觸及"
+      },
+      {
+        "en": "94 percent of UK adults every month, ",
+        "zh": "百分之九十四的英國成年人，"
+      },
+      {
+        "en": "and argue that reliable journalism ",
+        "zh": "並主張可靠的新聞報導"
+      },
+      {
+        "en": "and domestic storytelling act as ",
+        "zh": "與本土節目製作扮演著"
+      },
+      {
+        "en": "vital national infrastructure in a digital age.",
+        "zh": "數位時代中不可或缺的國家基礎設施角色。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {
+      "meaning": "一個（不定冠詞）"
+    },
+    "act": {
+      "meaning": "扮演；充當"
+    },
+    "adults": {
+      "meaning": "成年人（複數）"
+    },
+    "age": {
+      "meaning": "時代"
+    },
+    "already": {
+      "meaning": "已經"
+    },
+    "also": {
+      "meaning": "也；同樣"
+    },
+    "amazon": {
+      "meaning": "亞馬遜（公司名）"
+    },
+    "among": {
+      "meaning": "在……之中"
+    },
+    "analysts": {
+      "meaning": "分析師（複數）"
+    },
+    "and": {
+      "meaning": "與；和"
+    },
+    "annual": {
+      "meaning": "每年的；年度的"
+    },
+    "are": {
+      "meaning": "是；正（複數現在式）"
+    },
+    "argue": {
+      "meaning": "主張；論證"
+    },
+    "around": {
+      "meaning": "大約"
+    },
+    "as": {
+      "meaning": "隨著；作為"
+    },
+    "associates": {
+      "meaning": "合夥人；公司（名詞複數）"
+    },
+    "at": {
+      "meaning": "在（時間或狀態）"
+    },
+    "average": {
+      "meaning": "平均的"
+    },
+    "away": {
+      "meaning": "離開；遠離"
+    },
+    "base": {
+      "meaning": "基礎；根基"
+    },
+    "bbc": {
+      "meaning": "英國廣播公司"
+    },
+    "bbc's": {
+      "meaning": "英國廣播公司的（所有格）"
+    },
+    "be": {
+      "meaning": "成為；被（原形）"
+    },
+    "been": {
+      "meaning": "已經（be 的過去分詞）"
+    },
+    "before": {
+      "meaning": "在……之前"
+    },
+    "billion": {
+      "meaning": "十億"
+    },
+    "british": {
+      "meaning": "英國的"
+    },
+    "broadcaster": {
+      "meaning": "廣播機構；電視台"
+    },
+    "broadcaster's": {
+      "meaning": "廣播機構的（所有格）"
+    },
+    "broadcasters": {
+      "meaning": "廣播機構；媒體（複數）"
+    },
+    "budgets": {
+      "meaning": "預算（複數）"
+    },
+    "by": {
+      "meaning": "到……為止；由"
+    },
+    "catch-up": {
+      "meaning": "隨選回看（節目）"
+    },
+    "change": {
+      "meaning": "變革；改變"
+    },
+    "changes": {
+      "meaning": "變化；變遷（複數）"
+    },
+    "channels": {
+      "meaning": "頻道（複數）"
+    },
+    "charge": {
+      "meaning": "收費；費用"
+    },
+    "charter": {
+      "meaning": "特許狀；憲章"
+    },
+    "commercial": {
+      "meaning": "商業的"
+    },
+    "companies": {
+      "meaning": "公司；企業（複數）"
+    },
+    "concern": {
+      "meaning": "擔憂；關切"
+    },
+    "considering": {
+      "meaning": "考慮（現在分詞）"
+    },
+    "consultancy": {
+      "meaning": "顧問公司"
+    },
+    "consumers": {
+      "meaning": "消費者（複數）"
+    },
+    "continues": {
+      "meaning": "持續（第三人稱單數）"
+    },
+    "costs": {
+      "meaning": "成本；費用（複數）"
+    },
+    "could": {
+      "meaning": "可能（can 的過去式／委婉語氣）"
+    },
+    "counter": {
+      "meaning": "反駁；回應"
+    },
+    "critics": {
+      "meaning": "批評者（複數）"
+    },
+    "culture": {
+      "meaning": "文化"
+    },
+    "current": {
+      "meaning": "現行的；目前的"
+    },
+    "cut": {
+      "meaning": "刪減；削減"
+    },
+    "cuts": {
+      "meaning": "刪減；裁減（複數）"
+    },
+    "daily": {
+      "meaning": "每日的"
+    },
+    "debate": {
+      "meaning": "辯論；爭論"
+    },
+    "decisions": {
+      "meaning": "決定（複數）"
+    },
+    "decline": {
+      "meaning": "下滑；衰退"
+    },
+    "digital": {
+      "meaning": "數位的"
+    },
+    "disney": {
+      "meaning": "迪士尼（公司名）"
+    },
+    "domestic": {
+      "meaning": "本土的；國內的"
+    },
+    "drama": {
+      "meaning": "戲劇"
+    },
+    "drives": {
+      "meaning": "驅使；迫使（第三人稱單數）"
+    },
+    "drop": {
+      "meaning": "下降；滑落"
+    },
+    "earlier": {
+      "meaning": "較早期的"
+    },
+    "education": {
+      "meaning": "教育"
+    },
+    "end": {
+      "meaning": "結束；年底"
+    },
+    "entertainment": {
+      "meaning": "娛樂"
+    },
+    "even": {
+      "meaning": "甚至"
+    },
+    "every": {
+      "meaning": "每一個"
+    },
+    "exempt": {
+      "meaning": "免除的；豁免的"
+    },
+    "existing": {
+      "meaning": "現行的；既有的"
+    },
+    "expected": {
+      "meaning": "預期的；預料的"
+    },
+    "explain": {
+      "meaning": "解釋"
+    },
+    "extending": {
+      "meaning": "擴大；延伸（動名詞）"
+    },
+    "falling": {
+      "meaning": "下滑的；下降的"
+    },
+    "fee": {
+      "meaning": "費用"
+    },
+    "fees": {
+      "meaning": "費用（複數）"
+    },
+    "fewer": {
+      "meaning": "更少的（可數）"
+    },
+    "fierce": {
+      "meaning": "激烈的"
+    },
+    "final": {
+      "meaning": "最終的"
+    },
+    "finance": {
+      "meaning": "資助；為……提供資金"
+    },
+    "financial": {
+      "meaning": "財務的"
+    },
+    "for": {
+      "meaning": "為了；給；對……而言"
+    },
+    "forced": {
+      "meaning": "迫使（過去分詞）"
+    },
+    "forces": {
+      "meaning": "迫使（第三人稱單數）"
+    },
+    "forecast": {
+      "meaning": "預估；預測"
+    },
+    "formal": {
+      "meaning": "正式的"
+    },
+    "freezes": {
+      "meaning": "凍結；凍漲（複數）"
+    },
+    "from": {
+      "meaning": "從……"
+    },
+    "funded": {
+      "meaning": "資助（過去分詞）"
+    },
+    "funding": {
+      "meaning": "資金；資助"
+    },
+    "global": {
+      "meaning": "全球的"
+    },
+    "growing": {
+      "meaning": "日益增加的"
+    },
+    "half": {
+      "meaning": "一半"
+    },
+    "halve": {
+      "meaning": "減半"
+    },
+    "have": {
+      "meaning": "有；已經（助動詞）"
+    },
+    "household": {
+      "meaning": "家戶的；家庭的"
+    },
+    "households": {
+      "meaning": "家庭；家戶（複數）"
+    },
+    "how": {
+      "meaning": "如何"
+    },
+    "however": {
+      "meaning": "然而"
+    },
+    "ideas": {
+      "meaning": "構想；想法（複數）"
+    },
+    "if": {
+      "meaning": "如果"
+    },
+    "impossible": {
+      "meaning": "不可能的"
+    },
+    "in": {
+      "meaning": "在……之中；處於"
+    },
+    "income": {
+      "meaning": "收入"
+    },
+    "independent": {
+      "meaning": "獨立的"
+    },
+    "indicate": {
+      "meaning": "顯示；指出"
+    },
+    "infrastructure": {
+      "meaning": "基礎設施"
+    },
+    "is": {
+      "meaning": "是（第三人稱單數）"
+    },
+    "journalism": {
+      "meaning": "新聞業；新聞報導"
+    },
+    "just": {
+      "meaning": "僅僅"
+    },
+    "last": {
+      "meaning": "上一個；過去的"
+    },
+    "late": {
+      "meaning": "晚期的；下旬的"
+    },
+    "levy": {
+      "meaning": "徵收的費用；稅費"
+    },
+    "licence": {
+      "meaning": "執照（英式拼法）"
+    },
+    "likely": {
+      "meaning": "很可能"
+    },
+    "lisa": {
+      "meaning": "麗莎（人名）"
+    },
+    "live": {
+      "meaning": "直播的；現場的"
+    },
+    "locked": {
+      "meaning": "鎖住；陷入（過去分詞）"
+    },
+    "long-standing": {
+      "meaning": "長期以來的"
+    },
+    "long-term": {
+      "meaning": "長期的"
+    },
+    "lucy": {
+      "meaning": "露西（人名）"
+    },
+    "major": {
+      "meaning": "主要的；大型的"
+    },
+    "meanwhile": {
+      "meaning": "與此同時"
+    },
+    "media": {
+      "meaning": "媒體"
+    },
+    "ministers": {
+      "meaning": "部長們（複數）"
+    },
+    "minutes": {
+      "meaning": "分鐘（複數）"
+    },
+    "model": {
+      "meaning": "模式；制度"
+    },
+    "month": {
+      "meaning": "月"
+    },
+    "monthly": {
+      "meaning": "每月的"
+    },
+    "more": {
+      "meaning": "更多的"
+    },
+    "nandy": {
+      "meaning": "南迪（姓氏）"
+    },
+    "national": {
+      "meaning": "國家的"
+    },
+    "need": {
+      "meaning": "需要；必要性"
+    },
+    "netflix": {
+      "meaning": "網飛（串流平台名）"
+    },
+    "never": {
+      "meaning": "從未"
+    },
+    "news": {
+      "meaning": "新聞"
+    },
+    "next": {
+      "meaning": "下一個"
+    },
+    "no": {
+      "meaning": "沒有"
+    },
+    "november": {
+      "meaning": "十一月"
+    },
+    "of": {
+      "meaning": "的（介系詞）"
+    },
+    "ohlbaum": {
+      "meaning": "奧爾鮑姆（公司名）"
+    },
+    "oliver": {
+      "meaning": "奧利佛（公司名）"
+    },
+    "on": {
+      "meaning": "在……上"
+    },
+    "online": {
+      "meaning": "線上的"
+    },
+    "only": {
+      "meaning": "只有；僅僅"
+    },
+    "opted": {
+      "meaning": "選擇（過去式）"
+    },
+    "options": {
+      "meaning": "選項；方案（複數）"
+    },
+    "or": {
+      "meaning": "或者"
+    },
+    "original": {
+      "meaning": "原創的"
+    },
+    "out": {
+      "meaning": "退出；在外（與 opt/rule 連用）"
+    },
+    "overtake": {
+      "meaning": "超越；趕過"
+    },
+    "painful": {
+      "meaning": "痛苦的；艱難的"
+    },
+    "part": {
+      "meaning": "一部分"
+    },
+    "pass": {
+      "meaning": "通過"
+    },
+    "pay": {
+      "meaning": "支付；繳納"
+    },
+    "per": {
+      "meaning": "每"
+    },
+    "percent": {
+      "meaning": "百分比"
+    },
+    "person": {
+      "meaning": "人；個人"
+    },
+    "platforms": {
+      "meaning": "平台（複數）"
+    },
+    "plus": {
+      "meaning": "加（此處為品牌名稱一部分）"
+    },
+    "policy": {
+      "meaning": "政策"
+    },
+    "politically": {
+      "meaning": "在政治上"
+    },
+    "possible": {
+      "meaning": "可能的；潛在的"
+    },
+    "pounds": {
+      "meaning": "英鎊（複數）"
+    },
+    "powell": {
+      "meaning": "鮑威爾（姓氏）"
+    },
+    "preparing": {
+      "meaning": "準備（現在分詞）"
+    },
+    "present": {
+      "meaning": "目前；現在"
+    },
+    "previous": {
+      "meaning": "先前的；過去的"
+    },
+    "prime": {
+      "meaning": "主要的（此處為品牌名稱一部分）"
+    },
+    "production": {
+      "meaning": "製作；生產"
+    },
+    "programmes": {
+      "meaning": "節目（英式拼法複數）"
+    },
+    "projects": {
+      "meaning": "預測；推估（第三人稱單數）"
+    },
+    "proposals": {
+      "meaning": "提案（複數）"
+    },
+    "public": {
+      "meaning": "公共的"
+    },
+    "publish": {
+      "meaning": "公布；發表"
+    },
+    "question": {
+      "meaning": "質疑；詢問"
+    },
+    "radio": {
+      "meaning": "廣播"
+    },
+    "rapid": {
+      "meaning": "快速的"
+    },
+    "reaches": {
+      "meaning": "觸及（第三人稱單數）"
+    },
+    "real-term": {
+      "meaning": "實質的（扣除通膨後）"
+    },
+    "reflects": {
+      "meaning": "反映（第三人稱單數）"
+    },
+    "reliable": {
+      "meaning": "可靠的"
+    },
+    "remain": {
+      "meaning": "維持；保持"
+    },
+    "report": {
+      "meaning": "報告"
+    },
+    "reported": {
+      "meaning": "報導的；披露的（過去分詞）"
+    },
+    "reportedly": {
+      "meaning": "據報導"
+    },
+    "reports": {
+      "meaning": "報導（複數）"
+    },
+    "required": {
+      "meaning": "被要求的（過去分詞）"
+    },
+    "reset": {
+      "meaning": "重設（智庫名稱一部分）"
+    },
+    "residents": {
+      "meaning": "居民（複數）"
+    },
+    "revenue": {
+      "meaning": "營收；收入"
+    },
+    "rising": {
+      "meaning": "上升的"
+    },
+    "roughly": {
+      "meaning": "大約"
+    },
+    "ruled": {
+      "meaning": "排除（rule out 的過去分詞）"
+    },
+    "rules": {
+      "meaning": "規定；規則（複數）"
+    },
+    "screens": {
+      "meaning": "螢幕（複數）"
+    },
+    "secretary": {
+      "meaning": "大臣；部長"
+    },
+    "secure": {
+      "meaning": "確保；獲得"
+    },
+    "service": {
+      "meaning": "服務"
+    },
+    "sets": {
+      "meaning": "電視機；裝置（複數）"
+    },
+    "shift": {
+      "meaning": "轉變；轉向"
+    },
+    "short-video": {
+      "meaning": "短影音的"
+    },
+    "should": {
+      "meaning": "應該"
+    },
+    "spark": {
+      "meaning": "引發；觸發"
+    },
+    "spiral": {
+      "meaning": "螺旋；惡性循環"
+    },
+    "staff": {
+      "meaning": "員工；人力"
+    },
+    "still": {
+      "meaning": "仍然"
+    },
+    "storytelling": {
+      "meaning": "敘事；節目製作"
+    },
+    "streaming": {
+      "meaning": "串流的"
+    },
+    "stressing": {
+      "meaning": "強調（現在分詞）"
+    },
+    "study": {
+      "meaning": "研究"
+    },
+    "subscribe": {
+      "meaning": "訂閱"
+    },
+    "subscribers": {
+      "meaning": "訂閱戶（複數）"
+    },
+    "subscription": {
+      "meaning": "訂閱（名詞）"
+    },
+    "such": {
+      "meaning": "例如（與 as 連用）"
+    },
+    "supporters": {
+      "meaning": "支持者（複數）"
+    },
+    "sustainability": {
+      "meaning": "永續性"
+    },
+    "taken": {
+      "meaning": "採取；做出（過去分詞）"
+    },
+    "tech": {
+      "meaning": "科技（智庫名稱一部分）"
+    },
+    "television": {
+      "meaning": "電視"
+    },
+    "ten-year": {
+      "meaning": "十年的"
+    },
+    "than": {
+      "meaning": "比（比較級）"
+    },
+    "that": {
+      "meaning": "那個；引導子句的連接詞"
+    },
+    "the": {
+      "meaning": "這個（定冠詞）"
+    },
+    "they": {
+      "meaning": "他們"
+    },
+    "thinktank": {
+      "meaning": "智庫"
+    },
+    "this": {
+      "meaning": "這個"
+    },
+    "to": {
+      "meaning": "向；去；不定詞記號"
+    },
+    "told": {
+      "meaning": "告訴（過去式）"
+    },
+    "traditional": {
+      "meaning": "傳統的"
+    },
+    "treasury": {
+      "meaning": "財政部（英國）"
+    },
+    "turn": {
+      "meaning": "轉變（in turn 表進而）"
+    },
+    "uk": {
+      "meaning": "英國"
+    },
+    "unchanged": {
+      "meaning": "不變的"
+    },
+    "under": {
+      "meaning": "根據；在……之下"
+    },
+    "universal": {
+      "meaning": "普及的；全民的"
+    },
+    "up": {
+      "meaning": "上升；高於"
+    },
+    "use": {
+      "meaning": "使用"
+    },
+    "video": {
+      "meaning": "影音；視訊"
+    },
+    "viewers": {
+      "meaning": "觀眾（複數）"
+    },
+    "viewing": {
+      "meaning": "收看；收視"
+    },
+    "vital": {
+      "meaning": "至關重要的"
+    },
+    "warned": {
+      "meaning": "警告（過去式）"
+    },
+    "watch": {
+      "meaning": "觀看；收看"
+    },
+    "weakened": {
+      "meaning": "削弱（過去分詞）"
+    },
+    "websites": {
+      "meaning": "網站（複數）"
+    },
+    "were": {
+      "meaning": "被；是（複數過去式）"
+    },
+    "when": {
+      "meaning": "當……時"
+    },
+    "which": {
+      "meaning": "這件事（關係代名詞）"
+    },
+    "while": {
+      "meaning": "同時；雖然"
+    },
+    "who": {
+      "meaning": "誰；關係代名詞（指人）"
+    },
+    "why": {
+      "meaning": "為什麼"
+    },
+    "will": {
+      "meaning": "將會"
+    },
+    "would": {
+      "meaning": "將會（推測或條件語氣）"
+    },
+    "year": {
+      "meaning": "年"
+    },
+    "yet": {
+      "meaning": "尚未"
+    },
+    "youtube": {
+      "meaning": "YouTube（影音平台名）"
+    }
+  },
+  "quiz": [
+    {
+      "question": "What is the main purpose of the UK government's reported proposals on the BBC licence fee?",
+      "choices": [
+        {
+          "text": "To replace all streaming platforms with a single public service",
+          "explanation": "文中並未提到要以單一公共服務取代所有串流平台，而是討論將執照費擴及串流訂閱戶。"
+        },
+        {
+          "text": "To address falling licence fee revenue by expanding who pays it",
+          "explanation": "報導指出因傳統電視收視與執照費收入下滑，政府正考慮要求主要串流訂閱戶也繳納執照費以維持財務永續。"
+        },
+        {
+          "text": "To eliminate all fees for households that watch live television",
+          "explanation": "現行規定即為收看直播電視者須繳費，提案是擴大收費對象而非全面免除。"
+        },
+        {
+          "text": "To charge short-video creators for using BBC radio content",
+          "explanation": "第四段明確指出短影音平台與廣播網站預期仍會獲得免徵。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第一段說明政府考慮要求主要串流平台訂閱戶繳納年度執照費，第二與第三段則解釋現行收入下滑與惡性循環的背景，因此提案主旨是透過擴大收費對象來因應收入萎縮。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "households that subscribe to major streaming platforms such as Netflix, Amazon Prime Video, and Disney Plus could be required to pay the annual licence fee even if they never watch BBC channels."
+        },
+        {
+          "paragraph": 3,
+          "quote": "Analysts explain that falling income forces the broadcaster to cut budgets for original drama and news, which in turn drives more viewers away."
+        }
+      ]
+    },
+    {
+      "question": "According to the Oliver and Ohlbaum Associates study, what is projected to happen if the current rules stay the same?",
+      "choices": [
+        {
+          "text": "More than half of UK households will stop paying the fee by 2034.",
+          "explanation": "第三段指出若現行規定不變，2034年前繳費家庭將不到一半，等同超過半數家庭不再繳納。"
+        },
+        {
+          "text": "BBC real-term revenue will rise to 3.8 billion pounds by 2038.",
+          "explanation": "3.8 billion pounds 是下滑前的基準水準，研究預測至2038年實質收入將跌至僅 1.6 billion pounds。"
+        },
+        {
+          "text": "Non-payment rates will return to their 2015 level of 9 percent.",
+          "explanation": "第二段顯示未繳費比例已從2015年的約9%升至去年的約23%，並非回落。"
+        },
+        {
+          "text": "The BBC will stop producing news and radio websites by 2026.",
+          "explanation": "文中僅提到預算刪減影響原創戲劇與新聞製作，並未預言2026年停辦新聞與廣播網站。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "第三段明確指出「fewer than half of British households will pay the licence fee by 2034」，換言之超過一半的家庭將不再繳納該費用。",
+      "evidence": [
+        {
+          "paragraph": 2,
+          "quote": "Around 23 percent of households opted out last year, up from roughly 9 percent in 2015."
+        },
+        {
+          "paragraph": 3,
+          "quote": "if current rules remain unchanged, fewer than half of British households will pay the licence fee by 2034."
+        }
+      ]
+    },
+    {
+      "question": "What can be inferred about the government's position as of late November 2026?",
+      "choices": [
+        {
+          "text": "Ministers have already signed a final law requiring Netflix users to pay.",
+          "explanation": "第四段引述教育大臣說法指出目前尚未做出任何最終決定。"
+        },
+        {
+          "text": "The government plans to exclude short-video platforms from the proposed fee.",
+          "explanation": "第四段指出短影音平台很可能會繼續免徵，且正式方案仍在準備公布階段。"
+        },
+        {
+          "text": "Both critics and tech companies strongly support adding the fee to monthly bills.",
+          "explanation": "第五段指出將收費擴及串流訂閱戶預料將引發消費者與科技企業的激烈爭論，並非一致支持。"
+        },
+        {
+          "text": "The BBC's next ten-year charter has already been cancelled due to budget cuts.",
+          "explanation": "第四段說明正式資金方案預計作為下一個十年特許狀的一環公布，並未取消。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第四段說明正式方案尚未定案，但報導指出短影音平台及廣播、新聞網站很可能維持豁免，且選項中只有此項與原文一致。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "British ministers are considering a major change to how the BBC is funded, as traditional television viewing continues to decline."
+        },
+        {
+          "paragraph": 4,
+          "quote": "Reports indicate that short-video platforms and BBC radio or news websites would likely remain exempt from the fee."
+        }
+      ]
+    }
+  ]
+}
