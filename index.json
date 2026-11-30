@@ -2,6 +2,12 @@
   "version": 1,
   "articles": [
     {
+      "date": "2026-12-01",
+      "title": "Former UK Minister Urges Urgent Shift in National AI Strategy",
+      "topic": "科技業新聞",
+      "sha256": "ee3997ef2e3417ccb5ebd218118472c427cd2a9eab93bd0ae53b5800853efd70"
+    },
+    {
       "date": "2026-11-30",
       "title": "UK Weighs Extending BBC Licence Fee to Streaming Subscribers",
       "topic": "國際時事",

@@ -1,0 +1,1218 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "level": "B2",
+  "title": "Former UK Minister Urges Urgent Shift in National AI Strategy",
+  "topic": "科技業新聞",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "Former British technology secretary Liz Kendall ",
+        "zh": "前英國科技大臣麗茲坎道爾"
+      },
+      {
+        "en": "warned on November 30, 2026, ",
+        "zh": "於2026年11月30日發出警告，"
+      },
+      {
+        "en": "that Prime Minister Andy Burnham's government ",
+        "zh": "指出首相安迪伯納姆的政府"
+      },
+      {
+        "en": "risks falling behind on artificial intelligence. ",
+        "zh": "在人工智慧發展上面臨落後風險。"
+      },
+      {
+        "en": "In an article published on her Substack page, ",
+        "zh": "在她發表於Substack專頁的文章中，"
+      },
+      {
+        "en": "which marked her first major intervention since leaving office, ",
+        "zh": "這也是她卸任後首次公開發表的重大政策建言，"
+      },
+      {
+        "en": "Kendall argued that the United Kingdom must treat AI ",
+        "zh": "坎道爾主張英國必須將人工智慧視為"
+      },
+      {
+        "en": "as an urgent top priority ",
+        "zh": "刻不容緩的首要優先事項，"
+      },
+      {
+        "en": "to protect British jobs, public safety, and economic competitiveness.",
+        "zh": "以保護英國就業、公共安全與經濟競爭力。"
+      }
+    ],
+    [
+      {
+        "en": "Kendall previously led the Department for Science, ",
+        "zh": "坎道爾此前曾領導科學、創新"
+      },
+      {
+        "en": "Innovation and Technology, ",
+        "zh": "與科技部，"
+      },
+      {
+        "en": "which Burnham abolished after replacing Keir Starmer. ",
+        "zh": "該部門在伯納姆接替施凱爾後遭到裁撤。"
+      },
+      {
+        "en": "She noted that although AI minister Kanishka Narayan ",
+        "zh": "她指出，儘管人工智慧部長卡尼什卡納拉揚"
+      },
+      {
+        "en": "still attends cabinet meetings, ",
+        "zh": "仍列席內閣會議，"
+      },
+      {
+        "en": "his work is hampered without a dedicated department ",
+        "zh": "但在缺乏專責部會的情況下，"
+      },
+      {
+        "en": "to drive policy across Whitehall. ",
+        "zh": "跨部會推動政策的工作仍受掣肘。"
+      },
+      {
+        "en": "To close this leadership gap, ",
+        "zh": "為彌補這項領導缺口，"
+      },
+      {
+        "en": "she proposed assigning an AI minister ",
+        "zh": "她提議在每一個政府部門"
+      },
+      {
+        "en": "to every government department ",
+        "zh": "都設置一名人工智慧部長，"
+      },
+      {
+        "en": "so that opportunities and risks receive sustained attention.",
+        "zh": "使產業契機與潛在風險都能獲得持續關注。"
+      }
+    ],
+    [
+      {
+        "en": "Funding for domestic technology firms ",
+        "zh": "本土科技企業的資金支持"
+      },
+      {
+        "en": "formed another central theme of her critique. ",
+        "zh": "構成了她批評的另一項核心主軸。"
+      },
+      {
+        "en": "Kendall pointed out that the UK's 500 million pound ",
+        "zh": "坎道爾指出，英國規模五億英鎊的"
+      },
+      {
+        "en": "Sovereign AI fund for start-ups ",
+        "zh": "主權人工智慧新創基金，"
+      },
+      {
+        "en": "is dwarfed by US spending of 194 billion dollars, ",
+        "zh": "與美國高達1,940億美元的投入相比顯得微不足道，"
+      },
+      {
+        "en": "which equals nearly six times the combined total ",
+        "zh": "該金額幾乎是英國與歐盟總和的"
+      },
+      {
+        "en": "of Britain and the European Union. ",
+        "zh": "六倍之多。"
+      },
+      {
+        "en": "She also saw sharp disparity at home, ",
+        "zh": "她同時指出英國國內資源配置存在明顯落差，"
+      },
+      {
+        "en": "contrasting the modest AI budget ",
+        "zh": "將這筆有限的人工智慧預算"
+      },
+      {
+        "en": "with a six billion pound package ",
+        "zh": "與一項六十億英鎊的方案作對比，"
+      },
+      {
+        "en": "recently announced for British shipbuilding ",
+        "zh": "該方案近期剛於工黨大會宣布用於支持英國造船業，"
+      },
+      {
+        "en": "by John Healey at the Labour conference, ",
+        "zh": "由約翰希利所公布，"
+      },
+      {
+        "en": "and arguing that AI is equally vital ",
+        "zh": "並主張人工智慧對於新工業時代而言"
+      },
+      {
+        "en": "for a new age of industrialisation.",
+        "zh": "具有同樣關鍵的地位。"
+      }
+    ],
+    [
+      {
+        "en": "Beyond investment figures, Kendall urged ministers ",
+        "zh": "除了投資數字外，坎道爾敦促內閣部長們"
+      },
+      {
+        "en": "to examine how automation affects young workers ",
+        "zh": "深入檢視自動化如何影響年輕勞工"
+      },
+      {
+        "en": "who are not in employment, education, or training, ",
+        "zh": "（特別是未在職、未就學也未受訓的青年族群），"
+      },
+      {
+        "en": "a concern she felt received limited recognition ",
+        "zh": "她認為這項隱憂在近期審查報告中"
+      },
+      {
+        "en": "in Alan Milburn's recent review. ",
+        "zh": "僅獲得有限的重視（即艾倫米爾本主導的報告）。"
+      },
+      {
+        "en": "She warned that waiting until Britain hosts ",
+        "zh": "她警告，若等到英國明年十一月"
+      },
+      {
+        "en": "the G20 summit in Manchester next November ",
+        "zh": "在曼徹斯特主辦二十國集團高峰會才行動，"
+      },
+      {
+        "en": "would leave the country dangerously behind, ",
+        "zh": "將使國家陷入危險的落後處境，"
+      },
+      {
+        "en": "especially when frontier companies themselves ",
+        "zh": "特別是連尖端企業本身"
+      },
+      {
+        "en": "are calling for urgent action. ",
+        "zh": "都正在呼籲立即採取行動。"
+      },
+      {
+        "en": "Because rapid advances in self-improving models ",
+        "zh": "由於具備自我改進能力的模型正快速推進，"
+      },
+      {
+        "en": "could arrive within years, ",
+        "zh": "可能在數年內問世，"
+      },
+      {
+        "en": "she said governments must commit ",
+        "zh": "她表示各國政府必須承諾"
+      },
+      {
+        "en": "to ensuring humans remain in control.",
+        "zh": "確保人類始終掌握控制權。"
+      }
+    ],
+    [
+      {
+        "en": "Kendall also cautioned against relying solely ",
+        "zh": "坎道爾同時提醒，切勿單純依賴"
+      },
+      {
+        "en": "on domestic laws to manage frontier risks. ",
+        "zh": "國內法規來控管尖端模型的風險。"
+      },
+      {
+        "en": "Since the most powerful AI systems ",
+        "zh": "由於最強大的人工智慧系統"
+      },
+      {
+        "en": "are being built in the United States and China, ",
+        "zh": "正於美國與中國研發建置，"
+      },
+      {
+        "en": "severe harms could easily cross borders from abroad. ",
+        "zh": "重大危害很可能會從境外輕易跨越國界。"
+      },
+      {
+        "en": "Therefore, she stressed that Britain cannot secure ",
+        "zh": "因此，她強調英國無法僅靠本國立法"
+      },
+      {
+        "en": "a safer future through national rules alone, ",
+        "zh": "就確保更安全的未來，"
+      },
+      {
+        "en": "and called for urgent international agreements ",
+        "zh": "並呼籲立即展開國際協商與協議，"
+      },
+      {
+        "en": "on AI development speed and global safety standards.",
+        "zh": "針對人工智慧研發速度與全球安全標準建立共識。"
+      }
+    ],
+    [
+      {
+        "en": "Her remarks highlight a broader challenge ",
+        "zh": "她的這番發言凸顯出一個更廣泛的挑戰，"
+      },
+      {
+        "en": "facing governments across Europe and beyond. ",
+        "zh": "即歐洲及其他地區各國政府所面臨的考驗。"
+      },
+      {
+        "en": "Policymakers must decide how to support local research ",
+        "zh": "決策者必須決定如何支持本土研究"
+      },
+      {
+        "en": "and prepare workers for rapid technological change, ",
+        "zh": "並協助勞工為快速的科技變革做好準備，"
+      },
+      {
+        "en": "while still building practical rules ",
+        "zh": "同時仍需建立務實的規範，"
+      },
+      {
+        "en": "that address cross-border security concerns ",
+        "zh": "以因應跨境安全疑慮"
+      },
+      {
+        "en": "before advanced systems outpace public oversight.",
+        "zh": "在先進系統超越公共監督能力之前。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {
+      "meaning": "一個（不定冠詞）"
+    },
+    "abolished": {
+      "meaning": "廢除；裁撤（過去式）"
+    },
+    "abroad": {
+      "meaning": "在國外；從海外"
+    },
+    "across": {
+      "meaning": "跨過；遍及"
+    },
+    "action": {
+      "meaning": "行動"
+    },
+    "address": {
+      "meaning": "處理；因應"
+    },
+    "advanced": {
+      "meaning": "先進的；高階的"
+    },
+    "advances": {
+      "meaning": "進展；進步（複數）"
+    },
+    "affects": {
+      "meaning": "影響（第三人稱單數）"
+    },
+    "after": {
+      "meaning": "在……之後"
+    },
+    "against": {
+      "meaning": "反對；防範"
+    },
+    "age": {
+      "meaning": "時代"
+    },
+    "agreements": {
+      "meaning": "協議；協定（複數）"
+    },
+    "ai": {
+      "meaning": "人工智慧（縮寫）"
+    },
+    "alan": {
+      "meaning": "艾倫（人名）"
+    },
+    "alone": {
+      "meaning": "單獨地；僅僅"
+    },
+    "also": {
+      "meaning": "也；同樣"
+    },
+    "although": {
+      "meaning": "雖然；儘管"
+    },
+    "an": {
+      "meaning": "一個（用於母音開頭字前）"
+    },
+    "and": {
+      "meaning": "與；和"
+    },
+    "andy": {
+      "meaning": "安迪（人名）"
+    },
+    "announced": {
+      "meaning": "宣布（過去分詞）"
+    },
+    "another": {
+      "meaning": "另一個"
+    },
+    "are": {
+      "meaning": "是；正在（複數現在式）"
+    },
+    "argued": {
+      "meaning": "主張；論證（過去式）"
+    },
+    "arguing": {
+      "meaning": "主張；論證（現在分詞）"
+    },
+    "arrive": {
+      "meaning": "到達；出現"
+    },
+    "article": {
+      "meaning": "文章"
+    },
+    "artificial": {
+      "meaning": "人工的"
+    },
+    "as": {
+      "meaning": "作為；如同"
+    },
+    "assigning": {
+      "meaning": "指派；分配（動名詞）"
+    },
+    "at": {
+      "meaning": "在……（地點／場合）"
+    },
+    "attends": {
+      "meaning": "出席；參加（第三人稱單數）"
+    },
+    "attention": {
+      "meaning": "關注；注意"
+    },
+    "automation": {
+      "meaning": "自動化"
+    },
+    "because": {
+      "meaning": "因為"
+    },
+    "before": {
+      "meaning": "在……之前"
+    },
+    "behind": {
+      "meaning": "落後；在後面"
+    },
+    "being": {
+      "meaning": "正在被（be 的現在分詞）"
+    },
+    "beyond": {
+      "meaning": "除了……之外；超越"
+    },
+    "billion": {
+      "meaning": "十億"
+    },
+    "borders": {
+      "meaning": "邊界；國界（複數）"
+    },
+    "britain": {
+      "meaning": "英國；不列顛"
+    },
+    "british": {
+      "meaning": "英國的"
+    },
+    "broader": {
+      "meaning": "更廣泛的"
+    },
+    "budget": {
+      "meaning": "預算"
+    },
+    "building": {
+      "meaning": "建立；建構（動名詞）"
+    },
+    "built": {
+      "meaning": "建造；開發（過去分詞）"
+    },
+    "burnham": {
+      "meaning": "伯納姆（姓氏）"
+    },
+    "burnham's": {
+      "meaning": "伯納姆的（所有格）"
+    },
+    "by": {
+      "meaning": "被；由"
+    },
+    "cabinet": {
+      "meaning": "內閣"
+    },
+    "called": {
+      "meaning": "呼籲（過去式）"
+    },
+    "calling": {
+      "meaning": "呼籲（現在分詞）"
+    },
+    "cannot": {
+      "meaning": "不能；無法"
+    },
+    "cautioned": {
+      "meaning": "警告；提醒（過去式）"
+    },
+    "central": {
+      "meaning": "核心的；中心的"
+    },
+    "challenge": {
+      "meaning": "挑戰；考驗"
+    },
+    "change": {
+      "meaning": "變革；改變"
+    },
+    "china": {
+      "meaning": "中國"
+    },
+    "close": {
+      "meaning": "縮小；彌補"
+    },
+    "combined": {
+      "meaning": "合併的；總計的"
+    },
+    "commit": {
+      "meaning": "承諾；致力於"
+    },
+    "companies": {
+      "meaning": "企業；公司（複數）"
+    },
+    "competitiveness": {
+      "meaning": "競爭力"
+    },
+    "concern": {
+      "meaning": "擔憂；隱憂"
+    },
+    "concerns": {
+      "meaning": "疑慮；關切事項（複數）"
+    },
+    "conference": {
+      "meaning": "大會；會議"
+    },
+    "contrasting": {
+      "meaning": "對比；比較（現在分詞）"
+    },
+    "control": {
+      "meaning": "控制；掌控"
+    },
+    "could": {
+      "meaning": "可能（can 的過去式／委婉語氣）"
+    },
+    "country": {
+      "meaning": "國家"
+    },
+    "critique": {
+      "meaning": "批評；評論"
+    },
+    "cross": {
+      "meaning": "跨越；越過"
+    },
+    "cross-border": {
+      "meaning": "跨境的"
+    },
+    "dangerously": {
+      "meaning": "危險地"
+    },
+    "decide": {
+      "meaning": "決定"
+    },
+    "dedicated": {
+      "meaning": "專責的；專用的"
+    },
+    "department": {
+      "meaning": "部會；部門"
+    },
+    "development": {
+      "meaning": "發展；研發"
+    },
+    "disparity": {
+      "meaning": "差距；不均"
+    },
+    "dollars": {
+      "meaning": "美元（複數）"
+    },
+    "domestic": {
+      "meaning": "國內的；本土的"
+    },
+    "drive": {
+      "meaning": "推動；驅動"
+    },
+    "dwarfed": {
+      "meaning": "使顯得微不足道（過去分詞）"
+    },
+    "easily": {
+      "meaning": "輕易地"
+    },
+    "economic": {
+      "meaning": "經濟的"
+    },
+    "education": {
+      "meaning": "教育"
+    },
+    "employment": {
+      "meaning": "就業；受僱"
+    },
+    "ensuring": {
+      "meaning": "確保（動名詞）"
+    },
+    "equally": {
+      "meaning": "同樣地"
+    },
+    "equals": {
+      "meaning": "等於；相當於（第三人稱單數）"
+    },
+    "especially": {
+      "meaning": "特別是；尤其是"
+    },
+    "europe": {
+      "meaning": "歐洲"
+    },
+    "european": {
+      "meaning": "歐洲的"
+    },
+    "every": {
+      "meaning": "每一個"
+    },
+    "examine": {
+      "meaning": "檢視；審查"
+    },
+    "facing": {
+      "meaning": "面臨（現在分詞）"
+    },
+    "falling": {
+      "meaning": "落後；下降（動名詞）"
+    },
+    "felt": {
+      "meaning": "認為；感覺（feel 的過去式）"
+    },
+    "figures": {
+      "meaning": "數字；數據（複數）"
+    },
+    "firms": {
+      "meaning": "企業；公司（複數）"
+    },
+    "first": {
+      "meaning": "首次的；第一的"
+    },
+    "for": {
+      "meaning": "為了；對……而言"
+    },
+    "formed": {
+      "meaning": "構成；形成（過去式）"
+    },
+    "former": {
+      "meaning": "前任的"
+    },
+    "from": {
+      "meaning": "從……"
+    },
+    "frontier": {
+      "meaning": "尖端的；前沿的"
+    },
+    "fund": {
+      "meaning": "基金；資金"
+    },
+    "funding": {
+      "meaning": "資金；資助"
+    },
+    "future": {
+      "meaning": "未來"
+    },
+    "g": {
+      "meaning": "二十國集團（G20 的縮寫字母）"
+    },
+    "gap": {
+      "meaning": "缺口；差距"
+    },
+    "global": {
+      "meaning": "全球的"
+    },
+    "government": {
+      "meaning": "政府"
+    },
+    "governments": {
+      "meaning": "各國政府（複數）"
+    },
+    "hampered": {
+      "meaning": "受阻；受到掣肘（過去分詞）"
+    },
+    "harms": {
+      "meaning": "危害；損害（複數）"
+    },
+    "healey": {
+      "meaning": "希利（姓氏）"
+    },
+    "her": {
+      "meaning": "她的"
+    },
+    "highlight": {
+      "meaning": "凸顯；強調"
+    },
+    "his": {
+      "meaning": "他的"
+    },
+    "home": {
+      "meaning": "國內；本土（at home）"
+    },
+    "hosts": {
+      "meaning": "主辦；主持（第三人稱單數）"
+    },
+    "how": {
+      "meaning": "如何"
+    },
+    "humans": {
+      "meaning": "人類（複數）"
+    },
+    "in": {
+      "meaning": "在……之中；處於"
+    },
+    "industrialisation": {
+      "meaning": "工業化（英式拼法）"
+    },
+    "innovation": {
+      "meaning": "創新"
+    },
+    "intelligence": {
+      "meaning": "智慧；情報"
+    },
+    "international": {
+      "meaning": "國際的"
+    },
+    "intervention": {
+      "meaning": "干預；公開建言"
+    },
+    "investment": {
+      "meaning": "投資"
+    },
+    "is": {
+      "meaning": "是（第三人稱單數）"
+    },
+    "jobs": {
+      "meaning": "工作；就業機會（複數）"
+    },
+    "john": {
+      "meaning": "約翰（人名）"
+    },
+    "kanishka": {
+      "meaning": "卡尼什卡（人名）"
+    },
+    "keir": {
+      "meaning": "施凱爾之名（Keir）"
+    },
+    "kendall": {
+      "meaning": "坎道爾（姓氏）"
+    },
+    "kingdom": {
+      "meaning": "王國（United Kingdom）"
+    },
+    "labour": {
+      "meaning": "英國工黨"
+    },
+    "laws": {
+      "meaning": "法律；法規（複數）"
+    },
+    "leadership": {
+      "meaning": "領導；領導力"
+    },
+    "leave": {
+      "meaning": "使處於；留下"
+    },
+    "leaving": {
+      "meaning": "離開；卸任（動名詞）"
+    },
+    "led": {
+      "meaning": "領導（lead 的過去式）"
+    },
+    "limited": {
+      "meaning": "有限的"
+    },
+    "liz": {
+      "meaning": "麗茲（人名）"
+    },
+    "local": {
+      "meaning": "本土的；當地的"
+    },
+    "major": {
+      "meaning": "重大的；主要的"
+    },
+    "manage": {
+      "meaning": "管理；控管"
+    },
+    "manchester": {
+      "meaning": "曼徹斯特（英國城市）"
+    },
+    "marked": {
+      "meaning": "標誌著（過去式）"
+    },
+    "meetings": {
+      "meaning": "會議（複數）"
+    },
+    "milburn's": {
+      "meaning": "米爾本的（所有格）"
+    },
+    "million": {
+      "meaning": "百萬"
+    },
+    "minister": {
+      "meaning": "部長；大臣"
+    },
+    "ministers": {
+      "meaning": "部長們；內閣大臣（複數）"
+    },
+    "models": {
+      "meaning": "模型（複數）"
+    },
+    "modest": {
+      "meaning": "有限的；適度的"
+    },
+    "most": {
+      "meaning": "最"
+    },
+    "must": {
+      "meaning": "必須"
+    },
+    "narayan": {
+      "meaning": "納拉揚（姓氏）"
+    },
+    "national": {
+      "meaning": "國家的"
+    },
+    "nearly": {
+      "meaning": "幾乎；將近"
+    },
+    "new": {
+      "meaning": "新的"
+    },
+    "next": {
+      "meaning": "下一個"
+    },
+    "not": {
+      "meaning": "不；沒有"
+    },
+    "noted": {
+      "meaning": "指出；提到（過去式）"
+    },
+    "november": {
+      "meaning": "十一月"
+    },
+    "of": {
+      "meaning": "的（介系詞）"
+    },
+    "office": {
+      "meaning": "職務；公職"
+    },
+    "on": {
+      "meaning": "在……上；關於"
+    },
+    "opportunities": {
+      "meaning": "機會；契機（複數）"
+    },
+    "or": {
+      "meaning": "或者"
+    },
+    "out": {
+      "meaning": "指出（與 point 連用）"
+    },
+    "outpace": {
+      "meaning": "超越；跑在……前面"
+    },
+    "oversight": {
+      "meaning": "監督；監管"
+    },
+    "package": {
+      "meaning": "方案；一攬子計畫"
+    },
+    "page": {
+      "meaning": "專頁；頁面"
+    },
+    "pointed": {
+      "meaning": "指出（point out 的過去式）"
+    },
+    "policy": {
+      "meaning": "政策"
+    },
+    "policymakers": {
+      "meaning": "決策者（複數）"
+    },
+    "pound": {
+      "meaning": "英鎊"
+    },
+    "powerful": {
+      "meaning": "強大的"
+    },
+    "practical": {
+      "meaning": "務實的；實際可行的"
+    },
+    "prepare": {
+      "meaning": "準備；使做好準備"
+    },
+    "previously": {
+      "meaning": "此前；先前"
+    },
+    "prime": {
+      "meaning": "首長的；主要的"
+    },
+    "priority": {
+      "meaning": "優先事項"
+    },
+    "proposed": {
+      "meaning": "提議（過去式）"
+    },
+    "protect": {
+      "meaning": "保護"
+    },
+    "public": {
+      "meaning": "公共的"
+    },
+    "published": {
+      "meaning": "發表的；公布的（過去分詞）"
+    },
+    "rapid": {
+      "meaning": "快速的"
+    },
+    "receive": {
+      "meaning": "獲得；受到"
+    },
+    "received": {
+      "meaning": "獲得；受到（過去式）"
+    },
+    "recent": {
+      "meaning": "近期的"
+    },
+    "recently": {
+      "meaning": "近期；最近"
+    },
+    "recognition": {
+      "meaning": "重視；認可"
+    },
+    "relying": {
+      "meaning": "依賴（動名詞）"
+    },
+    "remain": {
+      "meaning": "維持；保持"
+    },
+    "remarks": {
+      "meaning": "發言；評論（複數）"
+    },
+    "replacing": {
+      "meaning": "接替；取代（動名詞）"
+    },
+    "research": {
+      "meaning": "研究"
+    },
+    "review": {
+      "meaning": "審查報告"
+    },
+    "risks": {
+      "meaning": "面臨風險（第三人稱單數）；風險（複數）"
+    },
+    "rules": {
+      "meaning": "規定；法規（複數）"
+    },
+    "safer": {
+      "meaning": "更安全的"
+    },
+    "safety": {
+      "meaning": "安全"
+    },
+    "said": {
+      "meaning": "說；表示（過去式）"
+    },
+    "saw": {
+      "meaning": "看到；指出（see 的過去式）"
+    },
+    "science": {
+      "meaning": "科學"
+    },
+    "secretary": {
+      "meaning": "大臣；部長"
+    },
+    "secure": {
+      "meaning": "確保；獲得"
+    },
+    "security": {
+      "meaning": "安全；資安"
+    },
+    "self-improving": {
+      "meaning": "自我改進的"
+    },
+    "severe": {
+      "meaning": "嚴重的"
+    },
+    "sharp": {
+      "meaning": "明顯的；急劇的"
+    },
+    "she": {
+      "meaning": "她"
+    },
+    "shipbuilding": {
+      "meaning": "造船業"
+    },
+    "since": {
+      "meaning": "因為；自從"
+    },
+    "six": {
+      "meaning": "六"
+    },
+    "so": {
+      "meaning": "以便；因此"
+    },
+    "solely": {
+      "meaning": "僅僅；單純地"
+    },
+    "sovereign": {
+      "meaning": "主權的"
+    },
+    "speed": {
+      "meaning": "速度"
+    },
+    "spending": {
+      "meaning": "支出；投入"
+    },
+    "standards": {
+      "meaning": "標準（複數）"
+    },
+    "starmer": {
+      "meaning": "施凱爾（姓氏）"
+    },
+    "start-ups": {
+      "meaning": "新創企業（複數）"
+    },
+    "states": {
+      "meaning": "美國（United States）"
+    },
+    "still": {
+      "meaning": "仍然"
+    },
+    "stressed": {
+      "meaning": "強調（過去式）"
+    },
+    "substack": {
+      "meaning": "Substack（寫作與電子報平台）"
+    },
+    "summit": {
+      "meaning": "高峰會"
+    },
+    "support": {
+      "meaning": "支持；協助"
+    },
+    "sustained": {
+      "meaning": "持續的"
+    },
+    "systems": {
+      "meaning": "系統（複數）"
+    },
+    "technological": {
+      "meaning": "科技的；技術的"
+    },
+    "technology": {
+      "meaning": "科技"
+    },
+    "that": {
+      "meaning": "那個；引導子句的連接詞"
+    },
+    "the": {
+      "meaning": "這個（定冠詞）"
+    },
+    "theme": {
+      "meaning": "主題；主軸"
+    },
+    "themselves": {
+      "meaning": "它們自己；本身"
+    },
+    "therefore": {
+      "meaning": "因此"
+    },
+    "this": {
+      "meaning": "這個"
+    },
+    "through": {
+      "meaning": "透過；經由"
+    },
+    "times": {
+      "meaning": "倍數（複數）"
+    },
+    "to": {
+      "meaning": "向；去；不定詞記號"
+    },
+    "top": {
+      "meaning": "首要的；最高的"
+    },
+    "total": {
+      "meaning": "總額；總計"
+    },
+    "training": {
+      "meaning": "訓練；培訓"
+    },
+    "treat": {
+      "meaning": "視為；對待"
+    },
+    "uk's": {
+      "meaning": "英國的（所有格）"
+    },
+    "union": {
+      "meaning": "聯盟（European Union）"
+    },
+    "united": {
+      "meaning": "聯合的（United Kingdom / United States）"
+    },
+    "until": {
+      "meaning": "直到……為止"
+    },
+    "urged": {
+      "meaning": "敦促（過去式）"
+    },
+    "urgent": {
+      "meaning": "迫切的；緊急的"
+    },
+    "us": {
+      "meaning": "美國（縮寫）"
+    },
+    "vital": {
+      "meaning": "至關重要的"
+    },
+    "waiting": {
+      "meaning": "等待（動名詞）"
+    },
+    "warned": {
+      "meaning": "警告（過去式）"
+    },
+    "when": {
+      "meaning": "當……時"
+    },
+    "which": {
+      "meaning": "這件事；哪一個（關係代名詞）"
+    },
+    "while": {
+      "meaning": "同時；雖然"
+    },
+    "whitehall": {
+      "meaning": "白廳（英國中央政府部門代稱）"
+    },
+    "who": {
+      "meaning": "誰；關係代名詞（指人）"
+    },
+    "with": {
+      "meaning": "與；以"
+    },
+    "within": {
+      "meaning": "在……之內"
+    },
+    "without": {
+      "meaning": "沒有；缺乏"
+    },
+    "work": {
+      "meaning": "工作"
+    },
+    "workers": {
+      "meaning": "勞工；工作者（複數）"
+    },
+    "would": {
+      "meaning": "將會（推測或條件語氣）"
+    },
+    "years": {
+      "meaning": "年（複數）"
+    },
+    "young": {
+      "meaning": "年輕的"
+    }
+  },
+  "quiz": [
+    {
+      "question": "Why does Liz Kendall believe the UK government's current AI approach is insufficient?",
+      "choices": [
+        {
+          "text": "The government has banned all foreign AI companies from operating in Britain.",
+          "explanation": "文中並未提到英國禁止外國AI企業營運，而是批評國內新創投資不足與缺乏專責部會。"
+        },
+        {
+          "text": "Britain lacks a dedicated technology department and invests far less than the US.",
+          "explanation": "第二與第三段指出科技部遭裁撤使AI部長工作受限，且英國主權AI基金規模遠遜於美國支出。"
+        },
+        {
+          "text": "British shipbuilding companies have refused to adopt artificial intelligence tools.",
+          "explanation": "文中是以造船業獲得的六十億英鎊補助對比AI資金不足，而非造船業拒絕採用AI。"
+        },
+        {
+          "text": "The UK has already completed all international AI safety agreements ahead of schedule.",
+          "explanation": "第四與第五段指出她認為不能等到明年G20峰會才行動，應立即推動國際協議。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第二段說明科學、創新與科技部遭裁撤後AI部長缺乏專責部會支援，第三段則以英國五億英鎊主權AI基金對比美國1,940億美元投資，說明資金落後。",
+      "evidence": [
+        {
+          "paragraph": 2,
+          "quote": "She noted that although AI minister Kanishka Narayan still attends cabinet meetings, his work is hampered without a dedicated department to drive policy across Whitehall."
+        },
+        {
+          "paragraph": 3,
+          "quote": "Kendall pointed out that the UK's 500 million pound Sovereign AI fund for start-ups is dwarfed by US spending of 194 billion dollars, which equals nearly six times the combined total of Britain and the European Union."
+        }
+      ]
+    },
+    {
+      "question": "What does Kendall recommend regarding the timing of international AI action?",
+      "choices": [
+        {
+          "text": "Waiting until the Manchester G20 summit next November to start discussions",
+          "explanation": "第四段明確反對等到明年十一月G20峰會才行動，認為屆時將使英國陷入危險的落後。"
+        },
+        {
+          "text": "Acting immediately because self-improving models could emerge within years",
+          "explanation": "第四段指出具備自我改進能力的模型可能在數年內問世，因此各國政府必須立即行動確保人類掌控權。"
+        },
+        {
+          "text": "Suspending all UK AI start-up funding until youth unemployment falls",
+          "explanation": "她主張增加對AI新創的投資，同時檢視自動化對青年失業的影響，而非暫停投資。"
+        },
+        {
+          "text": "Allowing each city to write its own local safety rules independently",
+          "explanation": "第五段強調單靠國內法規無法控管風險，需要的是國際協議而非地方各自立法。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第四段明確指出等到明年曼徹斯特G20峰會太遲，因為自我改進模型可能在數年內出現，政府必須立即採取行動。",
+      "evidence": [
+        {
+          "paragraph": 4,
+          "quote": "She warned that waiting until Britain hosts the G20 summit in Manchester next November would leave the country dangerously behind, especially when frontier companies themselves are calling for urgent action."
+        },
+        {
+          "paragraph": 5,
+          "quote": "Therefore, she stressed that Britain cannot secure a safer future through national rules alone, and called for urgent international agreements on AI development speed and global safety standards."
+        }
+      ]
+    },
+    {
+      "question": "Why does Kendall say Britain cannot manage the biggest AI risks through national laws alone?",
+      "choices": [
+        {
+          "text": "Because the most advanced AI systems are being developed in the US and China",
+          "explanation": "第五段指出最強大的AI系統正於美國與中國研發建置，因此英國無法僅靠本國立法就確保安全。"
+        },
+        {
+          "text": "Because the European Union has forbidden Britain from passing technology laws",
+          "explanation": "文中並未提到歐盟禁止英國立法，而是強調尖端模型主要在美中兩國開發。"
+        },
+        {
+          "text": "Because British cabinet ministers have no authority over digital companies",
+          "explanation": "文中討論的是跨國技術分布導致單一國家立法不足，而非內閣沒有監管權限。"
+        },
+        {
+          "text": "Because international safety standards have already replaced all domestic rules",
+          "explanation": "第五段顯示她是呼籲建立國際協議，而非國際標準已經取代所有國內法規。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "第五段說明由於最強大的AI系統在美國與中國開發，單靠英國國內法規無法單獨因應尖端風險，必須透過國際協議合作。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "Kendall argued that the United Kingdom must treat AI as an urgent top priority to protect British jobs, public safety, and economic competitiveness."
+        },
+        {
+          "paragraph": 5,
+          "quote": "Since the most powerful AI systems are being built in the United States and China, severe harms could easily cross borders from abroad."
+        }
+      ]
+    }
+  ]
+}
