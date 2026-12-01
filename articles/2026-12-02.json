@@ -1,0 +1,1136 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "level": "B2",
+  "title": "NVIDIA and Partners Expand US AI Manufacturing and Workforce Training",
+  "topic": "科技業新聞",
+  "sources": [
+    {
+      "name": "NVIDIA Newsroom",
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "Chipmaker NVIDIA and a wide group of manufacturing partners ",
+        "zh": "晶片製造商輝達與眾多製造合作夥伴"
+      },
+      {
+        "en": "announced a major expansion of American computing infrastructure, ",
+        "zh": "宣布大幅擴張美國運算基礎設施，"
+      },
+      {
+        "en": "aiming to produce up to 500 billion dollars ",
+        "zh": "目標在美國生產價值高達5,000億美元的"
+      },
+      {
+        "en": "in advanced systems inside the United States. ",
+        "zh": "先進運算系統。"
+      },
+      {
+        "en": "Company estimates released in early December 2026 ",
+        "zh": "2026年12月初發布的企業預估指出，"
+      },
+      {
+        "en": "suggest that the multi-year buildout ",
+        "zh": "這項跨年度建置計畫"
+      },
+      {
+        "en": "could support more than 300,000 manufacturing jobs ",
+        "zh": "可望支撐超過三十萬個美國製造業職位，"
+      },
+      {
+        "en": "across semiconductor plants, optical factories, ",
+        "zh": "橫跨半導體晶圓廠、光學工廠"
+      },
+      {
+        "en": "and modular data center assembly sites.",
+        "zh": "以及模組化資料中心組裝據點。"
+      }
+    ],
+    [
+      {
+        "en": "Major chip and memory suppliers ",
+        "zh": "主要晶片與記憶體供應商"
+      },
+      {
+        "en": "form the foundation of this domestic supply chain. ",
+        "zh": "構成了這條美國本土供應鏈的基石。"
+      },
+      {
+        "en": "Micron has pledged over 250 billion dollars ",
+        "zh": "美光已承諾投入超過2,500億美元，"
+      },
+      {
+        "en": "for memory production and research ",
+        "zh": "用於記憶體生產與研發，"
+      },
+      {
+        "en": "across Idaho, New York, and Virginia, ",
+        "zh": "分布於愛達荷州、紐約州與維吉尼亞州，"
+      },
+      {
+        "en": "supporting more than 90,000 jobs. ",
+        "zh": "支撐逾九萬個工作機會。"
+      },
+      {
+        "en": "Meanwhile, Texas Instruments is investing ",
+        "zh": "與此同時，德州儀器正投資"
+      },
+      {
+        "en": "more than 60 billion dollars ",
+        "zh": "超過600億美元"
+      },
+      {
+        "en": "across seven plants in Texas and Utah, ",
+        "zh": "於德州與猶他州的七座工廠，"
+      },
+      {
+        "en": "while TSMC and Amkor are creating ",
+        "zh": "而台積電與艾克爾則在亞利桑那州"
+      },
+      {
+        "en": "thousands of chipmaking and packaging roles in Arizona.",
+        "zh": "創造數千個晶片製造與先進封裝職缺。"
+      }
+    ],
+    [
+      {
+        "en": "Optical networking and server assembly ",
+        "zh": "光學網路連接與伺服器組裝"
+      },
+      {
+        "en": "are also scaling up rapidly to connect ",
+        "zh": "也正快速擴產，以串聯"
+      },
+      {
+        "en": "high-density artificial intelligence clusters. ",
+        "zh": "高密度人工智慧運算叢集。"
+      },
+      {
+        "en": "Corning plans to add over 3,000 jobs ",
+        "zh": "康寧計畫在三座美國新廠"
+      },
+      {
+        "en": "at three new American plants ",
+        "zh": "新增超過三千個職位，"
+      },
+      {
+        "en": "making optical connectivity hardware, ",
+        "zh": "生產光學連接硬體，"
+      },
+      {
+        "en": "while Lumentum and Wistron are expanding ",
+        "zh": "而Lumentum與緯創也分別在"
+      },
+      {
+        "en": "facilities in North Carolina and Texas. ",
+        "zh": "北卡羅來納州與德州擴建廠區。"
+      },
+      {
+        "en": "In Houston, Foxconn will become the first company ",
+        "zh": "在休士頓，鴻海將成為首家"
+      },
+      {
+        "en": "to manufacture modular AI factory containers ",
+        "zh": "製造模組化AI工廠貨櫃的企業，"
+      },
+      {
+        "en": "built around NVIDIA's Vera Rubin architecture.",
+        "zh": "採用輝達Vera Rubin架構打造。"
+      }
+    ],
+    [
+      {
+        "en": "These pre-tested containers integrate power, ",
+        "zh": "這些預先完成測試的貨櫃整合了供電、"
+      },
+      {
+        "en": "liquid cooling, and networking equipment ",
+        "zh": "液冷與網路設備，"
+      },
+      {
+        "en": "before leaving the factory floor. ",
+        "zh": "在離開工廠產線前即已組裝完畢。"
+      },
+      {
+        "en": "Expected in early 2027, the modular design ",
+        "zh": "這項預計2027年初推出的模組化設計，"
+      },
+      {
+        "en": "reduces complex onsite construction work ",
+        "zh": "能減少現場繁複的施工工程，"
+      },
+      {
+        "en": "and lets operators deploy computing capacity ",
+        "zh": "並讓營運商在場地備妥後"
+      },
+      {
+        "en": "in as little as 14 days once a site is ready. ",
+        "zh": "最快於14天內部署完成算力。"
+      },
+      {
+        "en": "Foxconn chairman Young Liu noted that ",
+        "zh": "鴻海董事長劉揚偉指出，"
+      },
+      {
+        "en": "his company is ready to bring the system ",
+        "zh": "公司已做好準備將該系統"
+      },
+      {
+        "en": "to market at commercial scale.",
+        "zh": "推向商業化大規模量產。"
+      }
+    ],
+    [
+      {
+        "en": "Because liquid-cooled data centers demand ",
+        "zh": "由於液冷資料中心對電力與散熱"
+      },
+      {
+        "en": "specialized electrical and thermal skills, ",
+        "zh": "提出更高的專業技術要求，"
+      },
+      {
+        "en": "NVIDIA is pairing hardware investment ",
+        "zh": "輝達正將硬體投資"
+      },
+      {
+        "en": "with workforce training across the country. ",
+        "zh": "與全美各地的人才培訓結合。"
+      },
+      {
+        "en": "Six universities and community colleges ",
+        "zh": "六所大學與社區學院"
+      },
+      {
+        "en": "plan to pilot technical coursework, ",
+        "zh": "計畫試行相關技術課程，"
+      },
+      {
+        "en": "and two new industry certifications ",
+        "zh": "同時推出兩項全新的產業認證，"
+      },
+      {
+        "en": "will train electricians and technicians ",
+        "zh": "培訓電工與技術人員掌握"
+      },
+      {
+        "en": "in rack installation, power, and cooling. ",
+        "zh": "機櫃安裝、配電與冷卻維護。"
+      },
+      {
+        "en": "A union pilot in Washington-area chapters ",
+        "zh": "在華府地區分會展開的工會試點計畫"
+      },
+      {
+        "en": "aims to reach roughly 6,000 electricians ",
+        "zh": "目標在首年觸及約六千名電工"
+      },
+      {
+        "en": "and 2,400 apprentices in its first year.",
+        "zh": "與兩千四百名學徒。"
+      }
+    ],
+    [
+      {
+        "en": "Additional energy and cooling partners ",
+        "zh": "其他能源與散熱合作夥伴"
+      },
+      {
+        "en": "are expanding operations across Louisiana, ",
+        "zh": "也正擴大在路易斯安那州、"
+      },
+      {
+        "en": "Colorado, and Oklahoma to support ",
+        "zh": "科羅拉多州與奧克拉荷馬州的營運，"
+      },
+      {
+        "en": "electrical switchgear, industrial controls, ",
+        "zh": "以供應電力開關設備、工業控制"
+      },
+      {
+        "en": "and modular cooling systems for data centers. ",
+        "zh": "與資料中心模組化冷卻系統。"
+      },
+      {
+        "en": "For example, SLB employs nearly 1,800 workers ",
+        "zh": "例如SLB在路易斯安那州什里夫波特僱用近1,800名員工，"
+      },
+      {
+        "en": "in Shreveport, while Crusoe has added ",
+        "zh": "而Crusoe則已在奧克拉荷馬州土爾沙"
+      },
+      {
+        "en": "more than 300 skilled manufacturing jobs in Tulsa ",
+        "zh": "新增超過三百個高技術製造職缺，"
+      },
+      {
+        "en": "and estimates over 200 local roles in Brighton, Colorado. ",
+        "zh": "並預估在科羅拉多州布萊頓創造逾兩百個在地職位。"
+      },
+      {
+        "en": "Apprenticeship groups are also integrating NVIDIA's courses ",
+        "zh": "學徒培訓機構也正將輝達課程納入"
+      },
+      {
+        "en": "so trainees can earn credentials on the job. ",
+        "zh": "讓受訓人員能在在職期間取得認證。"
+      },
+      {
+        "en": "Together with educational programs that have reached ",
+        "zh": "結合迄今已在美國觸及"
+      },
+      {
+        "en": "nearly 250,000 people across the United States, ",
+        "zh": "近二十五萬人的教育培訓計畫，"
+      },
+      {
+        "en": "these efforts aim to build lasting local capacity.",
+        "zh": "這些舉措旨在建立長遠的本土產能與人才實力。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {
+      "meaning": "一個（不定冠詞）"
+    },
+    "across": {
+      "meaning": "橫跨；遍及"
+    },
+    "add": {
+      "meaning": "增加；新增"
+    },
+    "added": {
+      "meaning": "新增（過去分詞）"
+    },
+    "additional": {
+      "meaning": "額外的；其他的"
+    },
+    "advanced": {
+      "meaning": "先進的；高階的"
+    },
+    "ai": {
+      "meaning": "人工智慧（縮寫）"
+    },
+    "aim": {
+      "meaning": "旨在；目標是"
+    },
+    "aiming": {
+      "meaning": "目標在於（現在分詞）"
+    },
+    "aims": {
+      "meaning": "目標在於（第三人稱單數）"
+    },
+    "also": {
+      "meaning": "也；同樣"
+    },
+    "american": {
+      "meaning": "美國的"
+    },
+    "amkor": {
+      "meaning": "艾克爾（半導體封測廠）"
+    },
+    "and": {
+      "meaning": "與；和"
+    },
+    "announced": {
+      "meaning": "宣布（過去式）"
+    },
+    "apprentices": {
+      "meaning": "學徒（複數）"
+    },
+    "apprenticeship": {
+      "meaning": "學徒制；學徒培訓"
+    },
+    "architecture": {
+      "meaning": "架構"
+    },
+    "are": {
+      "meaning": "是；正在（複數現在式）"
+    },
+    "arizona": {
+      "meaning": "亞利桑那州"
+    },
+    "around": {
+      "meaning": "圍繞；以……為基礎"
+    },
+    "artificial": {
+      "meaning": "人工的"
+    },
+    "as": {
+      "meaning": "如同；一樣（as little as 最快僅需）"
+    },
+    "assembly": {
+      "meaning": "組裝"
+    },
+    "at": {
+      "meaning": "在……（地點）"
+    },
+    "because": {
+      "meaning": "因為"
+    },
+    "become": {
+      "meaning": "成為"
+    },
+    "before": {
+      "meaning": "在……之前"
+    },
+    "billion": {
+      "meaning": "十億"
+    },
+    "brighton": {
+      "meaning": "布萊頓（科羅拉多州城市）"
+    },
+    "bring": {
+      "meaning": "帶來；推出"
+    },
+    "build": {
+      "meaning": "建立；打造"
+    },
+    "buildout": {
+      "meaning": "建置；擴建工程"
+    },
+    "built": {
+      "meaning": "建造；打造（過去分詞）"
+    },
+    "can": {
+      "meaning": "能夠；可以"
+    },
+    "capacity": {
+      "meaning": "產能；算力容量"
+    },
+    "carolina": {
+      "meaning": "卡羅來納州（North Carolina）"
+    },
+    "center": {
+      "meaning": "中心"
+    },
+    "centers": {
+      "meaning": "中心（複數）"
+    },
+    "certifications": {
+      "meaning": "認證；證照（複數）"
+    },
+    "chain": {
+      "meaning": "鏈（supply chain 供應鏈）"
+    },
+    "chairman": {
+      "meaning": "董事長；主席"
+    },
+    "chapters": {
+      "meaning": "分會（複數）"
+    },
+    "chip": {
+      "meaning": "晶片"
+    },
+    "chipmaker": {
+      "meaning": "晶片製造商"
+    },
+    "chipmaking": {
+      "meaning": "晶片製造"
+    },
+    "clusters": {
+      "meaning": "叢集；群組（複數）"
+    },
+    "colleges": {
+      "meaning": "學院（複數）"
+    },
+    "colorado": {
+      "meaning": "科羅拉多州"
+    },
+    "commercial": {
+      "meaning": "商業的；商業化的"
+    },
+    "community": {
+      "meaning": "社區"
+    },
+    "company": {
+      "meaning": "公司；企業"
+    },
+    "complex": {
+      "meaning": "複雜的"
+    },
+    "computing": {
+      "meaning": "運算；計算"
+    },
+    "connect": {
+      "meaning": "連接；串聯"
+    },
+    "connectivity": {
+      "meaning": "連接性；連線硬體"
+    },
+    "construction": {
+      "meaning": "施工；建設"
+    },
+    "containers": {
+      "meaning": "貨櫃（複數）"
+    },
+    "controls": {
+      "meaning": "控制系統；控制裝置（複數）"
+    },
+    "cooling": {
+      "meaning": "冷卻；散熱"
+    },
+    "corning": {
+      "meaning": "康寧（公司名）"
+    },
+    "could": {
+      "meaning": "可能；可望"
+    },
+    "country": {
+      "meaning": "國家"
+    },
+    "courses": {
+      "meaning": "課程（複數）"
+    },
+    "coursework": {
+      "meaning": "課程作業；專業課程"
+    },
+    "creating": {
+      "meaning": "創造（現在分詞）"
+    },
+    "credentials": {
+      "meaning": "證書；資格認證（複數）"
+    },
+    "crusoe": {
+      "meaning": "Crusoe（雲端與資料中心業者）"
+    },
+    "data": {
+      "meaning": "資料；數據"
+    },
+    "days": {
+      "meaning": "天（複數）"
+    },
+    "december": {
+      "meaning": "十二月"
+    },
+    "demand": {
+      "meaning": "需求；要求"
+    },
+    "deploy": {
+      "meaning": "部署"
+    },
+    "design": {
+      "meaning": "設計"
+    },
+    "dollars": {
+      "meaning": "美元（複數）"
+    },
+    "domestic": {
+      "meaning": "國內的；本土的"
+    },
+    "early": {
+      "meaning": "初；早期"
+    },
+    "earn": {
+      "meaning": "獲得；賺取"
+    },
+    "educational": {
+      "meaning": "教育的"
+    },
+    "efforts": {
+      "meaning": "努力；舉措（複數）"
+    },
+    "electrical": {
+      "meaning": "電力的；電氣的"
+    },
+    "electricians": {
+      "meaning": "電工（複數）"
+    },
+    "employs": {
+      "meaning": "僱用（第三人稱單數）"
+    },
+    "energy": {
+      "meaning": "能源"
+    },
+    "equipment": {
+      "meaning": "設備"
+    },
+    "estimates": {
+      "meaning": "預估；估計（名詞／動詞）"
+    },
+    "example": {
+      "meaning": "例子（for example 例如）"
+    },
+    "expanding": {
+      "meaning": "擴建；擴張（現在分詞）"
+    },
+    "expansion": {
+      "meaning": "擴張；擴建"
+    },
+    "expected": {
+      "meaning": "預期的；預計的（過去分詞）"
+    },
+    "facilities": {
+      "meaning": "設施；廠區（複數）"
+    },
+    "factories": {
+      "meaning": "工廠（複數）"
+    },
+    "factory": {
+      "meaning": "工廠"
+    },
+    "first": {
+      "meaning": "第一；首家"
+    },
+    "floor": {
+      "meaning": "樓面；產線現場"
+    },
+    "for": {
+      "meaning": "為了；用於"
+    },
+    "form": {
+      "meaning": "構成；形成"
+    },
+    "foundation": {
+      "meaning": "基礎；基石"
+    },
+    "foxconn": {
+      "meaning": "鴻海／富士康"
+    },
+    "group": {
+      "meaning": "群體；集團"
+    },
+    "groups": {
+      "meaning": "團體；機構（複數）"
+    },
+    "hardware": {
+      "meaning": "硬體"
+    },
+    "has": {
+      "meaning": "已經；擁有（have 的第三人稱單數）"
+    },
+    "have": {
+      "meaning": "已經；擁有（助動詞）"
+    },
+    "high-density": {
+      "meaning": "高密度的"
+    },
+    "his": {
+      "meaning": "他的"
+    },
+    "houston": {
+      "meaning": "休士頓（美國城市）"
+    },
+    "idaho": {
+      "meaning": "愛達荷州"
+    },
+    "in": {
+      "meaning": "在……之中；於"
+    },
+    "industrial": {
+      "meaning": "工業的"
+    },
+    "industry": {
+      "meaning": "產業"
+    },
+    "infrastructure": {
+      "meaning": "基礎設施"
+    },
+    "inside": {
+      "meaning": "在……之內"
+    },
+    "installation": {
+      "meaning": "安裝"
+    },
+    "instruments": {
+      "meaning": "儀器（Texas Instruments 德州儀器）"
+    },
+    "integrate": {
+      "meaning": "整合"
+    },
+    "integrating": {
+      "meaning": "整合；納入（現在分詞）"
+    },
+    "intelligence": {
+      "meaning": "智慧"
+    },
+    "investing": {
+      "meaning": "投資（現在分詞）"
+    },
+    "investment": {
+      "meaning": "投資"
+    },
+    "is": {
+      "meaning": "是（第三人稱單數）"
+    },
+    "its": {
+      "meaning": "它的"
+    },
+    "job": {
+      "meaning": "工作；在職（on the job 在職期間）"
+    },
+    "jobs": {
+      "meaning": "工作；職位（複數）"
+    },
+    "lasting": {
+      "meaning": "持久的；長遠的"
+    },
+    "leaving": {
+      "meaning": "離開（動名詞）"
+    },
+    "lets": {
+      "meaning": "讓；使（第三人稱單數）"
+    },
+    "liquid": {
+      "meaning": "液體的；液冷的"
+    },
+    "liquid-cooled": {
+      "meaning": "液冷式的"
+    },
+    "little": {
+      "meaning": "少（as little as 最快僅需）"
+    },
+    "liu": {
+      "meaning": "劉（姓氏，劉揚偉）"
+    },
+    "local": {
+      "meaning": "本土的；當地的"
+    },
+    "louisiana": {
+      "meaning": "路易斯安那州"
+    },
+    "lumentum": {
+      "meaning": "Lumentum（光通訊元件廠）"
+    },
+    "major": {
+      "meaning": "主要的；重大的"
+    },
+    "making": {
+      "meaning": "製造（現在分詞）"
+    },
+    "manufacture": {
+      "meaning": "製造"
+    },
+    "manufacturing": {
+      "meaning": "製造業；製造的"
+    },
+    "market": {
+      "meaning": "市場"
+    },
+    "meanwhile": {
+      "meaning": "與此同時"
+    },
+    "memory": {
+      "meaning": "記憶體"
+    },
+    "micron": {
+      "meaning": "美光（公司名）"
+    },
+    "modular": {
+      "meaning": "模組化的"
+    },
+    "more": {
+      "meaning": "更多"
+    },
+    "multi-year": {
+      "meaning": "跨年度的；多年的"
+    },
+    "nearly": {
+      "meaning": "幾乎；將近"
+    },
+    "networking": {
+      "meaning": "網路連接；網通"
+    },
+    "new": {
+      "meaning": "新的"
+    },
+    "north": {
+      "meaning": "北（North Carolina 北卡羅來納州）"
+    },
+    "noted": {
+      "meaning": "指出（過去式）"
+    },
+    "nvidia": {
+      "meaning": "輝達（公司名）"
+    },
+    "nvidia's": {
+      "meaning": "輝達的（所有格）"
+    },
+    "of": {
+      "meaning": "的（介系詞）"
+    },
+    "oklahoma": {
+      "meaning": "奧克拉荷馬州"
+    },
+    "on": {
+      "meaning": "在……上；在職期間（on the job）"
+    },
+    "once": {
+      "meaning": "一旦"
+    },
+    "onsite": {
+      "meaning": "現場的"
+    },
+    "operations": {
+      "meaning": "營運；作業（複數）"
+    },
+    "operators": {
+      "meaning": "營運商（複數）"
+    },
+    "optical": {
+      "meaning": "光學的"
+    },
+    "over": {
+      "meaning": "超過"
+    },
+    "packaging": {
+      "meaning": "封裝（半導體）"
+    },
+    "pairing": {
+      "meaning": "搭配；結合（現在分詞）"
+    },
+    "partners": {
+      "meaning": "合作夥伴（複數）"
+    },
+    "people": {
+      "meaning": "人；民眾"
+    },
+    "pilot": {
+      "meaning": "試點；試行"
+    },
+    "plan": {
+      "meaning": "計畫"
+    },
+    "plans": {
+      "meaning": "計畫（第三人稱單數）"
+    },
+    "plants": {
+      "meaning": "工廠（複數）"
+    },
+    "pledged": {
+      "meaning": "承諾（過去分詞）"
+    },
+    "power": {
+      "meaning": "電力；供電"
+    },
+    "pre-tested": {
+      "meaning": "預先測試的"
+    },
+    "produce": {
+      "meaning": "生產"
+    },
+    "production": {
+      "meaning": "生產"
+    },
+    "programs": {
+      "meaning": "計畫；課程（複數）"
+    },
+    "rack": {
+      "meaning": "機櫃；機架"
+    },
+    "rapidly": {
+      "meaning": "快速地"
+    },
+    "reach": {
+      "meaning": "觸及；培訓"
+    },
+    "reached": {
+      "meaning": "觸及；達到（過去分詞）"
+    },
+    "ready": {
+      "meaning": "準備就緒的"
+    },
+    "reduces": {
+      "meaning": "減少（第三人稱單數）"
+    },
+    "released": {
+      "meaning": "發布的（過去分詞）"
+    },
+    "research": {
+      "meaning": "研究；研發"
+    },
+    "roles": {
+      "meaning": "職位；角色（複數）"
+    },
+    "roughly": {
+      "meaning": "大約"
+    },
+    "rubin": {
+      "meaning": "魯賓（Vera Rubin 架構）"
+    },
+    "scale": {
+      "meaning": "規模"
+    },
+    "scaling": {
+      "meaning": "擴張；擴大（現在分詞）"
+    },
+    "semiconductor": {
+      "meaning": "半導體"
+    },
+    "server": {
+      "meaning": "伺服器"
+    },
+    "seven": {
+      "meaning": "七"
+    },
+    "shreveport": {
+      "meaning": "什里夫波特（路易斯安那州城市）"
+    },
+    "site": {
+      "meaning": "場地；廠址"
+    },
+    "sites": {
+      "meaning": "據點；廠址（複數）"
+    },
+    "six": {
+      "meaning": "六"
+    },
+    "skilled": {
+      "meaning": "熟練的；高技術的"
+    },
+    "skills": {
+      "meaning": "技能（複數）"
+    },
+    "slb": {
+      "meaning": "SLB（能源與資料中心基建企業）"
+    },
+    "so": {
+      "meaning": "以便；因此"
+    },
+    "specialized": {
+      "meaning": "專業的；專門的"
+    },
+    "states": {
+      "meaning": "美國（United States）"
+    },
+    "suggest": {
+      "meaning": "顯示；表明"
+    },
+    "suppliers": {
+      "meaning": "供應商（複數）"
+    },
+    "supply": {
+      "meaning": "供應"
+    },
+    "support": {
+      "meaning": "支撐；支持"
+    },
+    "supporting": {
+      "meaning": "支撐；支持（現在分詞）"
+    },
+    "switchgear": {
+      "meaning": "開關設備"
+    },
+    "system": {
+      "meaning": "系統"
+    },
+    "systems": {
+      "meaning": "系統（複數）"
+    },
+    "technical": {
+      "meaning": "技術的"
+    },
+    "technicians": {
+      "meaning": "技術人員（複數）"
+    },
+    "texas": {
+      "meaning": "德州（Texas）"
+    },
+    "than": {
+      "meaning": "比（more than 超過）"
+    },
+    "that": {
+      "meaning": "那個；引導子句的連接詞"
+    },
+    "the": {
+      "meaning": "這個（定冠詞）"
+    },
+    "thermal": {
+      "meaning": "熱能的；散熱的"
+    },
+    "these": {
+      "meaning": "這些"
+    },
+    "this": {
+      "meaning": "這個"
+    },
+    "thousands": {
+      "meaning": "數以千計（複數）"
+    },
+    "three": {
+      "meaning": "三"
+    },
+    "to": {
+      "meaning": "向；去；不定詞記號"
+    },
+    "together": {
+      "meaning": "結合；共同"
+    },
+    "train": {
+      "meaning": "培訓；訓練"
+    },
+    "trainees": {
+      "meaning": "受訓人員（複數）"
+    },
+    "training": {
+      "meaning": "培訓；訓練（名詞）"
+    },
+    "tsmc": {
+      "meaning": "台積電（台灣積體電路製造）"
+    },
+    "tulsa": {
+      "meaning": "土爾沙（奧克拉荷馬州城市）"
+    },
+    "two": {
+      "meaning": "兩"
+    },
+    "union": {
+      "meaning": "工會"
+    },
+    "united": {
+      "meaning": "聯合的（United States 美國）"
+    },
+    "universities": {
+      "meaning": "大學（複數）"
+    },
+    "up": {
+      "meaning": "向上；多達（up to 高達）"
+    },
+    "utah": {
+      "meaning": "猶他州"
+    },
+    "vera": {
+      "meaning": "維拉（Vera Rubin 架構）"
+    },
+    "virginia": {
+      "meaning": "維吉尼亞州"
+    },
+    "washington-area": {
+      "meaning": "華府地區的"
+    },
+    "while": {
+      "meaning": "同時；而"
+    },
+    "wide": {
+      "meaning": "廣泛的；眾多的"
+    },
+    "will": {
+      "meaning": "將會"
+    },
+    "wistron": {
+      "meaning": "緯創（公司名）"
+    },
+    "with": {
+      "meaning": "與；以"
+    },
+    "work": {
+      "meaning": "工作；工程"
+    },
+    "workers": {
+      "meaning": "員工；勞工（複數）"
+    },
+    "workforce": {
+      "meaning": "勞動力；人才"
+    },
+    "year": {
+      "meaning": "年"
+    },
+    "york": {
+      "meaning": "紐約（New York）"
+    },
+    "young": {
+      "meaning": "揚偉（Young Liu 劉揚偉）"
+    }
+  },
+  "quiz": [
+    {
+      "question": "What is the main focus of the infrastructure expansion announced by NVIDIA and its partners?",
+      "choices": [
+        {
+          "text": "Moving all data center operations exclusively to Europe by 2027",
+          "explanation": "文中指出這項計畫是擴大美國本土運算基礎設施與製造業，而非移往歐洲。"
+        },
+        {
+          "text": "Building up to 500 billion dollars of advanced computing infrastructure in the US",
+          "explanation": "第一段明確指出輝達與合作夥伴目標在美國生產價值高達5,000億美元的先進運算系統並支撐逾三十萬個製造業職位。"
+        },
+        {
+          "text": "Replacing all human electricians with automated factory robots",
+          "explanation": "第五段強調輝達正與大學及工會合作培訓數千名電工與技術人員，而非取代人力。"
+        },
+        {
+          "text": "Stopping semiconductor production in Arizona and Texas",
+          "explanation": "第二段顯示德州儀器、台積電與艾克爾都在亞利桑那州及德州持續擴廠投資。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第一段指出輝達與合作夥伴宣布擴張美國運算基礎設施，目標生產高達5,000億美元的先進系統並支撐逾三十萬個製造業職位。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "aiming to produce up to 500 billion dollars in advanced systems inside the United States."
+        },
+        {
+          "paragraph": 2,
+          "quote": "while TSMC and Amkor are creating thousands of chipmaking and packaging roles in Arizona."
+        }
+      ]
+    },
+    {
+      "question": "How does Foxconn's modular AI factory container design benefit data center operators?",
+      "choices": [
+        {
+          "text": "It eliminates the need for power and cooling equipment entirely.",
+          "explanation": "第四段說明貨櫃在出廠前已整合供電與液冷設備，並非不需要電力與冷卻。"
+        },
+        {
+          "text": "It pre-tests key systems at the factory so sites can deploy capacity in as little as 14 days.",
+          "explanation": "第四段指出貨櫃出廠前已完成測試，能減少現場施工並在場地備妥後最快14天完成部署。"
+        },
+        {
+          "text": "It requires operators to rebuild every container after arrival in Houston.",
+          "explanation": "貨櫃是在休士頓工廠製造並完成整合測試，出廠後即可快速部署。"
+        },
+        {
+          "text": "It delays deployment until 2030 to wait for new optical cables.",
+          "explanation": "第四段明確指出該模組化設計預計於2027年初推出。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第三與第四段說明鴻海在休士頓製造的模組化AI工廠貨櫃已預先整合測試電力、液冷與網路設備，可減少現場施工並於場地備妥後最快14天部署。",
+      "evidence": [
+        {
+          "paragraph": 3,
+          "quote": "In Houston, Foxconn will become the first company to manufacture modular AI factory containers built around NVIDIA's Vera Rubin architecture."
+        },
+        {
+          "paragraph": 4,
+          "quote": "Expected in early 2027, the modular design reduces complex onsite construction work and lets operators deploy computing capacity in as little as 14 days once a site is ready."
+        }
+      ]
+    },
+    {
+      "question": "Why is NVIDIA launching new data center certifications and university pilot programs?",
+      "choices": [
+        {
+          "text": "To address the specialized electrical and cooling skills needed by liquid-cooled data centers",
+          "explanation": "第五段說明液冷資料中心對電力與散熱提出更高技術要求，因此輝達結合人才培訓與新認證。"
+        },
+        {
+          "text": "To replace traditional university degrees with online video games",
+          "explanation": "文中提到的是與六所大學及社區學院試行技術課程，與電玩無關。"
+        },
+        {
+          "text": "To reduce the number of electricians working in Washington-area chapters",
+          "explanation": "工會試點計畫目標是在首年觸及約六千名電工與兩千四百名學徒，旨在增加專業人才而非減少。"
+        },
+        {
+          "text": "To stop factories from using liquid cooling systems in new racks",
+          "explanation": "文中是因為液冷資料中心正在普及，才培訓電工與技術人員掌握液冷與配電維護。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "第五段指出液冷資料中心需要專業的電力與散熱技能，因此輝達與大學、工會合作開設課程並推出兩項認證。",
+      "evidence": [
+        {
+          "paragraph": 5,
+          "quote": "Because liquid-cooled data centers demand specialized electrical and thermal skills, NVIDIA is pairing hardware investment with workforce training across the country."
+        }
+      ]
+    }
+  ]
+}
