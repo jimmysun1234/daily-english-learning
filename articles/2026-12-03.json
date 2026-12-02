@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "level": "B2",
+  "title": "Early Summer Heatwave Drives Extreme Temperatures and Fire Warnings Across Australia",
+  "topic": "國際時事",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "Australia is facing its first major heatwave of the summer, ",
+        "zh": "澳洲正面臨今夏首波重大熱浪，"
+      },
+      {
+        "en": "with forecasters warning that maximum temperatures across all mainland states ",
+        "zh": "氣象預報員警告所有本土各州的最高氣溫"
+      },
+      {
+        "en": "are expected to exceed forty degrees Celsius. ",
+        "zh": "預計都將超過攝氏四十度。"
+      },
+      {
+        "en": "According to the Bureau of Meteorology, ",
+        "zh": "根據澳洲氣象局表示，"
+      },
+      {
+        "en": "both daytime and overnight readings will sit far above seasonal averages, ",
+        "zh": "白天與夜間氣溫都將遠高於季節平均水準，"
+      },
+      {
+        "en": "with senior meteorologist Angus Hines noting that daytime temperatures could climb ",
+        "zh": "資深氣象學家安格斯·海因斯指出白天氣溫可能攀升至"
+      },
+      {
+        "en": "by double digits above normal levels while night-time readings remain a long way above average. ",
+        "zh": "比正常水準高出兩位數，夜間氣溫也將遠高於平均值。"
+      },
+      {
+        "en": "Along the east coast of New South Wales and nearby inland regions, ",
+        "zh": "在新南威爾斯州東岸及鄰近內陸地區，"
+      },
+      {
+        "en": "mercury levels could surge into the forties, ",
+        "zh": "氣溫可能飆升至四十多度，"
+      },
+      {
+        "en": "with Thursday and Friday projected to bring the most intense heat of the week.",
+        "zh": "週四與週五預計將出現本週最嚴酷的高溫。"
+      }
+    ],
+    [
+      {
+        "en": "Major cities across the country are preparing for sharp spikes in daytime warmth ",
+        "zh": "全國各大城市正為白天的急劇高溫"
+      },
+      {
+        "en": "alongside unusually warm nights. ",
+        "zh": "以及異常悶熱的夜晚做準備。"
+      },
+      {
+        "en": "Sydney is forecast to reach thirty-one degrees on Wednesday, ",
+        "zh": "雪梨預估週三氣溫將達三十一度，"
+      },
+      {
+        "en": "thirty-five on Thursday, and thirty-seven on Friday, ",
+        "zh": "週四三十五度、週五三十七度，"
+      },
+      {
+        "en": "while Thursday night minimum temperatures may stay near twenty-five degrees ",
+        "zh": "而週四夜間低溫在雪梨、獵人谷與伊拉瓦拉地區"
+      },
+      {
+        "en": "across Sydney, the Hunter, and the Illawarra. ",
+        "zh": "可能維持在二十五度左右。"
+      },
+      {
+        "en": "Elsewhere, Perth is expected to hit thirty-six degrees on Friday, ",
+        "zh": "其他地區方面，伯斯週五預計達到三十六度，"
+      },
+      {
+        "en": "Adelaide could reach thirty-five over the weekend, ",
+        "zh": "阿德萊德週末可能升至三十五度，"
+      },
+      {
+        "en": "and Darwin is set for thirty-seven, ",
+        "zh": "達爾文預料將達三十七度，"
+      },
+      {
+        "en": "while Canberra is set for four days in a row above thirty degrees from Thursday and Brisbane is forecast to climb to thirty-three. ",
+        "zh": "坎培拉自週四起預計連續四天超過三十度，布里斯本則預估升至三十三度。"
+      },
+      {
+        "en": "Melbourne will see thirty-two degrees on Wednesday ",
+        "zh": "墨爾本週三將出現三十二度高溫，"
+      },
+      {
+        "en": "before cooling into the twenties until Sunday, ",
+        "zh": "隨後降溫至二十多度直到週日，"
+      },
+      {
+        "en": "whereas Mildura in northern Victoria is projected to reach forty degrees by Sunday.",
+        "zh": "而維多利亞州北部的米爾杜拉週日預計將達四十度。"
+      }
+    ],
+    [
+      {
+        "en": "Weather officials explained that the extreme conditions are being driven ",
+        "zh": "氣象官員解釋這波極端高溫的成因，"
+      },
+      {
+        "en": "by intense heat building across northern Western Australia, ",
+        "zh": "來自西澳北部持續累積的強烈熱氣，"
+      },
+      {
+        "en": "an area often described as the nation's heat engine. ",
+        "zh": "該地區常被形容為澳洲的熱能引擎。"
+      },
+      {
+        "en": "Heatwave warnings have already been issued for the Northern Territory ",
+        "zh": "北領地以及西澳的金伯利與皮爾巴拉地區"
+      },
+      {
+        "en": "as well as the Kimberley and Pilbara regions in Western Australia. ",
+        "zh": "都已發布熱浪警報。"
+      },
+      {
+        "en": "Meteorologists said shifting winds are dragging that hot air toward the southeast, ",
+        "zh": "氣象學家表示風向轉變正將這股熱空氣帶往東南方，"
+      },
+      {
+        "en": "while a persistent high pressure system over New South Wales ",
+        "zh": "同時新南威爾斯州上空一個持續滯留的高氣壓系統"
+      },
+      {
+        "en": "is trapping and amplifying the warmth. ",
+        "zh": "正困住並加劇當地的高溫。"
+      },
+      {
+        "en": "Forecasters noted that intense heat across the northern half of Western Australia is feeding hot air southward into populated eastern and southern regions.",
+        "zh": "預報員指出西澳北半部的強烈高溫正將熱空氣向南輸送至人口稠密的東部與南部地區。"
+      }
+    ],
+    [
+      {
+        "en": "Health and emergency authorities are urging residents to take precautions ",
+        "zh": "衛生與緊急應變當局正呼籲民眾採取防範措施，"
+      },
+      {
+        "en": "as extreme fire danger ratings accompany the soaring temperatures. ",
+        "zh": "因為飆升的氣溫同時伴隨著極端火災危險等級。"
+      },
+      {
+        "en": "Extreme fire danger warnings were issued for Victoria's Mallee region ",
+        "zh": "維多利亞州馬利地區與南澳中北部及墨瑞蘭茲地區"
+      },
+      {
+        "en": "and South Australia's Mid North and Murraylands on Wednesday, ",
+        "zh": "週三已發布極端火災危險警報，"
+      },
+      {
+        "en": "followed by the Southern Riverina in New South Wales on Thursday. ",
+        "zh": "新南威爾斯州南瑞福利納地區則於週四跟進。"
+      },
+      {
+        "en": "Victoria's Country Fire Authority chief officer Garry Cook ",
+        "zh": "維多利亞州鄉村消防局局長蓋瑞·庫克"
+      },
+      {
+        "en": "described the conditions as the most challenging of the fire season so far. ",
+        "zh": "形容這是本火災季迄今最具挑戰性的天候條件。"
+      },
+      {
+        "en": "Meanwhile, New South Wales Ambulance superintendent Bryce Picot ",
+        "zh": "與此同時，新南威爾斯州救護單位主管布萊斯·皮科特"
+      },
+      {
+        "en": "advised people to limit outdoor activity, stay hydrated, ",
+        "zh": "建議民眾減少戶外活動、保持水分補充，"
+      },
+      {
+        "en": "and watch for signs of heat-related illness ",
+        "zh": "並在熱浪退去後的數天內持續留意"
+      },
+      {
+        "en": "for several days after the heatwave subsides.",
+        "zh": "熱傷害相關疾病的徵兆。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {"meaning": "一個；某個"},
+    "above": {"meaning": "高於；在…之上"},
+    "accompany": {"meaning": "伴隨；與…同時發生"},
+    "according": {"meaning": "根據；依照"},
+    "across": {"meaning": "遍及；橫跨"},
+    "activity": {"meaning": "活動"},
+    "adelaide": {"meaning": "阿德萊德（澳洲南澳首府）"},
+    "advised": {"meaning": "建議；勸告（advise 的過去式）"},
+    "after": {"meaning": "在…之後"},
+    "air": {"meaning": "空氣"},
+    "all": {"meaning": "所有的；全部的"},
+    "along": {"meaning": "沿著"},
+    "alongside": {"meaning": "連同；與…一起"},
+    "already": {"meaning": "已經"},
+    "ambulance": {"meaning": "救護車；救護單位"},
+    "amplifying": {"meaning": "放大；加劇（amplify 的現在分詞）"},
+    "an": {"meaning": "一個（用於母音開頭詞前）"},
+    "and": {"meaning": "和；以及"},
+    "angus": {"meaning": "安格斯（人名）"},
+    "are": {"meaning": "是；正在（be 動詞複數現在式）"},
+    "area": {"meaning": "地區；區域"},
+    "as": {"meaning": "作為；當作；因為；隨著"},
+    "australia": {"meaning": "澳洲"},
+    "australia's": {"meaning": "澳洲的"},
+    "authority": {"meaning": "當局；管理機構"},
+    "authorities": {"meaning": "相關當局；官方機構"},
+    "average": {"meaning": "平均；平均水準"},
+    "averages": {"meaning": "平均值；平均水準"},
+    "be": {"meaning": "是；成為"},
+    "been": {"meaning": "已經（be 的過去分詞）"},
+    "before": {"meaning": "在…之前"},
+    "being": {"meaning": "正在被（be 的現在分詞）"},
+    "both": {"meaning": "兩者都"},
+    "bring": {"meaning": "帶來"},
+    "brisbane": {"meaning": "布里斯本（澳洲昆士蘭首府）"},
+    "bryce": {"meaning": "布萊斯（人名）"},
+    "building": {"meaning": "累積；增強（build 的現在分詞）"},
+    "bureau": {"meaning": "局；處；署"},
+    "by": {"meaning": "由；藉著；到…為止"},
+    "canberra": {"meaning": "坎培拉（澳洲首都）"},
+    "celsius": {"meaning": "攝氏度"},
+    "challenging": {"meaning": "具挑戰性的；棘手的"},
+    "chief": {"meaning": "首席的；主要的"},
+    "cities": {"meaning": "城市（city 的複數）"},
+    "climb": {"meaning": "攀升；上升"},
+    "coast": {"meaning": "海岸；沿岸"},
+    "conditions": {"meaning": "狀況；天候條件"},
+    "cook": {"meaning": "庫克（姓氏）"},
+    "cooling": {"meaning": "降溫；變涼（cool 的現在分詞）"},
+    "could": {"meaning": "可能；能夠"},
+    "country": {"meaning": "國家；鄉村"},
+    "danger": {"meaning": "危險"},
+    "darwin": {"meaning": "達爾文（澳洲北領地首府）"},
+    "days": {"meaning": "天數；日子"},
+    "daytime": {"meaning": "白天的；日間的"},
+    "degrees": {"meaning": "度（溫度單位）"},
+    "described": {"meaning": "形容；描述（describe 的過去式／過去分詞）"},
+    "digits": {"meaning": "位數；數字"},
+    "double": {"meaning": "雙倍的；兩位數的"},
+    "dragging": {"meaning": "拖曳；帶動（drag 的現在分詞）"},
+    "driven": {"meaning": "驅動；促使（drive 的過去分詞）"},
+    "east": {"meaning": "東部的；東方的"},
+    "eastern": {"meaning": "東部的"},
+    "elsewhere": {"meaning": "在其他地方"},
+    "emergency": {"meaning": "緊急情況；應急的"},
+    "engine": {"meaning": "引擎；發動機"},
+    "exceed": {"meaning": "超過；超越"},
+    "expected": {"meaning": "預期的；預料的（expect 的過去分詞）"},
+    "explained": {"meaning": "解釋；說明（explain 的過去式）"},
+    "extreme": {"meaning": "極端的；劇烈的"},
+    "facing": {"meaning": "面臨；面對（face 的現在分詞）"},
+    "far": {"meaning": "遠遠地；大幅地"},
+    "feeding": {"meaning": "輸送；供應（feed 的現在分詞）"},
+    "fire": {"meaning": "火災；野火"},
+    "first": {"meaning": "第一的；首波的"},
+    "followed": {"meaning": "緊接著；跟隨（follow 的過去分詞）"},
+    "for": {"meaning": "為了；持續（某段時間）"},
+    "forecast": {"meaning": "預測；預報"},
+    "forecasters": {"meaning": "氣象預報員"},
+    "forties": {"meaning": "四十多度"},
+    "forty": {"meaning": "四十"},
+    "four": {"meaning": "四"},
+    "friday": {"meaning": "星期五"},
+    "from": {"meaning": "從…開始"},
+    "garry": {"meaning": "蓋瑞（人名）"},
+    "half": {"meaning": "一半"},
+    "have": {"meaning": "已經（完成式助動詞）"},
+    "health": {"meaning": "健康；衛生"},
+    "heat": {"meaning": "高溫；熱氣"},
+    "heat-related": {"meaning": "與高溫相關的；熱傷害的"},
+    "heatwave": {"meaning": "熱浪"},
+    "high": {"meaning": "高的；高氣壓"},
+    "hines": {"meaning": "海因斯（姓氏）"},
+    "hit": {"meaning": "達到；觸及"},
+    "hot": {"meaning": "炎熱的"},
+    "hunter": {"meaning": "獵人谷（澳洲新南威爾斯地區名）"},
+    "hydrated": {"meaning": "補充水分的；水分充足的"},
+    "illawarra": {"meaning": "伊拉瓦拉（澳洲新南威爾斯地區名）"},
+    "illness": {"meaning": "疾病；不適"},
+    "in": {"meaning": "在…之中；於"},
+    "inland": {"meaning": "內陸的"},
+    "intense": {"meaning": "強烈的；劇烈的"},
+    "into": {"meaning": "進入；達到"},
+    "is": {"meaning": "是；正在（be 動詞單數現在式）"},
+    "issued": {"meaning": "發布；發出（issue 的過去式／過去分詞）"},
+    "its": {"meaning": "它的"},
+    "kimberley": {"meaning": "金伯利（西澳地區名）"},
+    "levels": {"meaning": "水準；高度"},
+    "limit": {"meaning": "限制；減少"},
+    "long": {"meaning": "長的；遠的（a long way）"},
+    "mainland": {"meaning": "本土的；大陸的"},
+    "major": {"meaning": "重大的；主要的"},
+    "mallee": {"meaning": "馬利（維多利亞州地區名）"},
+    "maximum": {"meaning": "最高的；最大限度的"},
+    "may": {"meaning": "可能"},
+    "meanwhile": {"meaning": "與此同時；另一方面"},
+    "melbourne": {"meaning": "墨爾本（澳洲維多利亞州首府）"},
+    "mercury": {"meaning": "水銀柱；氣溫"},
+    "meteorologist": {"meaning": "氣象學家"},
+    "meteorologists": {"meaning": "氣象學家（複數）"},
+    "meteorology": {"meaning": "氣象學"},
+    "mid": {"meaning": "中部的"},
+    "mildura": {"meaning": "米爾杜拉（維多利亞州城市）"},
+    "minimum": {"meaning": "最低的；最低限度的"},
+    "most": {"meaning": "最…的"},
+    "murraylands": {"meaning": "墨瑞蘭茲（南澳地區名）"},
+    "nation's": {"meaning": "該國的；全國的"},
+    "near": {"meaning": "接近；在…附近"},
+    "nearby": {"meaning": "鄰近的；附近的"},
+    "new": {"meaning": "新的（此處指新南威爾斯）"},
+    "night": {"meaning": "夜晚"},
+    "night-time": {"meaning": "夜間的"},
+    "nights": {"meaning": "夜晚（複數）"},
+    "normal": {"meaning": "正常的"},
+    "north": {"meaning": "北部的"},
+    "northern": {"meaning": "北部的；北方的"},
+    "noted": {"meaning": "指出；提到（note 的過去式）"},
+    "noting": {"meaning": "指出；提到（note 的現在分詞）"},
+    "of": {"meaning": "…的"},
+    "officer": {"meaning": "官員；長官"},
+    "officials": {"meaning": "官員（複數）"},
+    "often": {"meaning": "經常；時常"},
+    "on": {"meaning": "在（某天）"},
+    "outdoor": {"meaning": "戶外的"},
+    "over": {"meaning": "在…期間；在…上方"},
+    "overnight": {"meaning": "夜間的；整夜的"},
+    "people": {"meaning": "民眾；人們"},
+    "persistent": {"meaning": "持續的；滯留不散的"},
+    "perth": {"meaning": "伯斯（西澳首府）"},
+    "picot": {"meaning": "皮科特（姓氏）"},
+    "pilbara": {"meaning": "皮爾巴拉（西澳地區名）"},
+    "populated": {"meaning": "人口稠密的"},
+    "precautions": {"meaning": "預防措施；防範"},
+    "preparing": {"meaning": "準備（prepare 的現在分詞）"},
+    "pressure": {"meaning": "氣壓；壓力"},
+    "projected": {"meaning": "預測的；推算的（project 的過去分詞）"},
+    "ratings": {"meaning": "等級；評級"},
+    "reach": {"meaning": "達到；升至"},
+    "readings": {"meaning": "讀數；氣溫觀測值"},
+    "region": {"meaning": "地區；區域"},
+    "regions": {"meaning": "地區（複數）"},
+    "remain": {"meaning": "維持；保持"},
+    "residents": {"meaning": "居民"},
+    "riverina": {"meaning": "瑞福利納（新南威爾斯地區名）"},
+    "row": {"meaning": "連續（in a row）"},
+    "said": {"meaning": "表示；說（say 的過去式）"},
+    "season": {"meaning": "季節"},
+    "seasonal": {"meaning": "季節性的"},
+    "see": {"meaning": "出現；迎來"},
+    "senior": {"meaning": "資深的；高級的"},
+    "set": {"meaning": "預計將；準備好"},
+    "several": {"meaning": "數個；幾個"},
+    "sharp": {"meaning": "急劇的；明顯的"},
+    "shifting": {"meaning": "轉變中的；移動的"},
+    "signs": {"meaning": "徵兆；跡象"},
+    "sit": {"meaning": "處於；位於"},
+    "so": {"meaning": "如此；迄今（so far）"},
+    "soaring": {"meaning": "飆升的；急劇上升的"},
+    "south": {"meaning": "南方的；南部的"},
+    "southeast": {"meaning": "東南部"},
+    "southern": {"meaning": "南部的"},
+    "southward": {"meaning": "向南地"},
+    "spikes": {"meaning": "急劇上升；高峰"},
+    "states": {"meaning": "州（複數）"},
+    "stay": {"meaning": "保持；維持"},
+    "subsides": {"meaning": "消退；減弱（subside 的第三人稱單數現在式）"},
+    "summer": {"meaning": "夏季"},
+    "sunday": {"meaning": "星期日"},
+    "superintendent": {"meaning": "主管；督察"},
+    "surge": {"meaning": "飆升；猛增"},
+    "sydney": {"meaning": "雪梨（澳洲新南威爾斯首府）"},
+    "system": {"meaning": "系統"},
+    "take": {"meaning": "採取"},
+    "temperatures": {"meaning": "氣溫；溫度"},
+    "territory": {"meaning": "領地（此處指澳洲北領地）"},
+    "that": {"meaning": "那；那個（引導子句）"},
+    "the": {"meaning": "這；該（定冠詞）"},
+    "thirty": {"meaning": "三十"},
+    "thirty-five": {"meaning": "三十五"},
+    "thirty-one": {"meaning": "三十一"},
+    "thirty-seven": {"meaning": "三十七"},
+    "thirty-six": {"meaning": "三十六"},
+    "thirty-three": {"meaning": "三十三"},
+    "thirty-two": {"meaning": "三十二"},
+    "thursday": {"meaning": "星期四"},
+    "to": {"meaning": "到；朝向；不定詞標記"},
+    "toward": {"meaning": "朝向；往"},
+    "trapping": {"meaning": "困住；滯留（trap 的現在分詞）"},
+    "twenties": {"meaning": "二十多度"},
+    "twenty-five": {"meaning": "二十五"},
+    "until": {"meaning": "直到"},
+    "unusually": {"meaning": "異常地；不尋常地"},
+    "urging": {"meaning": "呼籲；敦促（urge 的現在分詞）"},
+    "victoria": {"meaning": "維多利亞州"},
+    "victoria's": {"meaning": "維多利亞州的"},
+    "wales": {"meaning": "威爾斯（此處指新南威爾斯）"},
+    "warm": {"meaning": "溫暖的；悶熱的"},
+    "warmth": {"meaning": "高溫；暖意"},
+    "warning": {"meaning": "警告（warn 的現在分詞）"},
+    "warnings": {"meaning": "警報；警告（複數）"},
+    "watch": {"meaning": "留意；觀察"},
+    "way": {"meaning": "程度；距離（a long way）"},
+    "weather": {"meaning": "氣象；天氣"},
+    "wednesday": {"meaning": "星期三"},
+    "week": {"meaning": "週；星期"},
+    "weekend": {"meaning": "週末"},
+    "well": {"meaning": "以及（as well as）"},
+    "were": {"meaning": "曾是（be 動詞複數過去式）"},
+    "western": {"meaning": "西部的；西方的"},
+    "whereas": {"meaning": "然而；相較之下"},
+    "while": {"meaning": "而；同時"},
+    "will": {"meaning": "將會"},
+    "winds": {"meaning": "風；氣流"},
+    "with": {"meaning": "隨著；伴隨著"}
+  },
+  "quiz": [
+    {
+      "question": "According to the Bureau of Meteorology, what makes this early summer heatwave notable across Australia?",
+      "choices": [
+        {
+          "text": "All mainland states are expected to see maximum temperatures above forty degrees Celsius.",
+          "explanation": "正確：氣象局警告所有澳洲本土各州的最高氣溫都預計超過攝氏 40 度。"
+        },
+        {
+          "text": "Only coastal cities in New South Wales will experience above-average temperatures.",
+          "explanation": "錯誤：不只是新南威爾斯沿岸，所有本土各州與多座城市都將出現高溫。"
+        },
+        {
+          "text": "Overnight temperatures are forecast to drop below seasonal averages.",
+          "explanation": "錯誤：文中指出夜間氣溫也將遠高於季節平均水準。"
+        },
+        {
+          "text": "Melbourne will remain hotter than Mildura throughout the entire weekend.",
+          "explanation": "錯誤：墨爾本週三之後將降溫至 20 多度，而米爾杜拉週日預計達 40 度。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "氣象局警告所有澳洲本土各州的最高氣溫都預計超過攝氏 40 度，且白天與夜間氣溫都將遠高於季節平均。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "maximum temperatures across all mainland states are expected to exceed forty degrees Celsius."
+        },
+        {
+          "paragraph": 2,
+          "quote": "Melbourne will see thirty-two degrees on Wednesday before cooling into the twenties until Sunday, whereas Mildura in northern Victoria is projected to reach forty degrees by Sunday."
+        }
+      ]
+    },
+    {
+      "question": "What atmospheric factors are causing the extreme heat to affect New South Wales?",
+      "choices": [
+        {
+          "text": "Cold ocean currents pushing dry air inland from Victoria",
+          "explanation": "錯誤：文中未提及寒流或海洋洋流。"
+        },
+        {
+          "text": "Shifting winds carrying hot air from northern Western Australia and a persistent high pressure system",
+          "explanation": "正確：轉向的風將西澳北部的熱空氣帶往東南，且新南威爾斯上空的滯留高氣壓困住並加劇高溫。"
+        },
+        {
+          "text": "Tropical storms stalling over the Northern Territory and Queensland",
+          "explanation": "錯誤：文中未提及熱帶風暴。"
+        },
+        {
+          "text": "Rapid cooling in the Kimberley and Pilbara regions",
+          "explanation": "錯誤：金伯利與皮爾巴拉地區正發布熱浪警報，並非降溫。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "文中指出西澳北部累積的熱空氣被轉向的風帶往東南方，而新南威爾斯州上空的持續高氣壓系統則困住並加劇高溫。",
+      "evidence": [
+        {
+          "paragraph": 3,
+          "quote": "Meteorologists said shifting winds are dragging that hot air toward the southeast, while a persistent high pressure system over New South Wales is trapping and amplifying the warmth."
+        }
+      ]
+    },
+    {
+      "question": "What advice did New South Wales Ambulance superintendent Bryce Picot give residents?",
+      "choices": [
+        {
+          "text": "Evacuate coastal suburbs before Wednesday evening",
+          "explanation": "錯誤：文中未建議撤離沿海郊區。"
+        },
+        {
+          "text": "Avoid using air conditioning during peak afternoon hours",
+          "explanation": "錯誤：文中未提及限制使用冷氣。"
+        },
+        {
+          "text": "Limit outdoor activity, stay hydrated, and watch for heat-related illness even after the heatwave ends",
+          "explanation": "正確：布萊斯·皮科特建議民眾減少戶外活動、保持水分補充，並在熱浪退去後數天內留意熱傷害徵兆。"
+        },
+        {
+          "text": "Wait until Friday before checking local fire danger ratings",
+          "explanation": "錯誤：極端火災危險警報已於週三及週四陸續發布。"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": "布萊斯·皮科特建議民眾減少戶外活動、保持水分補充，並在熱浪消退後數天內持續留意熱傷害相關症狀。",
+      "evidence": [
+        {
+          "paragraph": 4,
+          "quote": "advised people to limit outdoor activity, stay hydrated, and watch for signs of heat-related illness for several days after the heatwave subsides."
+        }
+      ]
+    }
+  ]
+}
