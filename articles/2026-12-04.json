@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "level": "B2",
+  "title": "Major Tech and AI Giants Urge Rapid Shift to Post-Quantum Encryption",
+  "topic": "科技業新聞",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "A coalition of eight major technology and artificial intelligence companies, ",
+        "zh": "由八家大型科技與人工智慧企業組成的聯盟，"
+      },
+      {
+        "en": "including OpenAI, Anthropic, Microsoft, Google, and Apple, ",
+        "zh": "包括 OpenAI、Anthropic、微軟、Google 與蘋果，"
+      },
+      {
+        "en": "has urged organizations worldwide to implement advanced encryption across their systems as soon as possible. ",
+        "zh": "已呼籲全球機構儘快在自家系統全面導入進階加密技術。"
+      },
+      {
+        "en": "The rare joint statement, also backed by Amazon, Cloudflare, and Oracle, ",
+        "zh": "這份罕見的聯合聲明亦獲得亞馬遜、Cloudflare 與甲骨文支持，"
+      },
+      {
+        "en": "followed an urgent notice from the United States National Security Agency, ",
+        "zh": "發布於美國國家安全局發出緊急通知之後，"
+      },
+      {
+        "en": "with one prominent industry figure warning executives not to ignore the alert. ",
+        "zh": "更有重量級業界人士警告企業高層切勿輕忽這項警訊。"
+      },
+      {
+        "en": "According to the agency, unspecified discoveries by leading artificial intelligence laboratories ",
+        "zh": "根據該機構表示，頂尖人工智慧實驗室未公開的技術發現"
+      },
+      {
+        "en": "pose a significant threat to cryptographic systems protecting sensitive information online, ",
+        "zh": "對保護網路敏感資訊的現有加密系統構成重大威脅，"
+      },
+      {
+        "en": "prompting federal officials to warn that emerging capabilities could erode longstanding protections across global networks.",
+        "zh": "促使聯邦官員警告新興技術能力恐削弱全球網路長期以來的防護。"
+      }
+    ],
+    [
+      {
+        "en": "Hours after the government notice was released, ",
+        "zh": "在政府通知發布數小時後，"
+      },
+      {
+        "en": "the technology companies declared strong support for rapidly adopting post-quantum cryptography standards. ",
+        "zh": "多家科技巨頭隨即表態全力支持加速採用抗量子加密標準。"
+      },
+      {
+        "en": "Cryptographic systems underpin everyday digital trust, ",
+        "zh": "密碼學系統支撐著日常的數位信任，"
+      },
+      {
+        "en": "from authenticating websites so customers know they are transacting with the right company ",
+        "zh": "從驗證網站身分讓顧客確認自己正與正確企業交易，"
+      },
+      {
+        "en": "to scrambling data in transit so hackers and spies cannot intercept private communications. ",
+        "zh": "到在傳輸過程中將資料加密，防止駭客與間諜攔截私人通訊。"
+      },
+      {
+        "en": "Under normal conditions, modern encryption safeguards banking credentials, corporate emails, and personal health records from unauthorized outsiders. ",
+        "zh": "在正常情況下，現代加密技術能保護銀行憑證、企業電子郵件與個人健康紀錄免遭未經授權的外人窺探。"
+      },
+      {
+        "en": "For years, security experts have warned that advanced quantum computers, ",
+        "zh": "多年來資安專家一直警告，一旦先進量子電腦問世，"
+      },
+      {
+        "en": "even though they have yet to arrive in a meaningful way, ",
+        "zh": "儘管該技術至今尚未達到具實質威脅的規模，"
+      },
+      {
+        "en": "could eventually break conventional encryption techniques and require entirely new mathematical defenses.",
+        "zh": "未來仍可能破解傳統加密技術，迫使全球改採全新的數學防禦機制。"
+      }
+    ],
+    [
+      {
+        "en": "However, the latest warnings imply that artificial intelligence systems themselves ",
+        "zh": "然而，最新警訊暗示人工智慧系統本身"
+      },
+      {
+        "en": "are threatening to achieve decryption breakthroughs previously thought possible only with quantum machines. ",
+        "zh": "正威脅著在解密領域取得過去認為僅量子電腦才能達成的突破。"
+      },
+      {
+        "en": "Rafe Pilling, a senior director at the cybersecurity firm Sophos, ",
+        "zh": "資安公司 Sophos 資深總監雷夫·皮林指出，"
+      },
+      {
+        "en": "noted that recent artificial intelligence research may undermine traditional encryption ",
+        "zh": "近期人工智慧研究可能削弱傳統加密的安全性，"
+      },
+      {
+        "en": "and make it feasible to attack certain algorithms through classical computing methods. ",
+        "zh": "並使透過傳統而非量子運算方法攻擊特定演算法成為可能。"
+      },
+      {
+        "en": "At the same time, both Pilling and federal officials stressed ",
+        "zh": "與此同時，皮林與美國聯邦官員皆強調"
+      },
+      {
+        "en": "that recent developments do not present an immediate and widespread threat to algorithms currently in use. ",
+        "zh": "近期進展尚未對目前使用中的演算法構成立即且廣泛的威脅。"
+      },
+      {
+        "en": "In an additional statement alongside partner agencies, the National Security Agency stressed that industry and government share an urgent obligation ",
+        "zh": "在與夥伴機構共同發布的補充聲明中，國安局強調產業界與政府共同肩負迫切責任，"
+      },
+      {
+        "en": "to work together and upgrade digital infrastructure without delay.",
+        "zh": "必須刻不容緩地攜手升級數位基礎設施。"
+      }
+    ],
+    [
+      {
+        "en": "Advising enterprises to accelerate the migration as soon as possible, ",
+        "zh": "在建議企業儘速加快加密遷移腳步之際，"
+      },
+      {
+        "en": "the eight technology firms pledged to help organizations and governments implement the transition across the internet. ",
+        "zh": "這八家科技公司承諾將協助各機構與政府在整個網路環境落實這項轉型。"
+      },
+      {
+        "en": "Because malicious actors can capture encrypted traffic today and store it until stronger tools emerge, ",
+        "zh": "由於惡意攻擊者如今就能攔截加密流量並儲存，待更強大的破解工具出現後再行解密，"
+      },
+      {
+        "en": "delaying defensive upgrades creates lasting exposure for financial, medical, and government records. ",
+        "zh": "延遲安全升級將為金融、醫療與政府紀錄帶來長期的外洩風險。"
+      },
+      {
+        "en": "Security teams must therefore audit existing software dependencies, ",
+        "zh": "因此資安團隊必須盤點現有軟體的加密相依性、"
+      },
+      {
+        "en": "replace outdated digital certificates, and test hardened standards ",
+        "zh": "汰換過時的數位憑證，並測試強化後的新標準，"
+      },
+      {
+        "en": "before emerging computational threats outpace current safeguards. ",
+        "zh": "以免新興運算威脅超越現有的防護能力。"
+      },
+      {
+        "en": "While the transition will require careful coordination among cloud providers, software vendors, and enterprise engineers, technology leaders insisted the effort cannot wait.",
+        "zh": "雖然這場轉換需要雲端服務商、軟體供應商與企業工程師仔細協調，但科技領袖堅持這項行動已刻不容緩。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {"meaning": "一個；某個"},
+    "accelerate": {"meaning": "加速；加快"},
+    "according": {"meaning": "根據；依照"},
+    "achieve": {"meaning": "達成；實現"},
+    "across": {"meaning": "遍及；橫跨"},
+    "actors": {"meaning": "行為者；攻擊者（malicious actors）"},
+    "additional": {"meaning": "額外的；補充的"},
+    "adopting": {"meaning": "採用（adopt 的現在分詞）"},
+    "advanced": {"meaning": "先進的；進階的"},
+    "advising": {"meaning": "建議；勸告（advise 的現在分詞）"},
+    "after": {"meaning": "在…之後"},
+    "agencies": {"meaning": "機構；署（agency 的複數）"},
+    "agency": {"meaning": "機構；局處"},
+    "alert": {"meaning": "警訊；警報"},
+    "algorithms": {"meaning": "演算法（algorithm 的複數）"},
+    "alongside": {"meaning": "連同；與…一起"},
+    "also": {"meaning": "也；亦"},
+    "amazon": {"meaning": "亞馬遜（公司名）"},
+    "among": {"meaning": "在…之間"},
+    "an": {"meaning": "一個（用於母音開頭詞前）"},
+    "and": {"meaning": "和；與"},
+    "anthropic": {"meaning": "Anthropic（AI 公司名）"},
+    "apple": {"meaning": "蘋果公司"},
+    "are": {"meaning": "是；正在（be 動詞複數現在式）"},
+    "arrive": {"meaning": "出現；到來"},
+    "artificial": {"meaning": "人工的"},
+    "as": {"meaning": "如同；儘快（as soon as possible）"},
+    "at": {"meaning": "在（某時點）"},
+    "attack": {"meaning": "攻擊"},
+    "audit": {"meaning": "盤點；稽核"},
+    "authenticating": {"meaning": "驗證…的真實性（authenticate 的現在分詞）"},
+    "backed": {"meaning": "支持的；背書的（back 的過去分詞）"},
+    "banking": {"meaning": "銀行業的；金融的"},
+    "because": {"meaning": "因為"},
+    "before": {"meaning": "在…之前"},
+    "both": {"meaning": "兩者都"},
+    "break": {"meaning": "破解；打破"},
+    "breakthroughs": {"meaning": "突破（breakthrough 的複數）"},
+    "but": {"meaning": "但是"},
+    "by": {"meaning": "由；被"},
+    "can": {"meaning": "能夠；可以"},
+    "cannot": {"meaning": "無法；不能"},
+    "capabilities": {"meaning": "能力（capability 的複數）"},
+    "capture": {"meaning": "攔截；擷取"},
+    "careful": {"meaning": "仔細的；審慎的"},
+    "certain": {"meaning": "特定的；某些"},
+    "certificates": {"meaning": "憑證（certificate 的複數）"},
+    "classical": {"meaning": "傳統的；古典的"},
+    "cloud": {"meaning": "雲端的"},
+    "cloudflare": {"meaning": "Cloudflare（網路安全公司）"},
+    "coalition": {"meaning": "聯盟；聯合陣線"},
+    "communications": {"meaning": "通訊（communication 的複數）"},
+    "companies": {"meaning": "公司；企業（company 的複數）"},
+    "company": {"meaning": "公司"},
+    "computational": {"meaning": "運算的；計算的"},
+    "computers": {"meaning": "電腦（computer 的複數）"},
+    "computing": {"meaning": "運算；計算"},
+    "conditions": {"meaning": "情況；條件（condition 的複數）"},
+    "conventional": {"meaning": "傳統的；常規的"},
+    "coordination": {"meaning": "協調；配合"},
+    "corporate": {"meaning": "企業的；公司的"},
+    "could": {"meaning": "可能；能夠"},
+    "creates": {"meaning": "造成；產生（create 的第三人稱單數現在式）"},
+    "credentials": {"meaning": "憑證；登入資訊（credential 的複數）"},
+    "cryptographic": {"meaning": "密碼學的；加密的"},
+    "cryptography": {"meaning": "密碼學"},
+    "current": {"meaning": "目前的；現行的"},
+    "currently": {"meaning": "目前；當前"},
+    "customers": {"meaning": "顧客；客戶（customer 的複數）"},
+    "cybersecurity": {"meaning": "網路安全；資安"},
+    "data": {"meaning": "資料；數據"},
+    "declared": {"meaning": "宣布；表態（declare 的過去式）"},
+    "decryption": {"meaning": "解密"},
+    "defenses": {"meaning": "防禦機制（defense 的複數）"},
+    "defensive": {"meaning": "防禦性的"},
+    "delay": {"meaning": "延遲；耽擱"},
+    "delaying": {"meaning": "延遲（delay 的現在分詞）"},
+    "dependencies": {"meaning": "相依性；依賴項目"},
+    "developments": {"meaning": "進展；發展（development 的複數）"},
+    "digital": {"meaning": "數位的"},
+    "director": {"meaning": "總監；主管"},
+    "discoveries": {"meaning": "發現（discovery 的複數）"},
+    "do": {"meaning": "助動詞（構成否定或疑問）"},
+    "effort": {"meaning": "努力；行動"},
+    "eight": {"meaning": "八"},
+    "emails": {"meaning": "電子郵件（email 的複數）"},
+    "emerge": {"meaning": "出現；浮現"},
+    "emerging": {"meaning": "新興的"},
+    "encrypted": {"meaning": "加密的"},
+    "encryption": {"meaning": "加密；加密技術"},
+    "engineers": {"meaning": "工程師（engineer 的複數）"},
+    "enterprise": {"meaning": "企業；企業級的"},
+    "enterprises": {"meaning": "企業（enterprise 的複數）"},
+    "entirely": {"meaning": "完全地"},
+    "erode": {"meaning": "削弱；侵蝕"},
+    "even": {"meaning": "即使；甚至"},
+    "eventually": {"meaning": "最終；終究"},
+    "everyday": {"meaning": "日常的"},
+    "executives": {"meaning": "高階主管（executive 的複數）"},
+    "existing": {"meaning": "現有的"},
+    "experts": {"meaning": "專家（expert 的複數）"},
+    "exposure": {"meaning": "暴露；外洩風險"},
+    "feasible": {"meaning": "可行的"},
+    "federal": {"meaning": "聯邦的"},
+    "figure": {"meaning": "人物"},
+    "financial": {"meaning": "金融的；財務的"},
+    "firm": {"meaning": "公司；事務所"},
+    "firms": {"meaning": "公司（firm 的複數）"},
+    "followed": {"meaning": "緊接著；跟隨（follow 的過去式）"},
+    "for": {"meaning": "為了；持續（某段時間）"},
+    "from": {"meaning": "從…"},
+    "global": {"meaning": "全球的"},
+    "google": {"meaning": "Google（科技公司名）"},
+    "government": {"meaning": "政府"},
+    "governments": {"meaning": "各國政府（government 的複數）"},
+    "hackers": {"meaning": "駭客（hacker 的複數）"},
+    "hardened": {"meaning": "強化後的；加固的"},
+    "has": {"meaning": "已經（have 的第三人稱單數）"},
+    "have": {"meaning": "已經（完成式助動詞）"},
+    "health": {"meaning": "健康"},
+    "help": {"meaning": "協助"},
+    "hours": {"meaning": "小時（hour 的複數）"},
+    "however": {"meaning": "然而"},
+    "ignore": {"meaning": "忽視；忽略"},
+    "immediate": {"meaning": "立即的"},
+    "implement": {"meaning": "實施；落實"},
+    "imply": {"meaning": "暗示；意味著"},
+    "in": {"meaning": "在…之中；使用中"},
+    "including": {"meaning": "包括"},
+    "industry": {"meaning": "產業界；業界"},
+    "information": {"meaning": "資訊"},
+    "infrastructure": {"meaning": "基礎設施"},
+    "insisted": {"meaning": "堅持；強調（insist 的過去式）"},
+    "intelligence": {"meaning": "智慧（artificial intelligence 人工智慧）"},
+    "intercept": {"meaning": "攔截；截獲"},
+    "internet": {"meaning": "網際網路"},
+    "is": {"meaning": "是（be 動詞單數現在式）"},
+    "it": {"meaning": "它"},
+    "joint": {"meaning": "聯合的；共同的"},
+    "know": {"meaning": "知道；確認"},
+    "laboratories": {"meaning": "實驗室（laboratory 的複數）"},
+    "lasting": {"meaning": "長期的；持久的"},
+    "latest": {"meaning": "最新的"},
+    "leaders": {"meaning": "領袖；領導人（leader 的複數）"},
+    "leading": {"meaning": "頂尖的；領先的"},
+    "longstanding": {"meaning": "長期存在的"},
+    "machines": {"meaning": "機器；電腦（machine 的複數）"},
+    "major": {"meaning": "重大的；主要的"},
+    "make": {"meaning": "使；讓"},
+    "malicious": {"meaning": "惡意的"},
+    "mathematical": {"meaning": "數學的"},
+    "may": {"meaning": "可能"},
+    "meaningful": {"meaning": "有實質意義的"},
+    "medical": {"meaning": "醫療的"},
+    "methods": {"meaning": "方法（method 的複數）"},
+    "microsoft": {"meaning": "微軟（公司名）"},
+    "migration": {"meaning": "遷移；系統轉換"},
+    "modern": {"meaning": "現代的"},
+    "must": {"meaning": "必須"},
+    "national": {"meaning": "國家的"},
+    "networks": {"meaning": "網路（network 的複數）"},
+    "new": {"meaning": "新的"},
+    "normal": {"meaning": "正常的"},
+    "not": {"meaning": "不；非"},
+    "noted": {"meaning": "指出；提到（note 的過去式）"},
+    "notice": {"meaning": "通知；公告"},
+    "obligation": {"meaning": "責任；義務"},
+    "of": {"meaning": "…的"},
+    "officials": {"meaning": "官員（official 的複數）"},
+    "one": {"meaning": "一位；一個"},
+    "online": {"meaning": "線上的；在網路上"},
+    "only": {"meaning": "僅；只有"},
+    "openai": {"meaning": "OpenAI（AI 公司名）"},
+    "oracle": {"meaning": "甲骨文（科技公司名）"},
+    "organizations": {"meaning": "機構；組織（organization 的複數）"},
+    "outdated": {"meaning": "過時的"},
+    "outpace": {"meaning": "超越；領先"},
+    "outsiders": {"meaning": "外人；外部人士（outsider 的複數）"},
+    "partner": {"meaning": "夥伴；合作的"},
+    "personal": {"meaning": "個人的"},
+    "pilling": {"meaning": "皮林（姓氏）"},
+    "pledged": {"meaning": "承諾（pledge 的過去式）"},
+    "pose": {"meaning": "構成；造成"},
+    "possible": {"meaning": "可能的"},
+    "post-quantum": {"meaning": "抗量子的；後量子的"},
+    "present": {"meaning": "構成；呈現"},
+    "previously": {"meaning": "先前；過去"},
+    "private": {"meaning": "私人的；機密的"},
+    "prominent": {"meaning": "重量級的；傑出的"},
+    "prompting": {"meaning": "促使；引發（prompt 的現在分詞）"},
+    "protecting": {"meaning": "保護（protect 的現在分詞）"},
+    "protections": {"meaning": "防護措施（protection 的複數）"},
+    "providers": {"meaning": "供應商；服務商（provider 的複數）"},
+    "quantum": {"meaning": "量子"},
+    "rafe": {"meaning": "雷夫（人名）"},
+    "rapidly": {"meaning": "快速地；迅速地"},
+    "rare": {"meaning": "罕見的"},
+    "read": {"meaning": "讀取；閱讀"},
+    "recent": {"meaning": "近期的"},
+    "records": {"meaning": "紀錄；檔案（record 的複數）"},
+    "released": {"meaning": "發布（release 的過去分詞）"},
+    "replace": {"meaning": "汰換；取代"},
+    "require": {"meaning": "需要；要求"},
+    "research": {"meaning": "研究"},
+    "right": {"meaning": "正確的"},
+    "safeguards": {"meaning": "防護措施；保護（safeguard 的複數／第三人稱單數）"},
+    "same": {"meaning": "相同的（at the same time 與此同時）"},
+    "scrambling": {"meaning": "將…加密擾亂（scramble 的現在分詞）"},
+    "scrambles": {"meaning": "將…加密擾亂（scramble 的第三人稱單數現在式）"},
+    "security": {"meaning": "安全；資安"},
+    "senior": {"meaning": "資深的；高級的"},
+    "sensitive": {"meaning": "敏感的；機密的"},
+    "share": {"meaning": "共同分擔；共有"},
+    "significant": {"meaning": "重大的；顯著的"},
+    "so": {"meaning": "如此；以便"},
+    "software": {"meaning": "軟體"},
+    "soon": {"meaning": "很快地（as soon as possible 儘快）"},
+    "sophos": {"meaning": "Sophos（資安公司名）"},
+    "spies": {"meaning": "間諜（spy 的複數）"},
+    "standards": {"meaning": "標準（standard 的複數）"},
+    "statement": {"meaning": "聲明"},
+    "states": {"meaning": "州；國家（United States 美國）"},
+    "store": {"meaning": "儲存"},
+    "stressed": {"meaning": "強調（stress 的過去式）"},
+    "strong": {"meaning": "強烈的；堅定的"},
+    "stronger": {"meaning": "更強大的（strong 的比較級）"},
+    "support": {"meaning": "支持"},
+    "systems": {"meaning": "系統（system 的複數）"},
+    "teams": {"meaning": "團隊（team 的複數）"},
+    "techniques": {"meaning": "技術（technique 的複數）"},
+    "technology": {"meaning": "科技"},
+    "test": {"meaning": "測試"},
+    "that": {"meaning": "那；引導子句"},
+    "the": {"meaning": "這；該（定冠詞）"},
+    "their": {"meaning": "他們的"},
+    "themselves": {"meaning": "它們自己；本身"},
+    "therefore": {"meaning": "因此"},
+    "they": {"meaning": "他們"},
+    "though": {"meaning": "雖然（even though 儘管）"},
+    "thought": {"meaning": "認為（think 的過去分詞）"},
+    "threat": {"meaning": "威脅"},
+    "threatening": {"meaning": "正在威脅（threaten 的現在分詞）"},
+    "threats": {"meaning": "威脅（threat 的複數）"},
+    "through": {"meaning": "透過"},
+    "time": {"meaning": "時間（at the same time 同時）"},
+    "to": {"meaning": "到；不定詞標記"},
+    "today": {"meaning": "今天；現今"},
+    "together": {"meaning": "一起；共同"},
+    "tools": {"meaning": "工具（tool 的複數）"},
+    "traditional": {"meaning": "傳統的"},
+    "traffic": {"meaning": "網路流量"},
+    "transacting": {"meaning": "交易（transact 的現在分詞）"},
+    "transit": {"meaning": "傳輸過程（in transit）"},
+    "transition": {"meaning": "轉型；過渡"},
+    "trust": {"meaning": "信任"},
+    "unauthorized": {"meaning": "未經授權的"},
+    "under": {"meaning": "在…情況下"},
+    "undermine": {"meaning": "削弱；破壞"},
+    "underpin": {"meaning": "支撐；作為…的基礎"},
+    "united": {"meaning": "聯合的（United States 美國）"},
+    "unspecified": {"meaning": "未公開說明的；未指明的"},
+    "until": {"meaning": "直到"},
+    "upgrade": {"meaning": "升級"},
+    "upgrades": {"meaning": "升級（名詞複數）"},
+    "urged": {"meaning": "呼籲；敦促（urge 的過去式）"},
+    "urgent": {"meaning": "緊急的"},
+    "use": {"meaning": "使用（in use 使用中）"},
+    "vendors": {"meaning": "供應商；廠商（vendor 的複數）"},
+    "wait": {"meaning": "等待"},
+    "warn": {"meaning": "警告"},
+    "warned": {"meaning": "警告（warn 的過去式）"},
+    "warning": {"meaning": "警告（warn 的現在分詞）"},
+    "warnings": {"meaning": "警告（名詞複數）"},
+    "was": {"meaning": "是；被（be 動詞單數過去式）"},
+    "way": {"meaning": "方式；程度"},
+    "websites": {"meaning": "網站（website 的複數）"},
+    "while": {"meaning": "雖然；同時"},
+    "widespread": {"meaning": "廣泛的"},
+    "will": {"meaning": "將會"},
+    "with": {"meaning": "隨著；與"},
+    "without": {"meaning": "沒有；不"},
+    "work": {"meaning": "合作；運作"},
+    "worldwide": {"meaning": "全球地"},
+    "years": {"meaning": "多年；年（year 的複數）"},
+    "yet": {"meaning": "尚未（have yet to）"}
+  },
+  "quiz": [
+    {
+      "question": "Why did the eight technology and AI companies issue a joint statement urging a shift to post-quantum cryptography?",
+      "choices": [
+        {
+          "text": "The US National Security Agency warned that recent AI discoveries pose a significant threat to existing encryption.",
+          "explanation": "正確：美國國安局通知指出頂尖 AI 實驗室的發現對保護敏感資訊的加密系統構成重大威脅。"
+        },
+        {
+          "text": "Quantum computers have already broken all major banking websites worldwide.",
+          "explanation": "錯誤：文中指出量子電腦尚未達到具實質威脅的規模。"
+        },
+        {
+          "text": "Amazon and Oracle decided to discontinue support for all web certificates.",
+          "explanation": "錯誤：八家公司是聯合支持導入抗量子加密標準，並非停用憑證。"
+        },
+        {
+          "text": "Government agencies banned classical computing methods across the internet.",
+          "explanation": "錯誤：文中未提及禁止傳統運算方法。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "美國國家安全局發出警訊，指頂尖 AI 實驗室未公開的發現對現行加密系統構成重大威脅，八家科技巨頭隨即表態支持加速導入抗量子加密標準。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "According to the agency, unspecified discoveries by leading artificial intelligence laboratories pose a significant threat to cryptographic systems protecting sensitive information online,"
+        },
+        {
+          "paragraph": 2,
+          "quote": "Hours after the government notice was released, the technology companies declared strong support for rapidly adopting post-quantum cryptography standards."
+        }
+      ]
+    },
+    {
+      "question": "What did Sophos senior director Rafe Pilling suggest about the new AI research?",
+      "choices": [
+        {
+          "text": "It only affects private messages sent on mobile phones.",
+          "explanation": "錯誤：皮林討論的是傳統加密演算法，未限於手機私人訊息。"
+        },
+        {
+          "text": "It may make attacking traditional encryption feasible using classical computers, though there is no immediate threat today.",
+          "explanation": "正確：他指出 AI 研究可能讓傳統運算方法就能攻擊特定演算法，但目前使用中的演算法尚無立即威脅。"
+        },
+        {
+          "text": "It proves that post-quantum cryptography standards are already obsolete.",
+          "explanation": "錯誤：恰恰相反，這更凸顯必須加速轉向抗量子加密標準。"
+        },
+        {
+          "text": "It eliminates the need for governments and industry to upgrade digital infrastructure.",
+          "explanation": "錯誤：政府與業界皆認為必須刻不容緩升級基礎設施。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "Sophos 資深總監皮林指出，AI 研究可能讓攻擊者用傳統運算方法就能破解特定演算法，不過目前使用中的演算法還沒有立即且廣泛的威脅。",
+      "evidence": [
+        {
+          "paragraph": 3,
+          "quote": "noted that recent artificial intelligence research may undermine traditional encryption and make it feasible to attack certain algorithms through classical computing methods."
+        }
+      ]
+    },
+    {
+      "question": "Why does delaying encryption upgrades create long-term risk for organizations?",
+      "choices": [
+        {
+          "text": "Hackers can capture encrypted data now and wait until stronger decryption tools emerge later.",
+          "explanation": "正確：惡意攻擊者現在就能攔截並儲存加密流量，等更強大的破解工具出現後再行解密。"
+        },
+        {
+          "text": "Software dependencies automatically expire after twelve months.",
+          "explanation": "錯誤：文中未提及軟體相依性會在十二個月後自動失效。"
+        },
+        {
+          "text": "Internet traffic speeds slow down unless certificates are replaced weekly.",
+          "explanation": "錯誤：文中未提及每週更換憑證或網速變慢。"
+        },
+        {
+          "text": "Only medical records are protected by post-quantum standards.",
+          "explanation": "錯誤：金融、醫療與政府紀錄皆面臨長期外洩風險。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "惡意行為者可先攔截並儲存目前的加密流量，待未來更強大的解密工具問世後再解開，因此延遲升級會讓金融、醫療與政府資料長期暴露在風險中。",
+      "evidence": [
+        {
+          "paragraph": 4,
+          "quote": "Because malicious actors can capture encrypted traffic today and store it until stronger tools emerge, delaying defensive upgrades creates lasting exposure for financial, medical, and government records."
+        }
+      ]
+    }
+  ]
+}
