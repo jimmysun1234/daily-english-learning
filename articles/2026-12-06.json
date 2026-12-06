@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "level": "B2",
+  "topic": "科技業新聞",
+  "title": "TSMC Breaks Ground on Fifth Arizona Phase Amid Chip Tool Shortages",
+  "sources": [
+    {
+      "name": "TSMC",
+      "title": "TSMC Celebrates Arizona Expansion and South Campus Groundbreaking",
+      "url": "https://pr.tsmc.com/english/news/3358"
+    },
+    {
+      "name": "DIGITIMES",
+      "title": "TSMC breaks ground on fifth Arizona fab phase as Wei highlights tool bottlenecks",
+      "url": "https://www.digitimes.com/news/a20261205VL201.html"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "Taiwan Semiconductor Manufacturing Company held a high-profile groundbreaking ceremony ",
+        "zh": "台積電舉行了一場備受矚目的動土典禮"
+      },
+      {
+        "en": "on December 4, 2026, for the fifth phase of its chip campus in Phoenix, Arizona. ",
+        "zh": "於 2026 年 12 月 4 日，為其亞利桑那州鳳凰城晶片園區第五期工程動土。"
+      },
+      {
+        "en": "The event also marked the official dedication of the company's expanded South Campus, ",
+        "zh": "這場活動同時象徵該公司擴建後的南園區正式啟用，"
+      },
+      {
+        "en": "underscoring how rapidly advanced semiconductor production is scaling in the United States. ",
+        "zh": "凸顯先進半導體製造正迅速在美國擴大產能。"
+      },
+      {
+        "en": "President Donald Trump praised the multibillion-dollar initiative as a historic industrial milestone ",
+        "zh": "美國總統川普盛讚這項數千億美元的計畫是歷史性的工業里程碑"
+      },
+      {
+        "en": "for domestic manufacturing resilience and national technological competitiveness. ",
+        "zh": "有助於強化本土製造韌性與國家科技競爭力。"
+      },
+      {
+        "en": "Senior technology executives from Apple, AMD, Broadcom, and Qualcomm attended the celebration, ",
+        "zh": "來自蘋果、超微、博通與高通的高層主管皆出席這場慶典，"
+      },
+      {
+        "en": "all of whom rely heavily on cutting-edge processors to power data centers and mobile devices.",
+        "zh": "他們全都高度仰賴最尖端的處理器來驅動資料中心與行動裝置。"
+      }
+    ],
+    [
+      {
+        "en": "Despite the celebratory mood, ",
+        "zh": "儘管現場氣氛熱絡，"
+      },
+      {
+        "en": "TSMC Chief Executive Wei used his keynote remarks to deliver a candid message ",
+        "zh": "台積電執行長魏哲家仍利用主題演說傳達了坦率的訊息"
+      },
+      {
+        "en": "about severe global supply constraints across the artificial intelligence hardware market. ",
+        "zh": "關於全球人工智慧硬體市場面臨的嚴峻供應限制。"
+      },
+      {
+        "en": "Addressing major customers who have repeatedly pressed for greater quarterly output, ",
+        "zh": "面對屢次要求增加每季產出的主要客戶，"
+      },
+      {
+        "en": "Wei bluntly stated that he had no additional wafers left to allocate. ",
+        "zh": "魏哲家直言自己已沒有多餘的晶圓可以分配。"
+      },
+      {
+        "en": "Rather than attributing the shortfall to weak factory demand or construction delays, ",
+        "zh": "他並未將產能缺口歸因於晶圓廠需求疲弱或建廠延宕，"
+      },
+      {
+        "en": "he pointed directly to delivery bottlenecks among specialized equipment makers, ",
+        "zh": "而是直接點名專業設備製造商的交貨瓶頸，"
+      },
+      {
+        "en": "urging frustrated buyers to raise their urgent capacity requests directly with tool suppliers.",
+        "zh": "並敦促焦急的買家直接向機台供應商提出迫切的產能要求。"
+      }
+    ],
+    [
+      {
+        "en": "During his speech, ",
+        "zh": "在演說過程中，"
+      },
+      {
+        "en": "Wei playfully yet pointedly asked the audience to remember the faces ",
+        "zh": "魏哲家以半開玩笑卻又切中要害的方式請在場聽眾記住幾張面孔"
+      },
+      {
+        "en": "of senior executives from ASML, Applied Materials, and Lam Research. ",
+        "zh": "也就是來自艾司摩爾、應用材料與科林研發的高層主管。"
+      },
+      {
+        "en": "Extreme ultraviolet lithography systems and precision deposition tools ",
+        "zh": "極紫外光微影系統與精密沉積機台"
+      },
+      {
+        "en": "require months of complex assembly, shipping, and calibration before entering service. ",
+        "zh": "在投入生產前都需要數個月的複雜組裝、運輸與校準。"
+      },
+      {
+        "en": "Following the remarks, ASML reaffirmed its commitment to supporting the Arizona campus ",
+        "zh": "在演說之後，艾司摩爾重申致力於支援亞利桑那州園區"
+      },
+      {
+        "en": "with advanced lithography equipment and dedicated engineering staff. ",
+        "zh": "提供先進微影設備與專屬工程團隊。"
+      },
+      {
+        "en": "Without timely tool installations, even newly constructed cleanrooms cannot begin commercial production ",
+        "zh": "若缺乏及時的機台裝機，即使是剛蓋好的無塵室也無法展開商業量產"
+      },
+      {
+        "en": "for artificial intelligence accelerators, next-generation two-nanometer nodes, and smartphone chips.",
+        "zh": "來製造人工智慧加速器、次世代二奈米製程與智慧型手機晶片。"
+      }
+    ],
+    [
+      {
+        "en": "Alongside the operational warnings, ",
+        "zh": "除了營運層面的提醒之外，"
+      },
+      {
+        "en": "TSMC clarified its financial commitment in Arizona after stage remarks caused confusion ",
+        "zh": "台積電也在台上致詞引發外界混淆後，釐清了在亞利桑那州的財務承諾"
+      },
+      {
+        "en": "over whether total spending had climbed even higher than previously announced. ",
+        "zh": "說明總投資金額是否較先前宣布的數字進一步攀升。"
+      },
+      {
+        "en": "The company confirmed that its committed investment remains 265 billion dollars, ",
+        "zh": "該公司證實其已承諾的投資總額仍維持在 2,650 億美元，"
+      },
+      {
+        "en": "encompassing twelve fabrication and packaging lines plus a dedicated research hub. ",
+        "zh": "涵蓋十二座晶圓製造與封裝產線以及一座專屬研發中心。"
+      },
+      {
+        "en": "These facilities are designed to support leading-edge manufacturing processes ",
+        "zh": "這些設施旨在支援最先進的製造製程"
+      },
+      {
+        "en": "for American technology firms seeking resilient domestic supply chains. ",
+        "zh": "服務尋求強韌本土供應鏈的美國科技企業。"
+      },
+      {
+        "en": "Industry analysts note that as regional fabrication clusters mature across Arizona, ",
+        "zh": "產業分析師指出，隨著亞利桑那州各地的區域晶圓製造聚落逐步成熟，"
+      },
+      {
+        "en": "coordinating equipment logistics and training skilled technicians ",
+        "zh": "協調設備物流與培訓專業技術人員"
+      },
+      {
+        "en": "will remain just as critical as securing long-term capital.",
+        "zh": "將與籌措長期資金同樣關鍵。"
+      }
+    ],
+    [
+      {
+        "en": "Market observers emphasize that expanding fabrication capacity on American soil ",
+        "zh": "市場觀察人士強調，在美國本土擴建晶圓製造產能"
+      },
+      {
+        "en": "carries strategic importance beyond quarterly revenue figures. ",
+        "zh": "具有超越單季營收數字的戰略意義。"
+      },
+      {
+        "en": "As global cloud providers compete fiercely to deploy next-generation computing clusters, ",
+        "zh": "隨著全球雲端服務商激烈競逐部署次世代運算叢集，"
+      },
+      {
+        "en": "reliable access to advanced foundry output has become essential ",
+        "zh": "穩定取得先進晶圓代工產出已變得至關重要"
+      },
+      {
+        "en": "for sustaining artificial intelligence innovation and strengthening regional economic security.",
+        "zh": "對於維繫人工智慧創新與強化區域經濟安全而言。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {"meaning": "一個／一座"},
+    "about": {"meaning": "關於"},
+    "accelerators": {"meaning": "加速器"},
+    "across": {"meaning": "遍及／橫跨"},
+    "additional": {"meaning": "額外的"},
+    "addressing": {"meaning": "向……致詞／談及"},
+    "advanced": {"meaning": "先進的"},
+    "after": {"meaning": "在……之後"},
+    "all": {"meaning": "全部"},
+    "allocate": {"meaning": "分配"},
+    "alongside": {"meaning": "伴隨著／與……同時"},
+    "also": {"meaning": "也"},
+    "amd": {"meaning": "超微半導體公司"},
+    "american": {"meaning": "美國的"},
+    "among": {"meaning": "在……之中"},
+    "analysts": {"meaning": "分析師"},
+    "and": {"meaning": "和／與"},
+    "announced": {"meaning": "宣布的"},
+    "apple": {"meaning": "蘋果公司"},
+    "applied": {"meaning": "應用的（Applied Materials 為應用材料公司）"},
+    "are": {"meaning": "是／被"},
+    "arizona": {"meaning": "亞利桑那州"},
+    "artificial": {"meaning": "人工的"},
+    "as": {"meaning": "隨著／如同"},
+    "asked": {"meaning": "請求／要求"},
+    "asml": {"meaning": "艾司摩爾（荷蘭半導體設備大廠）"},
+    "assembly": {"meaning": "組裝"},
+    "attended": {"meaning": "出席"},
+    "attributing": {"meaning": "歸因於"},
+    "audience": {"meaning": "聽眾／在場來賓"},
+    "access": {"meaning": "取得途徑／存取"},
+    "become": {"meaning": "變得"},
+    "before": {"meaning": "在……之前"},
+    "beyond": {"meaning": "超越"},
+    "carries": {"meaning": "承載／具有"},
+    "cloud": {"meaning": "雲端"},
+    "compete": {"meaning": "競爭"},
+    "computing": {"meaning": "運算"},
+    "deploy": {"meaning": "部署"},
+    "economic": {"meaning": "經濟的"},
+    "emphasize": {"meaning": "強調"},
+    "essential": {"meaning": "至關重要的／不可或缺的"},
+    "expanding": {"meaning": "擴張／擴建"},
+    "fiercely": {"meaning": "激烈地"},
+    "figures": {"meaning": "數字／數據"},
+    "foundry": {"meaning": "晶圓代工"},
+    "has": {"meaning": "已經"},
+    "importance": {"meaning": "重要性"},
+    "innovation": {"meaning": "創新"},
+    "observers": {"meaning": "觀察人士"},
+    "providers": {"meaning": "供應商／服務商"},
+    "reliable": {"meaning": "可靠的／穩定的"},
+    "revenue": {"meaning": "營收"},
+    "security": {"meaning": "安全"},
+    "soil": {"meaning": "土地／本土"},
+    "strategic": {"meaning": "戰略性的"},
+    "strengthening": {"meaning": "強化"},
+    "sustaining": {"meaning": "維持／維繫"},
+    "begin": {"meaning": "開始"},
+    "billion": {"meaning": "十億"},
+    "bluntly": {"meaning": "直言不諱地"},
+    "bottlenecks": {"meaning": "瓶頸"},
+    "broadcom": {"meaning": "博通公司"},
+    "buyers": {"meaning": "買家／客戶"},
+    "calibration": {"meaning": "校準"},
+    "campus": {"meaning": "園區"},
+    "candid": {"meaning": "坦率的"},
+    "cannot": {"meaning": "無法"},
+    "capacity": {"meaning": "產能"},
+    "capital": {"meaning": "資金／資本"},
+    "caused": {"meaning": "造成／引發"},
+    "celebration": {"meaning": "慶典"},
+    "celebratory": {"meaning": "慶祝的／歡慶的"},
+    "centers": {"meaning": "中心（data centers 為資料中心）"},
+    "ceremony": {"meaning": "典禮"},
+    "chains": {"meaning": "鏈（supply chains 為供應鏈）"},
+    "chief": {"meaning": "首席的"},
+    "chip": {"meaning": "晶片"},
+    "chips": {"meaning": "晶片（複數）"},
+    "clarified": {"meaning": "釐清"},
+    "cleanrooms": {"meaning": "無塵室"},
+    "climbed": {"meaning": "攀升"},
+    "clusters": {"meaning": "聚落"},
+    "commercial": {"meaning": "商業的"},
+    "commitment": {"meaning": "承諾"},
+    "committed": {"meaning": "已承諾的"},
+    "company": {"meaning": "公司"},
+    "company's": {"meaning": "該公司的"},
+    "competitiveness": {"meaning": "競爭力"},
+    "complex": {"meaning": "複雜的"},
+    "confirmed": {"meaning": "證實"},
+    "confusion": {"meaning": "混淆"},
+    "constraints": {"meaning": "限制／瓶頸"},
+    "constructed": {"meaning": "建造完成的"},
+    "construction": {"meaning": "建設／建廠"},
+    "coordinating": {"meaning": "協調"},
+    "critical": {"meaning": "關鍵的"},
+    "customers": {"meaning": "客戶"},
+    "cutting-edge": {"meaning": "最尖端的"},
+    "data": {"meaning": "資料／數據"},
+    "december": {"meaning": "十二月"},
+    "dedicated": {"meaning": "專屬的／投入的"},
+    "dedication": {"meaning": "啟用／落成典禮"},
+    "delays": {"meaning": "延遲"},
+    "deliver": {"meaning": "傳達"},
+    "delivery": {"meaning": "交貨／交付"},
+    "demand": {"meaning": "需求"},
+    "deposition": {"meaning": "沉積（半導體製程）"},
+    "designed": {"meaning": "設計用來"},
+    "despite": {"meaning": "儘管"},
+    "devices": {"meaning": "裝置"},
+    "directly": {"meaning": "直接地"},
+    "dollars": {"meaning": "美元"},
+    "domestic": {"meaning": "本土的／國內的"},
+    "donald": {"meaning": "唐納德（川普之名）"},
+    "during": {"meaning": "在……期間"},
+    "encompassing": {"meaning": "涵蓋"},
+    "engineering": {"meaning": "工程的"},
+    "entering": {"meaning": "進入／投入"},
+    "equipment": {"meaning": "設備"},
+    "even": {"meaning": "甚至"},
+    "event": {"meaning": "活動"},
+    "executive": {"meaning": "執行長／高階主管"},
+    "executives": {"meaning": "高階主管（複數）"},
+    "expanded": {"meaning": "擴建後的"},
+    "extreme": {"meaning": "極端的／極（微影用語）"},
+    "fabrication": {"meaning": "晶圓製造"},
+    "faces": {"meaning": "面孔"},
+    "facilities": {"meaning": "設施／廠房"},
+    "factory": {"meaning": "工廠"},
+    "fifth": {"meaning": "第五"},
+    "financial": {"meaning": "財務的"},
+    "firms": {"meaning": "企業／公司"},
+    "following": {"meaning": "在……之後／緊接著"},
+    "for": {"meaning": "為了／給"},
+    "from": {"meaning": "來自"},
+    "frustrated": {"meaning": "焦急的／受挫的"},
+    "global": {"meaning": "全球的"},
+    "greater": {"meaning": "更大的"},
+    "groundbreaking": {"meaning": "動土（典禮）"},
+    "had": {"meaning": "有／已經"},
+    "hardware": {"meaning": "硬體"},
+    "have": {"meaning": "有／已經"},
+    "he": {"meaning": "他"},
+    "heavily": {"meaning": "高度地"},
+    "held": {"meaning": "舉行"},
+    "high-profile": {"meaning": "備受矚目的"},
+    "higher": {"meaning": "更高的"},
+    "his": {"meaning": "他的"},
+    "historic": {"meaning": "歷史性的"},
+    "how": {"meaning": "如何／多麼"},
+    "hub": {"meaning": "中心"},
+    "in": {"meaning": "在……之中"},
+    "industrial": {"meaning": "工業的"},
+    "industry": {"meaning": "產業"},
+    "initiative": {"meaning": "計畫／倡議"},
+    "installations": {"meaning": "安裝／裝機"},
+    "intelligence": {"meaning": "智慧"},
+    "investment": {"meaning": "投資"},
+    "is": {"meaning": "是／正在"},
+    "its": {"meaning": "它的"},
+    "just": {"meaning": "正好／同樣"},
+    "keynote": {"meaning": "主題演說的"},
+    "lam": {"meaning": "科林研發（Lam Research）"},
+    "leading-edge": {"meaning": "最先進的／領先製程的"},
+    "left": {"meaning": "剩下的"},
+    "lines": {"meaning": "產線"},
+    "lithography": {"meaning": "微影技術"},
+    "logistics": {"meaning": "物流"},
+    "long-term": {"meaning": "長期的"},
+    "major": {"meaning": "主要的"},
+    "makers": {"meaning": "製造商"},
+    "manufacturing": {"meaning": "製造"},
+    "marked": {"meaning": "象徵／標誌著"},
+    "market": {"meaning": "市場"},
+    "materials": {"meaning": "材料"},
+    "mature": {"meaning": "成熟"},
+    "message": {"meaning": "訊息"},
+    "milestone": {"meaning": "里程碑"},
+    "mobile": {"meaning": "行動的"},
+    "months": {"meaning": "數個月"},
+    "mood": {"meaning": "氣氛"},
+    "multibillion-dollar": {"meaning": "數十億／數千億美元規模的"},
+    "national": {"meaning": "國家的"},
+    "newly": {"meaning": "新近"},
+    "next-generation": {"meaning": "次世代的"},
+    "no": {"meaning": "沒有"},
+    "nodes": {"meaning": "製程節點"},
+    "note": {"meaning": "指出"},
+    "of": {"meaning": "……的"},
+    "official": {"meaning": "正式的"},
+    "on": {"meaning": "在……上／於"},
+    "operational": {"meaning": "營運的"},
+    "or": {"meaning": "或"},
+    "output": {"meaning": "產出"},
+    "over": {"meaning": "關於"},
+    "packaging": {"meaning": "封裝"},
+    "phase": {"meaning": "期／階段"},
+    "phoenix": {"meaning": "鳳凰城"},
+    "playfully": {"meaning": "半開玩笑地"},
+    "plus": {"meaning": "加上"},
+    "pointed": {"meaning": "指出"},
+    "pointedly": {"meaning": "切中要害地／直言地"},
+    "power": {"meaning": "驅動／供電"},
+    "praised": {"meaning": "盛讚／讚揚"},
+    "precision": {"meaning": "精密的"},
+    "president": {"meaning": "總統"},
+    "pressed": {"meaning": "催促／施壓"},
+    "previously": {"meaning": "先前"},
+    "processes": {"meaning": "製程"},
+    "processors": {"meaning": "處理器"},
+    "production": {"meaning": "生產／量產"},
+    "qualcomm": {"meaning": "高通公司"},
+    "quarterly": {"meaning": "每季的"},
+    "raise": {"meaning": "提出／反映"},
+    "rapidly": {"meaning": "迅速地"},
+    "rather": {"meaning": "而非"},
+    "reaffirmed": {"meaning": "重申"},
+    "regional": {"meaning": "區域的"},
+    "rely": {"meaning": "仰賴"},
+    "remain": {"meaning": "保持／仍是"},
+    "remains": {"meaning": "維持在"},
+    "remarks": {"meaning": "談話／致詞"},
+    "remember": {"meaning": "記住"},
+    "repeatedly": {"meaning": "屢次地"},
+    "requests": {"meaning": "請求／要求"},
+    "require": {"meaning": "需要"},
+    "research": {"meaning": "研發／研究"},
+    "resilience": {"meaning": "韌性"},
+    "resilient": {"meaning": "具韌性的"},
+    "scaling": {"meaning": "擴大（規模）"},
+    "securing": {"meaning": "確保／籌措"},
+    "seeking": {"meaning": "尋求"},
+    "semiconductor": {"meaning": "半導體"},
+    "senior": {"meaning": "高層的／資深的"},
+    "service": {"meaning": "服役／投入運作"},
+    "severe": {"meaning": "嚴峻的"},
+    "shipping": {"meaning": "運輸"},
+    "shortfall": {"meaning": "缺口／短缺"},
+    "skilled": {"meaning": "熟練的／專業的"},
+    "smartphone": {"meaning": "智慧型手機"},
+    "south": {"meaning": "南方的"},
+    "specialized": {"meaning": "專業的"},
+    "speech": {"meaning": "演說"},
+    "speeches": {"meaning": "致詞（複數）"},
+    "spending": {"meaning": "支出／投資"},
+    "staff": {"meaning": "人員／團隊"},
+    "stage": {"meaning": "舞台／台上的"},
+    "stated": {"meaning": "表示／聲明"},
+    "states": {"meaning": "州／國"},
+    "suppliers": {"meaning": "供應商"},
+    "supply": {"meaning": "供應"},
+    "support": {"meaning": "支援"},
+    "supporting": {"meaning": "支援／支持"},
+    "systems": {"meaning": "系統"},
+    "taiwan": {"meaning": "台灣"},
+    "technicians": {"meaning": "技術人員"},
+    "technological": {"meaning": "科技的"},
+    "technology": {"meaning": "科技"},
+    "than": {"meaning": "比"},
+    "that": {"meaning": "那／那個"},
+    "the": {"meaning": "這／該"},
+    "their": {"meaning": "他們的"},
+    "these": {"meaning": "這些"},
+    "timely": {"meaning": "及時的"},
+    "to": {"meaning": "去／向／以"},
+    "tool": {"meaning": "機台／設備"},
+    "tools": {"meaning": "機台／設備（複數）"},
+    "total": {"meaning": "總計的"},
+    "training": {"meaning": "培訓"},
+    "trump": {"meaning": "川普"},
+    "tsmc": {"meaning": "台積電"},
+    "twelve": {"meaning": "十二"},
+    "two-nanometer": {"meaning": "二奈米"},
+    "ultraviolet": {"meaning": "紫外光的"},
+    "underscoring": {"meaning": "凸顯"},
+    "united": {"meaning": "聯合的"},
+    "urgent": {"meaning": "迫切的"},
+    "urging": {"meaning": "敦促"},
+    "used": {"meaning": "利用／使用"},
+    "wafers": {"meaning": "晶圓"},
+    "warnings": {"meaning": "警告／提醒"},
+    "weak": {"meaning": "疲弱的"},
+    "wei": {"meaning": "魏（哲家）"},
+    "whether": {"meaning": "是否"},
+    "who": {"meaning": "誰（關係代名詞）"},
+    "whom": {"meaning": "誰（受格關係代名詞）"},
+    "will": {"meaning": "將會"},
+    "with": {"meaning": "與／向"},
+    "without": {"meaning": "若沒有／缺乏"},
+    "yet": {"meaning": "然而／卻"}
+  },
+  "quiz": [
+    {
+      "question": "What milestone did TSMC celebrate in Phoenix on December 4, 2026?",
+      "choices": [
+        {
+          "text": "The groundbreaking for its fifth Arizona phase and dedication of its South Campus",
+          "explanation": "正確，第一段明確指出台積電於 2026 年 12 月 4 日舉行鳳凰城園區第五期動土典禮與南園區啟用。"
+        },
+        {
+          "text": "The closure of its older fabrication lines in Taiwan",
+          "explanation": "錯誤，文中未提及關閉台灣廠房。"
+        },
+        {
+          "text": "The launch of a new consumer smartphone brand",
+          "explanation": "錯誤，台積電為晶圓代工廠，並非推出手機品牌。"
+        },
+        {
+          "text": "A merger between Apple, AMD, and Qualcomm",
+          "explanation": "錯誤，這些公司的高層僅是出席典禮的客戶代表。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "第一段說明台積電於 2026 年 12 月 4 日舉行鳳凰城第五期工程動土典禮與擴建後南園區啟用。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "Taiwan Semiconductor Manufacturing Company held a high-profile groundbreaking ceremony on December 4, 2026, for the fifth phase of its chip campus in Phoenix, Arizona."
+        }
+      ]
+    },
+    {
+      "question": "According to TSMC Chief Executive Wei, what is the main cause of the wafer supply bottleneck?",
+      "choices": [
+        {
+          "text": "Insufficient customer demand for advanced processors",
+          "explanation": "錯誤，客戶不斷催促增加產出，需求並未不足。"
+        },
+        {
+          "text": "Delivery bottlenecks among specialized semiconductor equipment makers",
+          "explanation": "正確，第二段指出魏哲家直接點名專業設備製造商的交貨瓶頸。"
+        },
+        {
+          "text": "A shortage of electricity at the Phoenix South Campus",
+          "explanation": "錯誤，文中並未提到鳳凰城園區缺電。"
+        },
+        {
+          "text": "A halt in smartphone chip design by major tech firms",
+          "explanation": "錯誤，文中未提及停止設計晶片。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "第二段明確表示魏哲家將供應短缺歸因於專業設備商的交貨瓶頸，並請買家直接向機台供應商提出要求。",
+      "evidence": [
+        {
+          "paragraph": 2,
+          "quote": "Rather than attributing the shortfall to weak factory demand or construction delays, he pointed directly to delivery bottlenecks among specialized equipment makers, urging frustrated buyers to raise their urgent capacity requests directly with tool suppliers."
+        }
+      ]
+    },
+    {
+      "question": "What did TSMC clarify regarding its financial commitment in Arizona?",
+      "choices": [
+        {
+          "text": "It reduced its total Arizona budget by half",
+          "explanation": "錯誤，文中未提及縮減預算。"
+        },
+        {
+          "text": "It cancelled its plans for an Arizona research hub",
+          "explanation": "錯誤，總投資計畫仍包含一座專屬研發中心。"
+        },
+        {
+          "text": "Its committed investment remains 265 billion dollars across twelve lines and a research hub",
+          "explanation": "正確，第四段說明台積電證實已承諾投資總額維持在 2,650 億美元，涵蓋十二條產線與一座專屬研發中心。"
+        },
+        {
+          "text": "It will only build packaging lines without fabrication facilities",
+          "explanation": "錯誤，計畫涵蓋晶圓製造與封裝產線。"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": "第四段釐清台積電在亞利桑那州的已承諾投資總額維持 2,650 億美元，包含十二座製造與封裝產線及一座專屬研發中心。",
+      "evidence": [
+        {
+          "paragraph": 4,
+          "quote": "The company confirmed that its committed investment remains 265 billion dollars, encompassing twelve fabrication and packaging lines plus a dedicated research hub."
+        }
+      ]
+    }
+  ]
+}
