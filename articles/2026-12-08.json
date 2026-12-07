@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "level": "B2",
+  "topic": "科技業新聞",
+  "title": "Tesla and SpaceX End Merger Talks Over Valuation Deadlock",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "title": "Elon Musk's Tesla and SpaceX end merger talks",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+    },
+    {
+      "name": "CNN Business",
+      "title": "Tesla and SpaceX call off talks for history's biggest corporate merger",
+      "url": "https://edition.cnn.com/2026/12/07/business/tesla-and-spacex-merger"
+    },
+    {
+      "name": "CBS News",
+      "title": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says",
+      "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "Tesla and SpaceX announced on December 7, 2026, ",
+        "zh": "特斯拉與太空探索科技公司於 2026 年 12 月 7 日宣布，"
+      },
+      {
+        "en": "that they have ended negotiations ",
+        "zh": "雙方已終止"
+      },
+      {
+        "en": "over a proposed corporate merger ",
+        "zh": "擬議中的企業合併談判，"
+      },
+      {
+        "en": "that could have created one of the world's largest companies. ",
+        "zh": "該交易原本可能造就全球規模數一數二的企業。"
+      },
+      {
+        "en": "In separate regulatory filings, ",
+        "zh": "在各自提交的監管申報文件中，"
+      },
+      {
+        "en": "both businesses led by Elon Musk stated ",
+        "zh": "這兩家由伊隆·馬斯克領導的企業表示，"
+      },
+      {
+        "en": "they were unable to reach an agreement on final terms, ",
+        "zh": "雙方未能就最終條款達成共識，"
+      },
+      {
+        "en": "particularly regarding valuation. ",
+        "zh": "尤其是企業估值問題。"
+      },
+      {
+        "en": "Last week, Tesla board chair Robyn Denholm had already cautioned investors ",
+        "zh": "上週，特斯拉董事會主席羅賓·丹霍姆就曾向投資人示警，"
+      },
+      {
+        "en": "at the company's annual meeting in Texas ",
+        "zh": "在公司於德州舉行的年度股東大會上表示，"
+      },
+      {
+        "en": "that a deal was not guaranteed. ",
+        "zh": "協議並非十拿九穩。"
+      },
+      {
+        "en": "Following the breakdown, both companies dissolved their special board committees ",
+        "zh": "在談判破局後，兩家公司皆解散了各自的董事會特別委員會，"
+      },
+      {
+        "en": "and ended the work of outside advisers.",
+        "zh": "並終止了外部顧問團隊的工作。"
+      }
+    ],
+    [
+      {
+        "en": "The abrupt decision surprised many Wall Street investors ",
+        "zh": "這項突如其來的決定令許多華爾街投資人感到意外，"
+      },
+      {
+        "en": "who had expected the combination to move forward. ",
+        "zh": "因為他們原先預期這項合併案將會推進。"
+      },
+      {
+        "en": "Tesla shares dropped roughly twelve percent ",
+        "zh": "消息公布後，特斯拉股價大跌約百分之十二，"
+      },
+      {
+        "en": "in early trading after the announcement, ",
+        "zh": "出現在開盤早盤交易時段，"
+      },
+      {
+        "en": "while SpaceX stock slipped slightly. ",
+        "zh": "而太空探索科技公司的股價則微幅下滑。"
+      },
+      {
+        "en": "SpaceX, which went public in June 2026, ",
+        "zh": "太空探索科技公司於 2026 年 6 月公開上市，"
+      },
+      {
+        "en": "carries a market value near 1.8 trillion dollars, ",
+        "zh": "目前市值接近一點八兆美元，"
+      },
+      {
+        "en": "compared with about 1.6 trillion dollars for Tesla. ",
+        "zh": "相較之下特斯拉市值約為一點六兆美元。"
+      },
+      {
+        "en": "Merging the two public giants ",
+        "zh": "將這兩家上市巨頭合併，"
+      },
+      {
+        "en": "would have formed a combined group worth around 3.4 trillion dollars, ",
+        "zh": "原本會打造出一家市值約三點四兆美元的綜合集團，"
+      },
+      {
+        "en": "making it the biggest corporate merger in history.",
+        "zh": "成為史上規模最大的企業合併案。"
+      }
+    ],
+    [
+      {
+        "en": "Although rockets and electric vehicles seem unrelated, ",
+        "zh": "雖然火箭與電動車表面上看似毫無關聯，"
+      },
+      {
+        "en": "Musk has positioned both companies as key players ",
+        "zh": "馬斯克卻將兩家公司都定位為關鍵角色，"
+      },
+      {
+        "en": "in artificial intelligence and advanced hardware. ",
+        "zh": "深耕於人工智慧與先進硬體領域。"
+      },
+      {
+        "en": "SpaceX acquired his AI startup xAI earlier this year, ",
+        "zh": "太空探索科技公司今年稍早收購了他的 AI 新創 xAI，"
+      },
+      {
+        "en": "bringing the Grok language model into its portfolio, ",
+        "zh": "將語言模型 Grok 納入旗下業務版圖，"
+      },
+      {
+        "en": "while Tesla has staked its long-term growth ",
+        "zh": "而特斯拉則將長期成長押注於"
+      },
+      {
+        "en": "on autonomous driving software and humanoid robots. ",
+        "zh": "自動駕駛軟體與人形機器人。"
+      },
+      {
+        "en": "In addition, the two firms are collaborating on ",
+        "zh": "此外，兩家公司正攜手推動"
+      },
+      {
+        "en": "a Texas semiconductor venture called Terafab ",
+        "zh": "位於德州、名為 Terafab 的半導體合資計畫，"
+      },
+      {
+        "en": "to produce custom AI chips ",
+        "zh": "藉此生產客製化 AI 晶片，"
+      },
+      {
+        "en": "needed for driverless taxis, robotics, and large-scale computing.",
+        "zh": "以滿足無人計程車、機器人與大規模運算的需求。"
+      }
+    ],
+    [
+      {
+        "en": "Governance rules and pricing demands ultimately stalled the deal. ",
+        "zh": "公司治理規範與價格訴求最終讓交易陷入停滯。"
+      },
+      {
+        "en": "Even though Musk serves as chief executive of both corporations, ",
+        "zh": "儘管馬斯克同時擔任兩家公司的執行長，"
+      },
+      {
+        "en": "he had to step back from formal negotiations ",
+        "zh": "他仍必須退出正式談判程序，"
+      },
+      {
+        "en": "to avoid a conflict of interest. ",
+        "zh": "以避免產生利益衝突。"
+      },
+      {
+        "en": "He holds roughly eighty percent of voting power at SpaceX ",
+        "zh": "他在太空探索科技公司掌握約八成投票權，"
+      },
+      {
+        "en": "but only about twenty percent of Tesla's votes, ",
+        "zh": "但在特斯拉僅握有約兩成表決權，"
+      },
+      {
+        "en": "meaning independent Tesla shareholders would have needed to approve any buyout. ",
+        "zh": "這意味著任何收購案都必須獲得特斯拉獨立股東同意。"
+      },
+      {
+        "en": "Analysts said Tesla's committee likely sought around 475 dollars per share, ",
+        "zh": "分析師表示，特斯拉特別委員會可能尋求約每股四百七十五美元的報價，"
+      },
+      {
+        "en": "a sixteen percent premium over Friday's close, ",
+        "zh": "較上週五收盤價溢價約百分之十六，"
+      },
+      {
+        "en": "which SpaceX's negotiators refused to accept ",
+        "zh": "但太空探索科技公司的談判代表拒絕接受，"
+      },
+      {
+        "en": "given Tesla's already steep stock valuation.",
+        "zh": "考量到特斯拉本就偏高的股票估值水準。"
+      }
+    ],
+    [
+      {
+        "en": "Regulatory hurdles would also have tested a merged enterprise. ",
+        "zh": "監管障礙原本也會對合併後的企業構成嚴峻考驗。"
+      },
+      {
+        "en": "Because Tesla operates a major factory in Shanghai ",
+        "zh": "由於特斯拉在上海營運大型製造工廠，"
+      },
+      {
+        "en": "and SpaceX works as a leading defense contractor for the Pentagon, ",
+        "zh": "而太空探索科技公司又是五角大廈的重要國防承包商，"
+      },
+      {
+        "en": "antitrust and national security officials in Europe and China ",
+        "zh": "歐洲與中國的反壟斷及國安審查官員"
+      },
+      {
+        "en": "could have closely scrutinized the combination. ",
+        "zh": "原本可能對這起整併展開嚴格審查。"
+      },
+      {
+        "en": "In its filing, SpaceX emphasized that it will continue pursuing ",
+        "zh": "太空探索科技公司在申報文件中強調，將持續推進"
+      },
+      {
+        "en": "its standalone strategy and core mission. ",
+        "zh": "自身的獨立策略與核心任務。"
+      },
+      {
+        "en": "Still, several market observers believe ",
+        "zh": "儘管如此，部分市場觀察家仍認為，"
+      },
+      {
+        "en": "both boards could revisit merger talks later ",
+        "zh": "兩家公司董事會未來仍可能重啟合併談判，"
+      },
+      {
+        "en": "if valuations cool and shared technology needs grow stronger.",
+        "zh": "只要估值降溫且雙方共同的技術需求更加迫切。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {"meaning": "一個（不定冠詞）"},
+    "about": {"meaning": "大約／左右"},
+    "abrupt": {"meaning": "突然的／驟然的"},
+    "accept": {"meaning": "接受"},
+    "acquired": {"meaning": "收購（過去式）"},
+    "addition": {"meaning": "此外（in addition）"},
+    "advanced": {"meaning": "先進的／高階的"},
+    "advisers": {"meaning": "顧問（複數）"},
+    "after": {"meaning": "在……之後"},
+    "agreement": {"meaning": "協議／共識"},
+    "ai": {"meaning": "人工智慧（Artificial Intelligence 縮寫）"},
+    "already": {"meaning": "已經／早已"},
+    "also": {"meaning": "也／亦"},
+    "although": {"meaning": "雖然／儘管"},
+    "an": {"meaning": "一個（不定冠詞，用於母音開頭詞前）"},
+    "analysts": {"meaning": "分析師（複數）"},
+    "and": {"meaning": "和／與／並"},
+    "announced": {"meaning": "宣布（過去式）"},
+    "announcement": {"meaning": "宣布／公告"},
+    "annual": {"meaning": "年度的"},
+    "antitrust": {"meaning": "反壟斷的"},
+    "any": {"meaning": "任何"},
+    "approve": {"meaning": "批准／同意"},
+    "are": {"meaning": "是／正在（be 動詞複數現在式）"},
+    "around": {"meaning": "大約"},
+    "artificial": {"meaning": "人工的"},
+    "as": {"meaning": "作為／如同"},
+    "at": {"meaning": "在（地點或機構）"},
+    "autonomous": {"meaning": "自動駕駛的／自主的"},
+    "avoid": {"meaning": "避免"},
+    "back": {"meaning": "退回（step back 表退出、迴避）"},
+    "because": {"meaning": "因為"},
+    "believe": {"meaning": "認為／相信"},
+    "biggest": {"meaning": "最大的"},
+    "board": {"meaning": "董事會"},
+    "boards": {"meaning": "董事會（複數）"},
+    "both": {"meaning": "兩者皆／雙方"},
+    "breakdown": {"meaning": "破裂／破局"},
+    "bringing": {"meaning": "帶來／納入（現在分詞）"},
+    "businesses": {"meaning": "企業／業務（複數）"},
+    "but": {"meaning": "但是／然而"},
+    "buyout": {"meaning": "收購／買斷"},
+    "by": {"meaning": "由（表施事者）"},
+    "called": {"meaning": "名為／被稱為"},
+    "carries": {"meaning": "擁有／具備（第三人稱單數）"},
+    "cautioned": {"meaning": "警告／提醒（過去完成式分詞）"},
+    "chair": {"meaning": "主席／董事長"},
+    "chief": {"meaning": "首長的／執行長的（chief executive）"},
+    "china": {"meaning": "中國"},
+    "chips": {"meaning": "晶片（複數）"},
+    "close": {"meaning": "收盤價"},
+    "closely": {"meaning": "嚴密地／仔細地"},
+    "collaborating": {"meaning": "合作（現在進行式）"},
+    "combination": {"meaning": "合併／結合"},
+    "combined": {"meaning": "合併後的"},
+    "committees": {"meaning": "委員會（複數）"},
+    "committee": {"meaning": "委員會"},
+    "companies": {"meaning": "公司（複數）"},
+    "company's": {"meaning": "公司的（所有格）"},
+    "compared": {"meaning": "相較於（compared with）"},
+    "computing": {"meaning": "運算／計算"},
+    "conflict": {"meaning": "衝突（conflict of interest 為利益衝突）"},
+    "continue": {"meaning": "持續／繼續"},
+    "contractor": {"meaning": "承包商"},
+    "cool": {"meaning": "降溫／冷卻"},
+    "core": {"meaning": "核心的"},
+    "corporate": {"meaning": "企業的／公司的"},
+    "corporations": {"meaning": "企業／公司（複數）"},
+    "could": {"meaning": "可能（助動詞）"},
+    "created": {"meaning": "創造／造就（過去分詞）"},
+    "custom": {"meaning": "客製化的／定製的"},
+    "deal": {"meaning": "交易／協議"},
+    "december": {"meaning": "十二月"},
+    "decision": {"meaning": "決定"},
+    "defense": {"meaning": "國防的"},
+    "demands": {"meaning": "要求／訴求（複數）"},
+    "denholm": {"meaning": "丹霍姆（姓氏）"},
+    "dissolved": {"meaning": "解散（過去式）"},
+    "dollars": {"meaning": "美元（複數）"},
+    "driverless": {"meaning": "無人駕駛的"},
+    "driving": {"meaning": "駕駛"},
+    "dropped": {"meaning": "下跌（過去式）"},
+    "earlier": {"meaning": "較早／稍早"},
+    "early": {"meaning": "早盤的／早期的"},
+    "eighty": {"meaning": "八十"},
+    "electric": {"meaning": "電動的"},
+    "elon": {"meaning": "伊隆（人名）"},
+    "emphasized": {"meaning": "強調（過去式）"},
+    "ended": {"meaning": "結束／終止（過去式／過去分詞）"},
+    "enterprise": {"meaning": "企業／事業體"},
+    "europe": {"meaning": "歐洲"},
+    "even": {"meaning": "即使（even though）"},
+    "executive": {"meaning": "主管／執行長（chief executive）"},
+    "expected": {"meaning": "預期（過去完成式分詞）"},
+    "factory": {"meaning": "工廠"},
+    "filing": {"meaning": "申報文件"},
+    "filings": {"meaning": "申報文件（複數）"},
+    "final": {"meaning": "最終的"},
+    "firms": {"meaning": "公司／企業（複數）"},
+    "following": {"meaning": "在……之後／緊接著"},
+    "for": {"meaning": "為了／對……而言"},
+    "formal": {"meaning": "正式的"},
+    "formed": {"meaning": "組成／打造（過去分詞）"},
+    "forward": {"meaning": "向前推進（move forward）"},
+    "friday's": {"meaning": "週五的（所有格）"},
+    "from": {"meaning": "從／自"},
+    "giants": {"meaning": "巨頭（複數）"},
+    "given": {"meaning": "考量到／鑑於"},
+    "governance": {"meaning": "公司治理"},
+    "grok": {"meaning": "Grok（xAI 開發的語言模型名稱）"},
+    "group": {"meaning": "集團"},
+    "grow": {"meaning": "成長／變得"},
+    "growth": {"meaning": "成長"},
+    "guaranteed": {"meaning": "獲得保證的／確定的"},
+    "had": {"meaning": "已經（過去完成式助動詞）"},
+    "hardware": {"meaning": "硬體"},
+    "has": {"meaning": "已經（現在完成式助動詞）"},
+    "have": {"meaning": "已經／必須（助動詞）"},
+    "he": {"meaning": "他"},
+    "his": {"meaning": "他的"},
+    "history": {"meaning": "歷史"},
+    "holds": {"meaning": "持有／掌握（第三人稱單數）"},
+    "humanoid": {"meaning": "人形的"},
+    "hurdles": {"meaning": "障礙／門檻（複數）"},
+    "if": {"meaning": "如果／只要"},
+    "in": {"meaning": "在……之中／於"},
+    "independent": {"meaning": "獨立的"},
+    "intelligence": {"meaning": "智慧（artificial intelligence 為人工智慧）"},
+    "interest": {"meaning": "利益（conflict of interest 為利益衝突）"},
+    "into": {"meaning": "進入／納入"},
+    "investors": {"meaning": "投資人（複數）"},
+    "it": {"meaning": "它"},
+    "its": {"meaning": "它的"},
+    "june": {"meaning": "六月"},
+    "key": {"meaning": "關鍵的"},
+    "language": {"meaning": "語言"},
+    "large-scale": {"meaning": "大規模的"},
+    "largest": {"meaning": "最大的"},
+    "last": {"meaning": "上一個的（last week 表上週）"},
+    "later": {"meaning": "日後／稍後"},
+    "leading": {"meaning": "領先的／主要的"},
+    "led": {"meaning": "領導（過去分詞）"},
+    "likely": {"meaning": "很可能"},
+    "long-term": {"meaning": "長期的"},
+    "major": {"meaning": "主要的／大型的"},
+    "making": {"meaning": "使成為（現在分詞）"},
+    "many": {"meaning": "許多的"},
+    "market": {"meaning": "市場"},
+    "meaning": {"meaning": "意味著（現在分詞）"},
+    "meeting": {"meaning": "會議／股東大會"},
+    "merged": {"meaning": "合併後的"},
+    "merger": {"meaning": "企業合併"},
+    "merging": {"meaning": "合併（動名詞）"},
+    "mission": {"meaning": "任務／使命"},
+    "model": {"meaning": "模型"},
+    "move": {"meaning": "推進（move forward）"},
+    "musk": {"meaning": "馬斯克（姓氏）"},
+    "national": {"meaning": "國家的"},
+    "near": {"meaning": "接近"},
+    "needed": {"meaning": "所需的（過去分詞）"},
+    "needs": {"meaning": "需求（複數名詞）"},
+    "negotiations": {"meaning": "談判（複數）"},
+    "negotiators": {"meaning": "談判代表（複數）"},
+    "not": {"meaning": "不／並非"},
+    "observers": {"meaning": "觀察家（複數）"},
+    "of": {"meaning": "……的"},
+    "officials": {"meaning": "官員（複數）"},
+    "on": {"meaning": "在（某日或某項目上）"},
+    "one": {"meaning": "其中之一"},
+    "only": {"meaning": "僅僅／只有"},
+    "operates": {"meaning": "營運／經營（第三人稱單數）"},
+    "outside": {"meaning": "外部的"},
+    "over": {"meaning": "關於／較……（表比較或議題）"},
+    "particularly": {"meaning": "特別是／尤其"},
+    "pentagon": {"meaning": "五角大廈（美國國防部）"},
+    "per": {"meaning": "每"},
+    "percent": {"meaning": "百分比"},
+    "players": {"meaning": "參與者／業者（複數）"},
+    "portfolio": {"meaning": "業務組合／版圖"},
+    "positioned": {"meaning": "定位（過去分詞）"},
+    "power": {"meaning": "權力（voting power 為投票權）"},
+    "premium": {"meaning": "溢價"},
+    "pricing": {"meaning": "定價／價格"},
+    "produce": {"meaning": "生產／製造"},
+    "proposed": {"meaning": "擬議中的"},
+    "public": {"meaning": "公開上市的"},
+    "pursuing": {"meaning": "追求／推進（動名詞）"},
+    "reach": {"meaning": "達成"},
+    "refused": {"meaning": "拒絕（過去式）"},
+    "regarding": {"meaning": "關於"},
+    "regulatory": {"meaning": "監管的"},
+    "revisit": {"meaning": "重啟／重新檢視"},
+    "robotics": {"meaning": "機器人技術"},
+    "robots": {"meaning": "機器人（複數）"},
+    "robyn": {"meaning": "羅賓（人名）"},
+    "rockets": {"meaning": "火箭（複數）"},
+    "roughly": {"meaning": "大約／粗略地"},
+    "rules": {"meaning": "規範／規則（複數）"},
+    "said": {"meaning": "表示／說（過去式）"},
+    "scrutinized": {"meaning": "嚴格審查（過去分詞）"},
+    "security": {"meaning": "安全"},
+    "seem": {"meaning": "似乎／看起來"},
+    "semiconductor": {"meaning": "半導體"},
+    "separate": {"meaning": "各自的／分開的"},
+    "serves": {"meaning": "擔任（第三人稱單數）"},
+    "several": {"meaning": "數個／部分"},
+    "shanghai": {"meaning": "上海"},
+    "share": {"meaning": "每股／股份"},
+    "shared": {"meaning": "共同的"},
+    "shareholders": {"meaning": "股東（複數）"},
+    "shares": {"meaning": "股票／股份（複數）"},
+    "sixteen": {"meaning": "十六"},
+    "slightly": {"meaning": "微幅地／略微地"},
+    "slipped": {"meaning": "下滑（過去式）"},
+    "software": {"meaning": "軟體"},
+    "sought": {"meaning": "尋求（seek 過去式）"},
+    "spacex": {"meaning": "太空探索科技公司"},
+    "spacex's": {"meaning": "太空探索科技公司的（所有格）"},
+    "special": {"meaning": "特別的"},
+    "staked": {"meaning": "押注（過去分詞）"},
+    "stalled": {"meaning": "停滯／受阻（過去式）"},
+    "standalone": {"meaning": "獨立運作的"},
+    "startup": {"meaning": "新創公司"},
+    "stated": {"meaning": "聲明／表示（過去式）"},
+    "steep": {"meaning": "偏高的／陡峭的"},
+    "step": {"meaning": "跨出（step back 表退出）"},
+    "still": {"meaning": "儘管如此／仍然"},
+    "stock": {"meaning": "股票"},
+    "strategy": {"meaning": "策略"},
+    "street": {"meaning": "街（Wall Street 為華爾街）"},
+    "stronger": {"meaning": "更強烈的"},
+    "surprised": {"meaning": "使驚訝（過去式）"},
+    "talks": {"meaning": "談判／會談（複數）"},
+    "taxis": {"meaning": "計程車（複數）"},
+    "technology": {"meaning": "技術／科技"},
+    "terafab": {"meaning": "Terafab（兩家公司合資的德州晶片廠名稱）"},
+    "terms": {"meaning": "條款／條件（複數）"},
+    "tesla": {"meaning": "特斯拉"},
+    "tesla's": {"meaning": "特斯拉的（所有格）"},
+    "tested": {"meaning": "考驗（過去分詞）"},
+    "texas": {"meaning": "德州"},
+    "that": {"meaning": "引導受詞或關係子句／那"},
+    "the": {"meaning": "這個／該（定冠詞）"},
+    "their": {"meaning": "他們的／各自的"},
+    "they": {"meaning": "他們"},
+    "this": {"meaning": "這（this year 表今年）"},
+    "though": {"meaning": "雖然（even though）"},
+    "to": {"meaning": "去／以（不定詞或介系詞）"},
+    "trading": {"meaning": "交易"},
+    "trillion": {"meaning": "兆（一萬億）"},
+    "twelve": {"meaning": "十二"},
+    "twenty": {"meaning": "二十"},
+    "two": {"meaning": "兩個"},
+    "ultimately": {"meaning": "最終"},
+    "unable": {"meaning": "無法的"},
+    "unrelated": {"meaning": "無關聯的"},
+    "valuation": {"meaning": "估值"},
+    "valuations": {"meaning": "估值（複數）"},
+    "value": {"meaning": "價值（market value 為市值）"},
+    "vehicles": {"meaning": "車輛（複數）"},
+    "venture": {"meaning": "合資企業／冒險事業"},
+    "votes": {"meaning": "表決權／選票（複數）"},
+    "voting": {"meaning": "投票（voting power 為投票權）"},
+    "wall": {"meaning": "牆（Wall Street 為華爾街）"},
+    "was": {"meaning": "是（be 動詞過去式）"},
+    "week": {"meaning": "週"},
+    "went": {"meaning": "走／成為（went public 表公開上市）"},
+    "were": {"meaning": "是（be 動詞複數過去式）"},
+    "which": {"meaning": "引導關係子句（指前述事物）"},
+    "while": {"meaning": "而／與此同時"},
+    "who": {"meaning": "引導關係子句（指前述人）"},
+    "will": {"meaning": "將（助動詞）"},
+    "with": {"meaning": "與／相較於"},
+    "work": {"meaning": "工作／業務"},
+    "works": {"meaning": "運作／擔任（第三人稱單數）"},
+    "world's": {"meaning": "世界的（所有格）"},
+    "worth": {"meaning": "價值……的"},
+    "would": {"meaning": "將會（表條件或推論的助動詞）"},
+    "xai": {"meaning": "xAI（馬斯克創立的人工智慧公司）"},
+    "year": {"meaning": "年"}
+  },
+  "quiz": [
+    {
+      "question": "What is the primary focus of the article?",
+      "choices": [
+        {
+          "text": "The collapse of merger talks between Tesla and SpaceX due to valuation disagreements",
+          "explanation": "正確：第一、四段指出特斯拉與太空探索科技公司因無法就估值等條款達成共識，已終止合併談判並解散特別委員會。"
+        },
+        {
+          "text": "SpaceX's decision to cancel its Terafab semiconductor joint venture in Texas",
+          "explanation": "錯誤：第三段說明兩家公司正攜手推進名為 Terafab 的德州半導體合資計畫，並未取消。"
+        },
+        {
+          "text": "Elon Musk's resignation as chief executive of both Tesla and SpaceX",
+          "explanation": "錯誤：第四段僅指出馬斯克因利益衝突而退出本次正式談判，他仍同時擔任兩家公司的執行長。"
+        },
+        {
+          "text": "A new European antitrust fine imposed on Tesla's Shanghai vehicle factory",
+          "explanation": "錯誤：第五段只提到歐洲與中國官員原本可能審查合併案，並未提及上海工廠遭處罰款。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "文章主旨聚焦於特斯拉與太空探索科技公司於 2026 年 12 月 7 日宣布終止合併談判，並說明估值分歧、治理衝突與後續策略影響。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "Tesla and SpaceX announced on December 7, 2026, that they have ended negotiations over a proposed corporate merger that could have created one of the world's largest companies."
+        },
+        {
+          "paragraph": 4,
+          "quote": "Governance rules and pricing demands ultimately stalled the deal."
+        }
+      ]
+    },
+    {
+      "question": "Why did Elon Musk step back from the formal merger negotiations?",
+      "choices": [
+        {
+          "text": "He wanted to focus exclusively on managing the Grok language model at xAI.",
+          "explanation": "錯誤：第三段僅提到 SpaceX 收購了 xAI 並納入 Grok 模型，並非馬斯克退出談判的原因。"
+        },
+        {
+          "text": "He faced a conflict of interest because he leads both companies with unequal voting control.",
+          "explanation": "正確：第一、四段指出馬斯克同時領導兩家公司，且在 SpaceX 握有約八成投票權、在特斯拉僅約兩成，因此必須退出談判以避免利益衝突。"
+        },
+        {
+          "text": "Regulators in China and Europe legally barred him from attending board meetings.",
+          "explanation": "錯誤：第五段提到歐洲與中國官員原本可能審查合併案，但未曾禁止馬斯克出席董事會。"
+        },
+        {
+          "text": "Tesla shareholders voted to strip him of all voting rights before the talks began.",
+          "explanation": "錯誤：第四段明確指出馬斯克仍持有特斯拉約兩成表決權，並未被全部剝奪。"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": "由於馬斯克同時身兼特斯拉與 SpaceX 的執行長，且在兩家公司的投票權比重相差懸殊，為避免利益衝突而必須迴避正式合併談判。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "In separate regulatory filings, both businesses led by Elon Musk stated they were unable to reach an agreement on final terms, particularly regarding valuation."
+        },
+        {
+          "paragraph": 4,
+          "quote": "Even though Musk serves as chief executive of both corporations, he had to step back from formal negotiations to avoid a conflict of interest."
+        }
+      ]
+    },
+    {
+      "question": "What do company filings and market observers suggest about the period after the terminated talks?",
+      "choices": [
+        {
+          "text": "SpaceX plans to operate independently for now, though merger talks could return if valuations ease.",
+          "explanation": "正確：第五段說明 SpaceX 在申報文件中強調將專注獨立策略，部分市場觀察家也認為若估值降溫，雙方仍可能重啟談判。"
+        },
+        {
+          "text": "Both companies will immediately combine their defense and car units without shareholder votes.",
+          "explanation": "錯誤：第一、四段顯示合併談判已終止，且收購案原本就需要特斯拉獨立股東同意。"
+        },
+        {
+          "text": "SpaceX intends to reverse its June 2026 public listing and become a private firm again.",
+          "explanation": "錯誤：第二段僅提及 SpaceX 於 2026 年 6 月上市，全文未提任何下市私有化計畫。"
+        },
+        {
+          "text": "Analysts expect Tesla's stock price to rebound to 475 dollars within one week.",
+          "explanation": "錯誤：第四段提到的每股 475 美元是分析師推估特斯拉特別委員會在談判中尋求的收購價位，並非短期股價預測。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "根據 SpaceX 申報文件與市場觀察家的評估，雙方目前將各自推進獨立業務，但只要估值降溫且技術合作需求增強，未來仍有重啟合併對話的空間。",
+      "evidence": [
+        {
+          "paragraph": 4,
+          "quote": "Analysts said Tesla's committee likely sought around 475 dollars per share, a sixteen percent premium over Friday's close, which SpaceX's negotiators refused to accept given Tesla's already steep stock valuation."
+        },
+        {
+          "paragraph": 5,
+          "quote": "In its filing, SpaceX emphasized that it will continue pursuing its standalone strategy and core mission. Still, several market observers believe both boards could revisit merger talks later if valuations cool and shared technology needs grow stronger."
+        }
+      ]
+    }
+  ]
+}
