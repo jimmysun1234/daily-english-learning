@@ -1,0 +1,738 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "level": "B2",
+  "topic": "科技業新聞",
+  "title": "Rivian Unveils D2 Robotaxi for Uber Launch in 2028",
+  "sources": [
+    {
+      "name": "Electrek",
+      "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+      "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+    },
+    {
+      "name": "CNET",
+      "title": "R2, D2: Rivian Robotaxi Revealed, Driverless SUV Will Launch on Uber in 2028",
+      "url": "https://www.cnet.com/tech/rivian-robotaxi-driverless-suv-uber-2028/"
+    },
+    {
+      "name": "Business Insider",
+      "title": "Rivian Just Unveiled a New Robotaxi Exclusively Made for Uber",
+      "url": "https://www.businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12"
+    }
+  ],
+  "paragraphs": [
+    [
+      {
+        "en": "On December 9, 2026, ",
+        "zh": "2026 年 12 月 9 日，"
+      },
+      {
+        "en": "electric automaker Rivian unveiled the D2, ",
+        "zh": "電動車製造商 Rivian 發表了 D2，"
+      },
+      {
+        "en": "a purpose-built driverless robotaxi ",
+        "zh": "這是一款專為無人駕駛打造的自動駕駛計程車，"
+      },
+      {
+        "en": "developed in partnership with ride-hailing giant Uber. ",
+        "zh": "並與叫車平台巨頭 Uber 合作開發。"
+      },
+      {
+        "en": "Revealed during Rivian's Autonomy and AI Day in Palo Alto, ",
+        "zh": "該車款於帕羅奧圖舉辦的 Rivian 自駕與 AI 日亮相，"
+      },
+      {
+        "en": "the vehicle is based on the company's midsize R2 electric SUV platform. ",
+        "zh": "其車身以該公司中型 R2 純電休旅車平台為基礎。"
+      },
+      {
+        "en": "Rivian chief executive RJ Scaringe ",
+        "zh": "Rivian 執行長 RJ Scaringe"
+      },
+      {
+        "en": "and Uber chief executive Dara Khosrowshahi ",
+        "zh": "與 Uber 執行長 Dara Khosrowshahi"
+      },
+      {
+        "en": "appeared onstage together to present the prototype. ",
+        "zh": "一同登台介紹這款原型車。"
+      },
+      {
+        "en": "Under their agreement, ",
+        "zh": "根據雙方協議，"
+      },
+      {
+        "en": "the D2 will operate exclusively on Uber's network, ",
+        "zh": "D2 將獨家於 Uber 平台營運，"
+      },
+      {
+        "en": "with commercial passenger service scheduled to begin in 2028. ",
+        "zh": "預計於 2028 年展開商業載客服務。"
+      },
+      {
+        "en": "San Francisco and Miami are set to host the first deployments ",
+        "zh": "舊金山與邁阿密預計成為首批部署城市，"
+      },
+      {
+        "en": "as part of a broader plan targeting twenty-five cities.",
+        "zh": "這也是涵蓋二十五座城市之宏大規劃的起點。"
+      }
+    ],
+    [
+      {
+        "en": "The unveiling also marked the second major milestone ",
+        "zh": "此次發表也標誌著雙方策略聯盟的"
+      },
+      {
+        "en": "in a strategic alliance between the two companies. ",
+        "zh": "第二個重大里程碑。"
+      },
+      {
+        "en": "When Uber announced a broader partnership plan in March 2026, ",
+        "zh": "Uber 於 2026 年 3 月宣布更廣泛的合作計畫時，"
+      },
+      {
+        "en": "it committed to investing up to 1.25 billion dollars in Rivian through 2031 ",
+        "zh": "曾承諾在 2031 年前對 Rivian 投資最高 12.5 億美元，"
+      },
+      {
+        "en": "and purchasing 10,000 autonomous vehicles, ",
+        "zh": "並採購一萬輛全自動駕駛車輛，"
+      },
+      {
+        "en": "with an option to add 40,000 more starting in 2030. ",
+        "zh": "同時保有自 2030 年起再增購四萬輛的選擇權。"
+      },
+      {
+        "en": "By presenting the D2 prototype, ",
+        "zh": "透過發表 D2 原型車，"
+      },
+      {
+        "en": "Rivian unlocked further investment from Uber ",
+        "zh": "Rivian 成功解鎖了 Uber 的進一步資金投入，"
+      },
+      {
+        "en": "to support ongoing engineering and testing. ",
+        "zh": "以支援後續工程研發與測試作業。"
+      },
+      {
+        "en": "Rather than building self-driving hardware itself, ",
+        "zh": "Uber 並未自行打造自駕硬體，"
+      },
+      {
+        "en": "Uber has relied on partnerships with multiple autonomous technology firms, ",
+        "zh": "而是仰賴與多家自駕技術公司合作，"
+      },
+      {
+        "en": "including Waymo, Zoox, Lucid, and Motional, ",
+        "zh": "包括 Waymo、Zoox、Lucid 與 Motional 等業者，"
+      },
+      {
+        "en": "to bring driverless rides to its platform.",
+        "zh": "藉此將無人駕駛乘車服務導入自家平台。"
+      }
+    ],
+    [
+      {
+        "en": "At first glance, ",
+        "zh": "乍看之下，"
+      },
+      {
+        "en": "the D2 closely resembles a consumer R2, ",
+        "zh": "D2 與一般消費者版本的 R2 極為相似，"
+      },
+      {
+        "en": "reflecting Rivian's desire to avoid the experimental look ",
+        "zh": "反映出 Rivian 希望避免許多自駕測試車"
+      },
+      {
+        "en": "of many autonomous test cars. ",
+        "zh": "常見的實驗性外觀。"
+      },
+      {
+        "en": "Instead of bolting bulky spinning sensors onto the roof, ",
+        "zh": "工程團隊沒有將笨重的旋轉感測器架在車頂，"
+      },
+      {
+        "en": "engineers integrated a compact lidar unit ",
+        "zh": "而是把精巧的雷射雷達裝置整合進"
+      },
+      {
+        "en": "neatly into the header above the windshield, ",
+        "zh": "擋風玻璃上方的車頂前緣結構內，"
+      },
+      {
+        "en": "working alongside surrounding cameras and radar. ",
+        "zh": "並搭配環車攝影機與雷達共同運作。"
+      },
+      {
+        "en": "To help riders spot their assigned car on crowded streets, ",
+        "zh": "為了讓乘客在繁忙街道上輕鬆辨識預約車輛，"
+      },
+      {
+        "en": "the exterior features front and rear light bars ",
+        "zh": "車身前後配置了燈條，"
+      },
+      {
+        "en": "that change color to match instructions in the Uber app. ",
+        "zh": "可變換顏色以呼應 Uber 應用程式中的指引。"
+      },
+      {
+        "en": "Translucent displays built into the rear side windows ",
+        "zh": "嵌於後側車窗的半透明顯示螢幕"
+      },
+      {
+        "en": "also show the Uber logo and the waiting passenger's initials before boarding.",
+        "zh": "還會在乘客上車前顯示 Uber 標誌與候車乘客的姓名縮寫。"
+      }
+    ],
+    [
+      {
+        "en": "Inside the cabin, ",
+        "zh": "在車室內部，"
+      },
+      {
+        "en": "Rivian redesigned common storage areas ",
+        "zh": "Rivian 重新設計了常見的置物空間，"
+      },
+      {
+        "en": "around the practical realities of running an unstaffed rideshare fleet. ",
+        "zh": "以因應無人值守共享車隊營運時的實際狀況。"
+      },
+      {
+        "en": "Engineers removed traditional gloveboxes and door pockets, ",
+        "zh": "工程師移除了傳統手套箱與車門置物袋，"
+      },
+      {
+        "en": "where passengers frequently leave behind phones, wallets, or trash, ",
+        "zh": "因為乘客常將手機、皮夾或垃圾遺落在這些位置，"
+      },
+      {
+        "en": "replacing them with a simplified center console ",
+        "zh": "並改採簡化設計的中控台，"
+      },
+      {
+        "en": "that keeps belongings clearly visible. ",
+        "zh": "讓隨身物品保持清晰可見。"
+      },
+      {
+        "en": "After each trip, ",
+        "zh": "每次行程結束後，"
+      },
+      {
+        "en": "onboard cabin cameras scan the seats and floor for forgotten items ",
+        "zh": "車內攝影機會掃描座椅與地板是否有遺留物品，"
+      },
+      {
+        "en": "so riders can be alerted before the vehicle pulls away. ",
+        "zh": "以便在車輛駛離前即時提醒乘客取回。"
+      },
+      {
+        "en": "In addition, all four doors close automatically ",
+        "zh": "此外，四扇車門皆具備自動關閉功能，"
+      },
+      {
+        "en": "if a rider forgets to shut them, ",
+        "zh": "防止乘客匆忙下車時忘記關門，"
+      },
+      {
+        "en": "while backseat passengers can adjust climate controls, ",
+        "zh": "而後座乘客則可透過後方觸控螢幕調整空調設定、"
+      },
+      {
+        "en": "play music, or ask Rivian Assistant questions through a rear touchscreen.",
+        "zh": "播放音樂，或向 Rivian Assistant 語音助理提問。"
+      }
+    ],
+    [
+      {
+        "en": "Alongside the robotaxi reveal, ",
+        "zh": "在發表無人計程車的同時，"
+      },
+      {
+        "en": "Rivian introduced its supervised Point to Point driving system ",
+        "zh": "Rivian 也推出了需駕駛監控的 Point to Point 駕駛系統，"
+      },
+      {
+        "en": "for private customers, ",
+        "zh": "供私人車主使用，"
+      },
+      {
+        "en": "powered by an end-to-end neural network ",
+        "zh": "其核心採用端對端類神經網路，"
+      },
+      {
+        "en": "trained on driving data collected from its fleet. ",
+        "zh": "並以自家車隊蒐集的駕駛資料進行訓練。"
+      },
+      {
+        "en": "For Rivian, supplying dedicated vehicles for commercial ride-hailing ",
+        "zh": "對 Rivian 而言，為商業叫車服務供應專用車款，"
+      },
+      {
+        "en": "opens a new revenue stream beyond selling cars to individual households, ",
+        "zh": "能在向個別家庭賣車之外開闢全新營收來源，"
+      },
+      {
+        "en": "while putting pressure on rivals such as Tesla ",
+        "zh": "同時也對特斯拉等競爭對手形成壓力，"
+      },
+      {
+        "en": "as competition in autonomous mobility intensifies. ",
+        "zh": "使自動駕駛移動領域的競爭更趨白熱化。"
+      },
+      {
+        "en": "Even so, significant hurdles remain before 2028. ",
+        "zh": "即便如此，在 2028 年正式上路前仍存在重大挑戰。"
+      },
+      {
+        "en": "Both companies still need to scale up factory production, ",
+        "zh": "雙方仍須擴大工廠量產規模、"
+      },
+      {
+        "en": "win strict safety approvals from regulators, ",
+        "zh": "取得監管機關嚴格的安全核准，"
+      },
+      {
+        "en": "and prove that driverless fleet operations can become sustainably profitable.",
+        "zh": "並證明無人駕駛車隊的營運能夠長期穩定獲利。"
+      }
+    ]
+  ],
+  "dictionary": {
+    "a": {"meaning": "一個／一款（不定冠詞）"},
+    "above": {"meaning": "在……上方"},
+    "add": {"meaning": "增加／增購"},
+    "addition": {"meaning": "附加（in addition 表此外）"},
+    "adjust": {"meaning": "調整"},
+    "after": {"meaning": "在……之後"},
+    "agreement": {"meaning": "協議"},
+    "ai": {"meaning": "人工智慧（Artificial Intelligence 縮寫）"},
+    "alerted": {"meaning": "被提醒／接獲警示（alert 的過去分詞）"},
+    "all": {"meaning": "全部的／所有的"},
+    "alliance": {"meaning": "聯盟"},
+    "alongside": {"meaning": "與……並肩／同時"},
+    "also": {"meaning": "也／同時"},
+    "alto": {"meaning": "奧圖（Palo Alto 為加州帕羅奧圖市）"},
+    "an": {"meaning": "一個／一款（用於母音開頭字前的不定冠詞）"},
+    "and": {"meaning": "和／與／並"},
+    "announced": {"meaning": "宣布（announce 的過去式）"},
+    "app": {"meaning": "應用程式"},
+    "appeared": {"meaning": "現身／登場（appear 的過去式）"},
+    "approvals": {"meaning": "核准／許可（複數）"},
+    "are": {"meaning": "是／將（be 動詞複數現在式）"},
+    "areas": {"meaning": "區域／空間（複數）"},
+    "around": {"meaning": "圍繞／針對"},
+    "as": {"meaning": "作為／當／隨著"},
+    "ask": {"meaning": "詢問"},
+    "assigned": {"meaning": "被指派的／預約分配的"},
+    "assistant": {"meaning": "助理（Rivian Assistant 為該品牌語音助理）"},
+    "at": {"meaning": "在（at first glance 表乍看之下）"},
+    "automatically": {"meaning": "自動地"},
+    "automaker": {"meaning": "汽車製造商"},
+    "autonomous": {"meaning": "自動駕駛的"},
+    "autonomy": {"meaning": "自駕技術／自主性"},
+    "avoid": {"meaning": "避免"},
+    "away": {"meaning": "離開（pull away 表車輛駛離）"},
+    "backseat": {"meaning": "後座的"},
+    "bars": {"meaning": "條狀燈組／長條（light bars 表燈條）"},
+    "based": {"meaning": "以……為基礎（based on 表基於）"},
+    "be": {"meaning": "成為／被（原形 be 動詞）"},
+    "become": {"meaning": "成為／變得"},
+    "before": {"meaning": "在……之前"},
+    "begin": {"meaning": "開始"},
+    "behind": {"meaning": "在後方（leave behind 表遺留）"},
+    "belongings": {"meaning": "隨身物品（複數）"},
+    "between": {"meaning": "在……之間"},
+    "beyond": {"meaning": "超越／在……之外"},
+    "billion": {"meaning": "十億"},
+    "boarding": {"meaning": "上車／登車（動名詞）"},
+    "bolting": {"meaning": "用螺栓固定／鎖上（動名詞）"},
+    "both": {"meaning": "兩者皆／雙方"},
+    "bring": {"meaning": "帶來／導入"},
+    "broader": {"meaning": "更廣泛的（broad 的比較級）"},
+    "building": {"meaning": "建造／打造（動名詞）"},
+    "built": {"meaning": "建置於／嵌入的（build 的過去分詞）"},
+    "bulky": {"meaning": "笨重的／體積龐大的"},
+    "by": {"meaning": "藉由／由"},
+    "cabin": {"meaning": "車室／座艙"},
+    "cameras": {"meaning": "攝影機（複數）"},
+    "can": {"meaning": "能夠（情態助動詞）"},
+    "car": {"meaning": "汽車"},
+    "cars": {"meaning": "汽車（複數）"},
+    "center": {"meaning": "中央的（center console 表中控台）"},
+    "change": {"meaning": "改變／變換"},
+    "chief": {"meaning": "首長的（chief executive 表執行長）"},
+    "cities": {"meaning": "城市（city 的複數）"},
+    "clearly": {"meaning": "清楚地"},
+    "climate": {"meaning": "空調／氣候（climate controls 表空調控制）"},
+    "close": {"meaning": "關閉"},
+    "closely": {"meaning": "緊密地／極為（closely resembles 表極為相似）"},
+    "collected": {"meaning": "蒐集來的（collect 的過去分詞）"},
+    "color": {"meaning": "顏色"},
+    "commercial": {"meaning": "商業的"},
+    "committed": {"meaning": "承諾（commit 的過去式）"},
+    "common": {"meaning": "常見的／一般的"},
+    "compact": {"meaning": "精巧緊湊的"},
+    "companies": {"meaning": "公司（company 的複數）"},
+    "company's": {"meaning": "公司的（所有格）"},
+    "competition": {"meaning": "競爭"},
+    "console": {"meaning": "中控台／控制台"},
+    "consumer": {"meaning": "消費者的／一般市售的"},
+    "controls": {"meaning": "控制裝置／設定（複數）"},
+    "crowded": {"meaning": "擁擠繁忙的"},
+    "customers": {"meaning": "顧客／車主（複數）"},
+    "d": {"meaning": "D（D2 為 Rivian 無人計程車型號）"},
+    "dara": {"meaning": "達拉（Uber 執行長名字）"},
+    "data": {"meaning": "資料／數據"},
+    "day": {"meaning": "日／活動日"},
+    "december": {"meaning": "十二月"},
+    "dedicated": {"meaning": "專用的"},
+    "deployments": {"meaning": "部署（複數）"},
+    "desire": {"meaning": "意願／渴望"},
+    "developed": {"meaning": "開發的（develop 的過去分詞）"},
+    "displays": {"meaning": "顯示螢幕（複數）"},
+    "dollars": {"meaning": "美元（複數）"},
+    "door": {"meaning": "車門"},
+    "doors": {"meaning": "車門（複數）"},
+    "driverless": {"meaning": "無人駕駛的"},
+    "driving": {"meaning": "駕駛的（driving system 表駕駛系統）"},
+    "during": {"meaning": "在……期間"},
+    "each": {"meaning": "每一次／各自的"},
+    "electric": {"meaning": "電動的／純電的"},
+    "end-to-end": {"meaning": "端對端的"},
+    "engineering": {"meaning": "工程研發"},
+    "engineers": {"meaning": "工程師（複數）"},
+    "even": {"meaning": "即使（even so 表即便如此）"},
+    "exclusively": {"meaning": "獨家地"},
+    "executive": {"meaning": "執行長／高階主管"},
+    "experimental": {"meaning": "實驗性的"},
+    "exterior": {"meaning": "外觀／車身外部"},
+    "factory": {"meaning": "工廠"},
+    "features": {"meaning": "配備／具有特色（feature 的第三人稱單數）"},
+    "firms": {"meaning": "企業／公司（複數）"},
+    "first": {"meaning": "首批的／第一的"},
+    "fleet": {"meaning": "車隊"},
+    "floor": {"meaning": "車室地板"},
+    "for": {"meaning": "為了／針對／供應"},
+    "forgets": {"meaning": "忘記（forget 的第三人稱單數）"},
+    "forgotten": {"meaning": "被遺忘的（forget 的過去分詞）"},
+    "four": {"meaning": "四"},
+    "francisco": {"meaning": "舊金山（San Francisco）"},
+    "frequently": {"meaning": "經常／頻繁地"},
+    "from": {"meaning": "來自／從"},
+    "front": {"meaning": "前方的"},
+    "further": {"meaning": "進一步的"},
+    "giant": {"meaning": "巨頭／大型企業"},
+    "glance": {"meaning": "一瞥（at first glance 表乍看之下）"},
+    "gloveboxes": {"meaning": "手套箱（複數）"},
+    "hardware": {"meaning": "硬體"},
+    "has": {"meaning": "已經（現在完成式助動詞）"},
+    "header": {"meaning": "車頂前緣橫樑結構"},
+    "help": {"meaning": "協助／幫助"},
+    "host": {"meaning": "主辦／承接落地"},
+    "households": {"meaning": "家庭／家戶（複數）"},
+    "hurdles": {"meaning": "障礙／難關（複數）"},
+    "if": {"meaning": "如果"},
+    "in": {"meaning": "在……中／於"},
+    "including": {"meaning": "包括"},
+    "individual": {"meaning": "個別的／私人的"},
+    "initials": {"meaning": "姓名縮寫（複數）"},
+    "inside": {"meaning": "在……內部"},
+    "instead": {"meaning": "反而／取而代之（instead of 表而非）"},
+    "instructions": {"meaning": "指示／指引（複數）"},
+    "integrated": {"meaning": "整合（integrate 的過去式）"},
+    "intensifies": {"meaning": "加劇／白熱化（intensify 的第三人稱單數）"},
+    "into": {"meaning": "進入／嵌入"},
+    "introduced": {"meaning": "推出了／引進（introduce 的過去式）"},
+    "investing": {"meaning": "投資（動名詞）"},
+    "investment": {"meaning": "投資／資金投入"},
+    "is": {"meaning": "是（be 動詞單數現在式）"},
+    "it": {"meaning": "它（指 Uber）"},
+    "items": {"meaning": "物品（複數）"},
+    "its": {"meaning": "它的"},
+    "itself": {"meaning": "它自己"},
+    "keeps": {"meaning": "保持（keep 的第三人稱單數）"},
+    "khosrowshahi": {"meaning": "柯斯羅薩西（Uber 執行長姓氏）"},
+    "leave": {"meaning": "留下／遺落"},
+    "lidar": {"meaning": "雷射雷達／光達"},
+    "light": {"meaning": "燈／光線（light bars 表燈條）"},
+    "logo": {"meaning": "標誌"},
+    "look": {"meaning": "外觀／樣貌"},
+    "lucid": {"meaning": "Lucid（美國電動車製造商）"},
+    "major": {"meaning": "重大的"},
+    "many": {"meaning": "許多的"},
+    "march": {"meaning": "三月"},
+    "marked": {"meaning": "標誌著（mark 的過去式）"},
+    "match": {"meaning": "符合／呼應"},
+    "miami": {"meaning": "邁阿密（美國城市名）"},
+    "midsize": {"meaning": "中型的"},
+    "milestone": {"meaning": "里程碑"},
+    "mobility": {"meaning": "移動服務／交通出行"},
+    "more": {"meaning": "更多"},
+    "motional": {"meaning": "Motional（自駕技術公司名稱）"},
+    "multiple": {"meaning": "多家的／多個的"},
+    "music": {"meaning": "音樂"},
+    "neatly": {"meaning": "整齊精巧地"},
+    "need": {"meaning": "需要"},
+    "network": {"meaning": "網路／營運平台"},
+    "neural": {"meaning": "神經的（neural network 表類神經網路）"},
+    "new": {"meaning": "新的"},
+    "of": {"meaning": "……的（介系詞）"},
+    "on": {"meaning": "在……上／於（日期或平台）"},
+    "onboard": {"meaning": "車載的／車內的"},
+    "ongoing": {"meaning": "持續進行中的"},
+    "onstage": {"meaning": "在台上"},
+    "onto": {"meaning": "到……之上"},
+    "opens": {"meaning": "開啟／開闢（open 的第三人稱單數）"},
+    "operate": {"meaning": "營運／運作"},
+    "operations": {"meaning": "營運（複數）"},
+    "option": {"meaning": "選擇權"},
+    "or": {"meaning": "或者"},
+    "palo": {"meaning": "帕羅（Palo Alto 為美國加州城市）"},
+    "part": {"meaning": "一部分"},
+    "partnership": {"meaning": "合作夥伴關係"},
+    "partnerships": {"meaning": "合作夥伴關係（複數）"},
+    "passenger": {"meaning": "乘客"},
+    "passenger's": {"meaning": "乘客的（所有格）"},
+    "passengers": {"meaning": "乘客（複數）"},
+    "phones": {"meaning": "手機（複數）"},
+    "plan": {"meaning": "計畫／規劃"},
+    "platform": {"meaning": "平台"},
+    "play": {"meaning": "播放"},
+    "pockets": {"meaning": "置物袋／口袋（複數）"},
+    "point": {"meaning": "點（Point to Point 為 Rivian 駕駛系統名稱）"},
+    "powered": {"meaning": "驅動／支援（power 的過去分詞）"},
+    "practical": {"meaning": "實際的／務實的"},
+    "present": {"meaning": "介紹／展示"},
+    "presenting": {"meaning": "發表／展示（動名詞）"},
+    "pressure": {"meaning": "壓力"},
+    "private": {"meaning": "私人的"},
+    "production": {"meaning": "生產／量產"},
+    "profitable": {"meaning": "可獲利的"},
+    "prototype": {"meaning": "原型車"},
+    "prove": {"meaning": "證明"},
+    "pulls": {"meaning": "行駛（pull away 表駛離）"},
+    "purchasing": {"meaning": "採購（動名詞）"},
+    "purpose-built": {"meaning": "專為特定用途打造的"},
+    "putting": {"meaning": "施加（putting pressure on 表對……施加壓力）"},
+    "questions": {"meaning": "問題（複數）"},
+    "r": {"meaning": "R（R2 為 Rivian 中型純電休旅車型號）"},
+    "radar": {"meaning": "雷達"},
+    "rather": {"meaning": "寧可／而非（rather than 表而不是）"},
+    "realities": {"meaning": "現實情況（reality 的複數）"},
+    "rear": {"meaning": "後方的"},
+    "redesigned": {"meaning": "重新設計（redesign 的過去式）"},
+    "reflecting": {"meaning": "反映出（reflect 的現在分詞）"},
+    "regulators": {"meaning": "監管機關（複數）"},
+    "relied": {"meaning": "仰賴（rely 的過去分詞）"},
+    "remain": {"meaning": "仍然存在"},
+    "removed": {"meaning": "移除（remove 的過去式）"},
+    "replacing": {"meaning": "取代（replace 的現在分詞）"},
+    "resembles": {"meaning": "與……相似（resemble 的第三人稱單數）"},
+    "reveal": {"meaning": "發表／揭露"},
+    "revealed": {"meaning": "揭曉／公開（reveal 的過去分詞）"},
+    "revenue": {"meaning": "營收"},
+    "ride-hailing": {"meaning": "叫車服務的"},
+    "rider": {"meaning": "乘客"},
+    "riders": {"meaning": "乘客（複數）"},
+    "rides": {"meaning": "乘車行程（複數）"},
+    "rideshare": {"meaning": "共享乘車的"},
+    "rivals": {"meaning": "競爭對手（複數）"},
+    "rivian": {"meaning": "Rivian（美國電動車製造商）"},
+    "rivian's": {"meaning": "Rivian 的（所有格）"},
+    "rj": {"meaning": "RJ（Rivian 執行長 RJ Scaringe 的名字縮寫）"},
+    "robotaxi": {"meaning": "自動駕駛計程車"},
+    "roof": {"meaning": "車頂"},
+    "running": {"meaning": "營運／運作（動名詞）"},
+    "safety": {"meaning": "安全"},
+    "san": {"meaning": "聖（San Francisco 為舊金山）"},
+    "scale": {"meaning": "擴大規模（scale up 表擴大規模）"},
+    "scan": {"meaning": "掃描"},
+    "scaringe": {"meaning": "史卡林吉（Rivian 執行長姓氏）"},
+    "scheduled": {"meaning": "排定／預定（schedule 的過去分詞）"},
+    "seats": {"meaning": "座椅（複數）"},
+    "second": {"meaning": "第二個"},
+    "self-driving": {"meaning": "自動駕駛的"},
+    "selling": {"meaning": "銷售（動名詞）"},
+    "sensors": {"meaning": "感測器（複數）"},
+    "service": {"meaning": "服務"},
+    "set": {"meaning": "準備好／預計（are set to 表預計將）"},
+    "show": {"meaning": "顯示"},
+    "shut": {"meaning": "關上"},
+    "side": {"meaning": "側面的"},
+    "significant": {"meaning": "重大的"},
+    "simplified": {"meaning": "簡化過的"},
+    "so": {"meaning": "因此／如此"},
+    "spinning": {"meaning": "旋轉的（現在分詞作形容詞）"},
+    "spot": {"meaning": "辨識出／認出"},
+    "starting": {"meaning": "自……開始"},
+    "still": {"meaning": "仍然"},
+    "storage": {"meaning": "置物／儲物"},
+    "strategic": {"meaning": "策略性的"},
+    "stream": {"meaning": "來源／流（revenue stream 表營收來源）"},
+    "streets": {"meaning": "街道（複數）"},
+    "strict": {"meaning": "嚴格的"},
+    "such": {"meaning": "諸如此類（such as 表例如）"},
+    "supervised": {"meaning": "受人類監督的"},
+    "supplying": {"meaning": "供應（動名詞）"},
+    "support": {"meaning": "支援／支持"},
+    "surrounding": {"meaning": "環繞周圍的"},
+    "sustainably": {"meaning": "可持續地／長期穩定地"},
+    "suv": {"meaning": "運動休旅車（Sport Utility Vehicle 縮寫）"},
+    "system": {"meaning": "系統"},
+    "targeting": {"meaning": "以……為目標（target 的現在分詞）"},
+    "technology": {"meaning": "科技／技術"},
+    "tesla": {"meaning": "特斯拉（電動車製造商）"},
+    "test": {"meaning": "測試"},
+    "testing": {"meaning": "測試作業（名詞）"},
+    "than": {"meaning": "比……（rather than 表而非）"},
+    "that": {"meaning": "引導關係子句或名詞子句"},
+    "the": {"meaning": "這個／該（定冠詞）"},
+    "their": {"meaning": "他們的／雙方的"},
+    "them": {"meaning": "它們／那些物品或空間"},
+    "through": {"meaning": "直到／透過"},
+    "to": {"meaning": "去／以／對（不定詞或介系詞）"},
+    "together": {"meaning": "一起"},
+    "touchscreen": {"meaning": "觸控螢幕"},
+    "traditional": {"meaning": "傳統的"},
+    "trained": {"meaning": "經訓練的（train 的過去分詞）"},
+    "translucent": {"meaning": "半透明的"},
+    "trash": {"meaning": "垃圾"},
+    "trip": {"meaning": "行程"},
+    "twenty-five": {"meaning": "二十五"},
+    "two": {"meaning": "兩個"},
+    "uber": {"meaning": "Uber（叫車平台公司）"},
+    "uber's": {"meaning": "Uber 的（所有格）"},
+    "under": {"meaning": "根據／在……之下"},
+    "unit": {"meaning": "裝置／單元"},
+    "unlocked": {"meaning": "解鎖了／釋出（unlock 的過去式）"},
+    "unstaffed": {"meaning": "無人值守的／無駕駛員的"},
+    "unveiled": {"meaning": "發表了／揭幕（unveil 的過去式）"},
+    "unveiling": {"meaning": "發表／公開亮相（名詞）"},
+    "up": {"meaning": "高達／向上（up to 表高達；scale up 表擴大）"},
+    "vehicle": {"meaning": "車輛"},
+    "vehicles": {"meaning": "車輛（複數）"},
+    "visible": {"meaning": "可見的"},
+    "waiting": {"meaning": "等候中的（現在分詞作形容詞）"},
+    "wallets": {"meaning": "皮夾（複數）"},
+    "waymo": {"meaning": "Waymo（自駕計程車公司）"},
+    "when": {"meaning": "當……時"},
+    "where": {"meaning": "在那裡（引導關係副詞子句）"},
+    "while": {"meaning": "而／同時"},
+    "will": {"meaning": "將（助動詞）"},
+    "win": {"meaning": "贏得／取得"},
+    "windows": {"meaning": "車窗（複數）"},
+    "windshield": {"meaning": "擋風玻璃"},
+    "with": {"meaning": "與／配備／伴隨"},
+    "working": {"meaning": "運作中的（現在分詞）"},
+    "zoox": {"meaning": "Zoox（自駕計程車公司）"}
+  },
+  "quiz": [
+    {
+      "question": "What is the main focus of the article?",
+      "choices": [
+        {
+          "text": "Rivian's unveiling of the D2 driverless robotaxi and its planned 2028 rollout with Uber",
+          "explanation": "正確：第一、二、五段說明 Rivian 發表專為 Uber 打造的 D2 無人計程車、雙方合作投資里程碑，以及預計 2028 年啟動商業營運的規劃與挑戰。"
+        },
+        {
+          "text": "Uber's decision to build its own self-driving hardware factory in San Francisco",
+          "explanation": "錯誤：第二段明確指出 Uber 並未自行打造自駕硬體，而是透過與多家自駕技術公司合作來導入無人乘車服務。"
+        },
+        {
+          "text": "A recall of consumer R2 electric SUVs caused by faulty roof-mounted lidar sensors",
+          "explanation": "錯誤：第一與第三段說明 D2 是以 R2 平台為基礎開發的無人計程車，文中並未提及任何車輛召回或感測器故障。"
+        },
+        {
+          "text": "A government ban preventing autonomous vehicles from operating in Miami until 2031",
+          "explanation": "錯誤：第一段指出邁阿密預計成為 2028 年首批部署城市之一，2031 年則是第二段中 Uber 整體投資規劃的目標期限。"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": "本文主旨聚焦於 Rivian 發表專供 Uber 叫車平台使用的 D2 無人計程車，並涵蓋其針對共享乘車的內外觀設計、雙方合作與投資架構，以及 2028 年上路前面臨的量產與法規挑戰。",
+      "evidence": [
+        {
+          "paragraph": 1,
+          "quote": "On December 9, 2026, electric automaker Rivian unveiled the D2, a purpose-built driverless robotaxi developed in partnership with ride-hailing giant Uber."
+        },
+        {
+          "paragraph": 2,
+          "quote": "The unveiling also marked the second major milestone in a strategic alliance between the two companies."
+        },
+        {
+          "paragraph": 5,
+          "quote": "Even so, significant hurdles remain before 2028. Both companies still need to scale up factory production, win strict safety approvals from regulators, and prove that driverless fleet operations can become sustainably profitable."
+        }
+      ]
+    },
+    {
+      "question": "Why did Rivian remove traditional gloveboxes and door pockets from the D2's interior?",
+      "choices": [
+        {
+          "text": "To reduce manufacturing costs so private buyers can purchase the D2 at a lower price",
+          "explanation": "錯誤：第一與第四段顯示 D2 是專供 Uber 車隊營運的無人計程車，並非販售給一般私人買家的車款。"
+        },
+        {
+          "text": "To make space for larger spinning lidar equipment inside the passenger doors",
+          "explanation": "錯誤：第三段說明雷射雷達是整合在擋風玻璃上方的車頂前緣結構內，並非安裝於車門內部。"
+        },
+        {
+          "text": "To stop riders from accidentally leaving personal items or garbage hidden inside the car",
+          "explanation": "正確：第四段明確指出，乘客常將手機、皮夾或垃圾遺落在傳統手套箱與車門置物袋中，因此移除這些空間以利維持物品可見度與車室管理。"
+        },
+        {
+          "text": "To prevent backseat passengers from accessing climate controls or media screens",
+          "explanation": "錯誤：第四段最後一句反而說明後座乘客可透過後方觸控螢幕調整空調與播放音樂。"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": "由第四段可知，Rivian 針對無人值守共享車隊的實務需求進行改裝，移除容易藏匿遺失物與垃圾的手套箱及車門置物袋，並搭配簡化中控台與車內掃描攝影機，減少物品遺落風險。",
+      "evidence": [
+        {
+          "paragraph": 3,
+          "quote": "Instead of bolting bulky spinning sensors onto the roof, engineers integrated a compact lidar unit neatly into the header above the windshield, working alongside surrounding cameras and radar."
+        },
+        {
+          "paragraph": 4,
+          "quote": "Engineers removed traditional gloveboxes and door pockets, where passengers frequently leave behind phones, wallets, or trash, replacing them with a simplified center console that keeps belongings clearly visible."
+        }
+      ]
+    },
+    {
+      "question": "What can be inferred from the article about the Uber-Rivian robotaxi partnership?",
+      "choices": [
+        {
+          "text": "Uber relies exclusively on Rivian for all of its autonomous vehicle deployments.",
+          "explanation": "錯誤：第二段指出 Uber 也與 Waymo、Zoox、Lucid 與 Motional 等多家自駕技術業者合作，並非僅仰賴 Rivian。"
+        },
+        {
+          "text": "The D2 is already cleared by regulators to carry paying passengers in twenty-five cities.",
+          "explanation": "錯誤：第一段說明商業服務預計 2028 年才開始，第五段亦明確提到雙方仍須取得監管機關的安全核准。"
+        },
+        {
+          "text": "Rivian plans to require a human safety driver in every D2 vehicle until 2030.",
+          "explanation": "錯誤：第一段將 D2 定義為無人駕駛計程車，文中提及需駕駛監控的是第五段供私人車主使用的 Point to Point 系統，而非 D2。"
+        },
+        {
+          "text": "Hitting development milestones helps Rivian secure financing while expanding Uber's future fleet.",
+          "explanation": "正確：第二段說明發表 D2 原型車達成合作第二里程碑並解鎖 Uber 進一步投資，同時也納入 Uber 採購一萬輛與增購四萬輛自駕車的規劃。"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": "綜合第二與第五段可見，Rivian 透過達成 D2 原型車發表等合作里程碑獲得 Uber 後續資金支持並開拓商業車隊營收；Uber 則藉此強化未來最多五萬輛規模的無人駕駛車隊供給，不過仍待克服量產與監管考驗。",
+      "evidence": [
+        {
+          "paragraph": 2,
+          "quote": "By presenting the D2 prototype, Rivian unlocked further investment from Uber to support ongoing engineering and testing."
+        },
+        {
+          "paragraph": 5,
+          "quote": "For Rivian, supplying dedicated vehicles for commercial ride-hailing opens a new revenue stream beyond selling cars to individual households, while putting pressure on rivals such as Tesla as competition in autonomous mobility intensifies."
+        }
+      ]
+    }
+  ]
+}
